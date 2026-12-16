@@ -1,6 +1,6 @@
 # Kamur handoff
 
-**Generated:** Wed 16 Dec 2026, 16:55 UK (GMT)
+**Generated:** Wed 16 Dec 2026, 16:55 UK (GMT). **Updated:** 18:15 UK, section 0.
 **For:** Joe Broomfield (Sophie Society pod leader), moving the Kamur work from the claude.ai Project "Kamur" to Claude Code.
 
 **Pulled from:**
@@ -23,7 +23,45 @@
 
 ---
 
-## 1. Latest (read this first)
+## 0. Update: Wed 16 Dec, 18:15 UK (read this first)
+
+Where this section disagrees with the sections below, this one is newer. It was added with Joe's OK after the work moved to Claude Code.
+
+**What happened after 16:55**
+- ✅ **Amazon Ads access is sorted** (Joe, 16 Dec evening).
+  - Sophie Hub still showed **no ads profile** at 17:35 UK (`list_stores` "Kamur", `list_ad_campaigns`).
+  - **First thing on 17 Dec:** check again. If the profile is still missing, ask Joe for Ads console exports (Sponsored Products: campaign, search term, targeting, advertised product), as for Pulcro.
+- ✅ **First Sophie Hub data pull is done.** Findings, sources and cut-offs: `notes/strategy-points.md`, a running points list for the 21 Dec deck in the Pulcro format. In short:
+  - 20 units sold in all (Aug 11, Sep 7, Oct 2), **none since October**.
+  - Kamur showed in Amazon search **7 times in 4 weeks** (SQP, 15 Nov–12 Dec), and 6 of those were searches for "kamur".
+  - Amazon's real FBA fee is $4.09 a unit. At a 15% referral fee and ~$4 COGS, that leaves **~$12.95 a sale before ads**: **break-even ~52% ACoS** (replaces the ~54% in section 7).
+  - Sales needed to cover ads, the $1,347 fee and ~$80 a month of fixed Amazon fees: **~226 a month at $1,500** of ads, **~187 at $1,000**.
+  - Sales & Traffic had only 3 days loaded on 16 Dec, so there's no conversion rate yet. Re-pull it.
+- ✅ **Cost sheet:** the "Kamur Brand information dashboard" is the right sheet, but it's still Raul's blank template, with placeholders (B0XXXXXXX, xyz@zyz.com, $10 cost, "ASINs managed 6"). It also links to the Internal Brand sheet. Joe needs to tidy it before Juan gets access; Raul owns it, so Claude can't edit it.
+- ✅ **Kickoff deck PDF:** "Kamur - Kick Off Call.pdf" exists only in the handover bundle (kamur-handover › 5 Deck, Drive file `1xD3ye-bIjEkxYD0mt3V4Jkq2Lpo5vhl0`). The Canva deck `DAHdr-qFTIA` (37 pages) is reachable.
+- ✅ **Juan:** no reply to the 15 Dec summary, and the 21 Dec invite still shows "needsAction" (checked 18:15 UK).
+- ✅ **Pulcro repo** (`josephdavidbroomfield/pulcro-io`) can be read. Use its strategy deck for structure and method, not its numbers:
+  - break-even sets the bids
+  - $1,500 on the main slide, $1,000 in the appendix
+  - a "sales needed to reach page 1" slide
+  - the order is in `notes/strategy-points.md`
+
+**Drafts (nothing sent or posted)**
+- `notes/draft-slack-juan-2026-12-17.md`: the deck and cost sheet message for Joe to send on 17 Dec, with a checklist for tidying the sheet first.
+- `notes/eod-2026-12-16.md`: the Kamur part of today's EOD, with Joe's edits, for him to merge with Pulcro's.
+
+**Asked Joe, not yet answered**
+1. Helium 10 exports from his browser (Cerebro on B0HCRMLBC8, X-Ray on "dog joint supplement"), **or** a Sophie Hub keyword research run (uses credits; needs his OK first).
+2. Should Kamur slides follow the Pulcro slide rules (image-led, hook titles, about 3 points per slide)?
+
+**Next (17 Dec)**
+1. Joe sends Juan the deck PDF and the tidied cost sheet.
+2. Check the ads profile in Sophie Hub, then pull Juan's two campaigns for the PPC audit.
+3. Re-pull Sales & Traffic for sessions and conversion.
+4. Keyword and competitor work, once the exports arrive or the research run is approved.
+5. Target, budget and profit outlook, then the campaign outline, then the strategy deck (a copy of the Strategic Onboarding master).
+
+## 1. Latest (as at 16:55 UK, 16 Dec)
 
 - ✅ **Kickoff call held Mon 14 Dec**, 11:30am CT / 17:30 UK, with Juan.
 - ✅ **Call summary posted** in #kamur-sophie on 15 Dec at 21:51 UK.
