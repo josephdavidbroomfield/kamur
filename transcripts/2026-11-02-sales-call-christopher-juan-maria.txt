@@ -1,0 +1,6774 @@
+Summary
+Christopher Teerlink held a follow-up conversation with Juan Loor and Maria Isabel Barriga to walk through Sophie Society's Amazon advertising and listing optimization management. Christopher presented detailed examples of PPC analysis, semantic cores, click-through rates, and case studies while addressing their dog supplement brand. He presented the management pricing of $1,347 per month, waiving the setup fee. The prospects expressed interest but deferred closing to review case studies and talk privately, leading to another follow-up call being scheduled.
+
+Notes
+Transcript
+0:03
+·
+Juan Loor
+How's
+
+0:03
+·
+Christopher Teerlink
+it going, guys?
+
+0:05
+·
+Juan Loor
+Hey there. How are you?
+
+0:06
+·
+Christopher Teerlink
+Good, Maria. How are you?
+
+0:10
+·
+Juan Loor
+Can she hear you? I
+
+0:12
+·
+Christopher Teerlink
+think
+
+0:13
+·
+Juan Loor
+so. You there, babe?
+
+0:16
+·
+Maria Isabel Barriga
+Oh,
+
+0:16
+·
+Juan Loor
+there
+
+0:16
+·
+Maria Isabel Barriga
+she
+
+0:17
+·
+Juan Loor
+is. Hi.
+
+0:18
+·
+Maria Isabel Barriga
+How are you?
+
+0:19
+·
+Christopher Teerlink
+Hey, Maria. How are you?
+
+0:20
+·
+Juan Loor
+Good,
+
+0:21
+·
+Maria Isabel Barriga
+thank you.
+
+0:22
+·
+Christopher Teerlink
+Good, good. How's everybody's day?
+
+0:26
+·
+Juan Loor
+So far, so good. It's been a little crazy today. I just got back from Miami and I was. My. My flight was delayed like three hours, but
+
+0:34
+·
+Christopher Teerlink
+finally
+
+0:34
+·
+Juan Loor
+here. So just try to get home, that's all.
+
+0:37
+·
+Christopher Teerlink
+Oh, man, I'm sorry to hear that.
+
+0:40
+·
+Juan Loor
+No, it's fine. No worries.
+
+0:42
+·
+Christopher Teerlink
+That's.
+
+0:43
+·
+Maria Isabel Barriga
+That's
+
+0:43
+·
+Christopher Teerlink
+not fun.
+
+0:44
+·
+Juan Loor
+Yeah. Sorry about the last meeting that we had. I had to cancel because I was flying as well, so it just got delayed as well. So I apologize for that.
+
+0:52
+·
+Christopher Teerlink
+No problem whatsoever.
+
+0:54
+·
+Juan Loor
+No
+
+0:54
+·
+Christopher Teerlink
+problem whatsoever. That's. That's. That's just how things go, you know? Right.
+
+0:59
+·
+Juan Loor
+Happy
+
+0:59
+·
+Christopher Teerlink
+to be flexible.
+
+1:01
+·
+Juan Loor
+Hey, thank you.
+
+1:03
+·
+Christopher Teerlink
+Okay, well, let's. Let's kind of refresh where we were, what we talked about, and where we are today. Sound good to everybody?
+
+1:11
+·
+Juan Loor
+Okay. Yeah, yeah, that's fine.
+
+1:13
+·
+Christopher Teerlink
+Okay,
+
+1:14
+·
+Juan Loor
+perfect.
+
+1:14
+·
+Christopher Teerlink
+So, Juan, you and I met
+
+1:16
+·
+Juan Loor
+a
+
+1:16
+·
+Christopher Teerlink
+while ago.
+
+1:17
+·
+Juan Loor
+A month
+
+1:17
+·
+Christopher Teerlink
+ago today.
+
+1:18
+·
+Juan Loor
+October. Wow. Geez. Okay. It's been a
+
+1:21
+·
+Christopher Teerlink
+month already. Yeah, no problem,
+
+1:23
+·
+Juan Loor
+no
+
+1:23
+·
+Christopher Teerlink
+problem. And so we talked about
+
+1:27
+·
+Juan Loor
+how
+
+1:28
+·
+Christopher Teerlink
+Sophie Society works together. You told me about your brand, how you're investing pretty heavily in ad spend, not seeing the results that you're looking for. And. But more importantly, the conversation which you raised to me is, unfortunately, you dealt with someone that you didn't feel like was straightforward with you and.
+
+1:47
+·
+Juan Loor
+Correct. That
+
+1:48
+·
+Christopher Teerlink
+was a. That was a concern for yourself and
+
+1:50
+·
+Juan Loor
+for
+
+1:50
+·
+Christopher Teerlink
+Maria. And so we left that call. You liked what
+
+1:55
+·
+Juan Loor
+we
+
+1:55
+·
+Christopher Teerlink
+spoke about, but obviously you need to include Maria in that conversation because you guys are business.
+
+2:02
+·
+Juan Loor
+Correct.
+
+2:02
+·
+Christopher Teerlink
+And also, you
+
+2:03
+·
+Maria Isabel Barriga
+need to
+
+2:03
+·
+Christopher Teerlink
+be able to have a spot at the dinner
+
+2:05
+·
+Juan Loor
+table,
+
+2:05
+·
+Christopher Teerlink
+so.
+
+2:06
+·
+Juan Loor
+Exactly.
+
+2:09
+·
+Christopher Teerlink
+So we wanted to. We wanted to catch up with you, Maria, and just kind of talk through things
+
+2:15
+·
+Juan Loor
+and
+
+2:15
+·
+Christopher Teerlink
+then see where they go from there.
+
+2:17
+·
+Maria Isabel Barriga
+Okay.
+
+2:18
+·
+Juan Loor
+Right.
+
+2:18
+·
+Christopher Teerlink
+Let me add this last thing really quickly.
+
+2:20
+·
+Juan Loor
+I
+
+2:21
+·
+Christopher Teerlink
+had a conversation with a client last week, and I said to them, listen, I just don't think this, like, I think your margins are too tight. It doesn't make sense.
+
+2:30
+·
+Juan Loor
+So the
+
+2:30
+·
+Christopher Teerlink
+reason why I say that is I'm not in the business of signing people up to be buried financially.
+
+2:36
+·
+Juan Loor
+So
+
+2:36
+·
+Christopher Teerlink
+correct it. You know, we don't take on every client. We only take on about 15 of clients that we meet with.
+
+2:45
+·
+Christopher Teerlink
+So for you, I hope that gives you some peace of mind, Juan and Maria, to know that if it's not a fit, then I'll tell you that it's not a fit because
+
+2:55
+·
+Juan Loor
+again,
+
+2:56
+·
+Christopher Teerlink
+it's not our goal to just sign people up. It's our goal to be successful together.
+
+3:01
+·
+Juan Loor
+Correct.
+
+3:02
+·
+Christopher Teerlink
+So. So,
+
+3:03
+·
+Juan Loor
+okay,
+
+3:05
+·
+Christopher Teerlink
+anything that you want to add, Juan or Maria?
+
+3:07
+·
+Juan Loor
+Yeah, so. So I was trying to explain it to her. You know, this from the last conversation. So she's, she's got a little bit of a hard time understanding, like, how do you guys. How do you guys get the customers to purchase our product? So, you know, like I was telling you last time,
+
+3:24
+·
+Maria Isabel Barriga
+you know,
+
+3:24
+·
+Juan Loor
+I've. I've done. I've done as much as I can as far as the, the, the campaigns and stuff like that. You know, spending. See people, you know, just going in there. I see how many. How many people have seen the, the videos, how many people have seen the ads, but nobody is, you know, they click, but nobody's purchasing. So she wanted to know, like, okay, so what is it that you guys, that you guys do so that. So that we. So that we can, you know, have those customers now that instead of just coming in there to look at it, now make that purchase?
+
+3:56
+·
+Christopher Teerlink
+Yeah, great question. I'll answer your question, but I'll also provide a little bit of context, if that's okay. Maria, did you want to add anything to that?
+
+4:07
+·
+Maria Isabel Barriga
+No.
+
+4:08
+·
+Christopher Teerlink
+Okay,
+
+4:09
+·
+Juan Loor
+perfect.
+
+4:10
+·
+Christopher Teerlink
+Let me bring up your product and I'll talk through how we work together. And then I will also talk specifically to your. Wrong button.
+
+4:20
+·
+Juan Loor
+Here
+
+4:21
+·
+Christopher Teerlink
+we go. I'll speak specifically to what that looks like for your product and day to day. So. Good.
+
+4:27
+·
+Maria Isabel Barriga
+Good
+
+4:28
+·
+Christopher Teerlink
+question, Juan. I mean, that's the name of the game, right? Like,
+
+4:30
+·
+Juan Loor
+right.
+
+4:32
+·
+Christopher Teerlink
+Oh, that seat's down 70 bucks.
+
+4:33
+·
+Maria Isabel Barriga
+Maybe
+
+4:34
+·
+Christopher Teerlink
+it's time for me to get it. It's been there for, like, it's been there for like, three weeks. I need a new chair. My chair keeps on dropping to the bottom like 20
+
+4:41
+·
+Juan Loor
+times a
+
+4:41
+·
+Christopher Teerlink
+day.
+
+4:42
+·
+Juan Loor
+That's
+
+4:42
+·
+Christopher Teerlink
+why I'm standing right now, because I get tired of dropping to the bottom.
+
+4:46
+·
+Juan Loor
+Okay. No, that's fine.
+
+4:48
+·
+Christopher Teerlink
+Not important to the conversation. Okay. There's honestly just. Just 100% truthful. There's several inputs that go into getting a sale on Amazon. It's. So it's a combination, right? So, like, right now, you have a great star rating, but you have a low number of ratings. So I'm starting there because the two factors that affect conversion the fastest on Amazon are social proof and value. And when you're new, oftentimes those come in the form of reviews and prices. Right. Now, I'm not necessarily here to say that you have to drop your price. That's not necessarily the goal. What I'm saying is that's. Those are the things that people look at the
+
+5:30
+·
+Juan Loor
+fact.
+
+5:31
+·
+Christopher Teerlink
+Right? So you guys are doing a great job. You've got a 10 coupon applied right there. So one of those first things that we would do with a product that's subscribe and save, like yours, and honestly, subscribe and save products are
+
+5:46
+·
+Maria Isabel Barriga
+like
+
+5:46
+·
+Christopher Teerlink
+some of our faves, because, you know, you get repeat sales and that brings down.
+
+5:50
+·
+Juan Loor
+Correct,
+
+5:50
+·
+Christopher Teerlink
+Correct. Really, really effectively.
+
+5:53
+·
+Maria Isabel Barriga
+Juan,
+
+5:54
+·
+Christopher Teerlink
+if you're home and you need to walk indoors, by all means, don't sit in the house.
+
+5:56
+·
+Juan Loor
+No, no, no, no, no. Go ahead, go ahead. That's fine. I mean, I'm here, so. Just keep going.
+
+6:02
+·
+Christopher Teerlink
+That's
+
+6:02
+·
+Juan Loor
+fine.
+
+6:03
+·
+Christopher Teerlink
+Yeah. So. So the next thing that we would want to do is reviews. The. The safest way to get reviews is through increasing your sales velocity.
+
+6:15
+·
+Juan Loor
+And
+
+6:15
+·
+Christopher Teerlink
+so the. The way that we do that is ppc. Now, the reason why I say the safest way is there are other ways to get reviews,
+
+6:24
+·
+Maria Isabel Barriga
+but
+
+6:24
+·
+Christopher Teerlink
+they're not. They're not always done following Amazon terms of service. And so we never suggest going into a gray area to get reviews, even though reviews are incredibly valuable. So at the outset, I want to set the expectation that the best way to get reviews is through what's called a verified purchase on Amazon. And a verified purchase. If you click on these reviews right here, it'll tell you when they're just reviews or a verified purchase, meaning they actually bought the product as opposed to just leaving a review.
+
+6:55
+·
+Juan Loor
+Okay,
+
+6:56
+·
+Christopher Teerlink
+so.
+
+6:57
+·
+Juan Loor
+So
+
+6:57
+·
+Christopher Teerlink
+you can see that right here. Verified purchase. Verified purchase.
+
+7:00
+·
+Maria Isabel Barriga
+This
+
+7:01
+·
+Christopher Teerlink
+one is not a verified purchase. Dog
+
+7:02
+·
+Maria Isabel Barriga
+mom.
+
+7:03
+·
+Christopher Teerlink
+So far, so good.
+
+7:04
+·
+Maria Isabel Barriga
+It's
+
+7:04
+·
+Christopher Teerlink
+the vine customer. You guys did Vine. That's great. And so verified purchase. Verified purchase. Those ones are tracked.
+
+7:11
+·
+Maria Isabel Barriga
+They
+
+7:12
+·
+Christopher Teerlink
+can be tracked back to an order. And so Amazon
+
+7:15
+·
+Maria Isabel Barriga
+likes
+
+7:15
+·
+Christopher Teerlink
+those because they're very transparent and straightforward with
+
+7:19
+·
+Juan Loor
+how
+
+7:19
+·
+Christopher Teerlink
+to say, hey, this was a real purchase. So
+
+7:23
+·
+Maria Isabel Barriga
+should
+
+7:23
+·
+Christopher Teerlink
+feel good about that. Now, how to get
+
+7:26
+·
+Maria Isabel Barriga
+people
+
+7:27
+·
+Christopher Teerlink
+to. How to get people to purchase on Amazon. Let me show you something really quickly, and we will come back to your listing. I
+
+7:37
+·
+Juan Loor
+want to
+
+7:38
+·
+Christopher Teerlink
+show you now, Juan, this is gonna be a lot of repetition.
+
+7:41
+·
+Juan Loor
+That's fine.
+
+7:41
+·
+Christopher Teerlink
+Talked about the first day. But Maria,
+
+7:44
+·
+Juan Loor
+I want her to like, like, like, like see it, and I want her to listen to it as well, so that way she can have. She can have a better idea.
+
+7:51
+·
+Christopher Teerlink
+Perfect. And Maria, by all means, if there's a question that comes up, don't wait. Just interrupt me. It's totally fine. I'm talking.
+
+7:57
+·
+Maria Isabel Barriga
+Okay. Okay. Thank you.
+
+7:59
+·
+Juan Loor
+Yeah,
+
+7:59
+·
+Christopher Teerlink
+of course. So right here, this is the kind of the tip of the spear we work off of. There's kind of like four points to how we help people get sales on Amazon,
+
+8:10
+·
+Juan Loor
+which
+
+8:11
+·
+Christopher Teerlink
+is part of the reason why when I first brought up your products, I said there's actually several things that go into getting a sale on Amazon.
+
+8:19
+·
+Juan Loor
+It's
+
+8:19
+·
+Christopher Teerlink
+not just if your pictures look nice and if you're, you know, if you have reviews, there's your pricing matters relative to your competition. Now, early on, most people deal with a higher price point because they can't absorb the loss of a lower price point to compete with a. With another person that has higher sales velocity. So I say that just to say that that's normal. If so, don't, don't feel bad about that, right? If that's the case right now, now what we do is we take your information in your account and we, we analyze it and we basically, there's like a giant circle, like a, like a big data loop that's installed. Into your seller central account and we take the information on your account and we start to really analyze it pretty deeply. Now the normal thing to do here, and I, I only say that because I want you to understand kind of both sides of things. The, the, the most common scenario for analysis as it relates to PPC and maybe you've met with other companies and they've explained their process is to look at the data and then say, or let me bring up an example so I'm not just talking out loud. You can kind of see an example. This is called an N gram analysis. An engram analysis is a full picture view of your advertising on Amazon. So you've got terms right here, you've got chew toy or you've got competitor listings right here. These, These are called ASINs. So. Right. Juan, if you remember last time we talked about this example and so I'm going through the exact same example, but the, the idea is to A get to answers more quickly and B, save on wasted ad spend because early on there's a lot of waste.
+
+10:13
+·
+Juan Loor
+I, I
+
+10:14
+·
+Christopher Teerlink
+wish there was a better. It's just
+
+10:18
+·
+Juan Loor
+early
+
+10:18
+·
+Christopher Teerlink
+on the reason why there's waste is because it's just as valuable to know what doesn't work as what does work. And so the
+
+10:25
+·
+Juan Loor
+sooner
+
+10:25
+·
+Christopher Teerlink
+you can get to the answer, the better. Right. Because if, if you know that like X doesn't work, then you don't have to go there in the future. Right. But unfortunately
+
+10:35
+·
+Juan Loor
+you're
+
+10:35
+·
+Christopher Teerlink
+brand new. You have,
+
+10:36
+·
+Juan Loor
+you have
+
+10:36
+·
+Christopher Teerlink
+to know a little bit of that.
+
+10:38
+·
+Juan Loor
+Try
+
+10:38
+·
+Christopher Teerlink
+to avoid that as quickly as possible. And here's how. So this, this client of ours, he makes dog toys. Dog chew toys.
+
+10:46
+·
+Juan Loor
+Okay.
+
+10:47
+·
+Christopher Teerlink
+Toys for dogs that they really like their toys, they're aggressive, you know.
+
+10:53
+·
+Juan Loor
+Right.
+
+10:54
+·
+Christopher Teerlink
+So the most common way of analyzing this information is to say, hey, listen, for this
+
+11:00
+·
+Juan Loor
+toy
+
+11:00
+·
+Christopher Teerlink
+or for this term right here, Dog toys for aggressive chewers. Right. That's an advertising term. In the last week we've gotten seven clicks, we've spent 35, which is a lot. $5
+
+11:11
+·
+Juan Loor
+a click
+
+11:11
+·
+Christopher Teerlink
+is a lot. Yeah. Zero orders. So this probably seems familiar for you, Juan. Maria, the way that we avoid saying. And the most. Let me go back just a tiny step. The most common way of looking at this is saying, hey, we don't have a critical number of clicks. So we don't know if this search term is valuable and productive for us, which makes sense.
+
+11:36
+·
+Juan Loor
+It's a
+
+11:36
+·
+Christopher Teerlink
+very common and I would say a very popular form of PPC analysis. But the problem is when you have lots of terms and lots of competitor listings that you're advertising on. That theory, then says, if we came back here and said, well, let's wait until we get 20 clicks, that's another $65 in ad spend.
+
+12:00
+·
+Juan Loor
+And
+
+12:00
+·
+Christopher Teerlink
+when you multiply that across the. Lots of campaigns starts to be a lot of waste and it starts to be really upside down and very scary. That's what we
+
+12:07
+·
+Juan Loor
+try at
+
+12:08
+·
+Christopher Teerlink
+all costs to avoid. And the way that we avoid that, this is something that we do that is kind of next level
+
+12:14
+·
+Juan Loor
+and
+
+12:15
+·
+Christopher Teerlink
+gets the answers much more quickly. So, right. We look at them as a whole. So in, in this monogram analysis, where. Or monogram report, we're able to look at all terms based on a specific term. So since we know that our product is a dog chew toy for aggressive chewers, any term that includes the word aggressive in it is highly valuable for us and gives us a very quick snapshot. A second one right here, dogs. A third one, chewers. Right. So those are all very relative
+
+12:46
+·
+Juan Loor
+to
+
+12:46
+·
+Christopher Teerlink
+what we are doing now. Again, if you remember, this report right here is not months old, it's a week or two old.
+
+12:55
+·
+Juan Loor
+And
+
+12:56
+·
+Christopher Teerlink
+so we, right now, when we look at all terms including dogs, aggressive and chewers, we can see that we now have over two or about 200 orders or clicks. Sorry, 200 clicks. You can see that right here. 100 plus 43. Plus 43. We have
+
+13:13
+·
+Juan Loor
+18,
+
+13:14
+·
+Christopher Teerlink
+22, 25 orders. This was our spend.
+
+13:18
+·
+Juan Loor
+And
+
+13:18
+·
+Christopher Teerlink
+then let me just highlight all three of these so it's easier to see. Here's our ad sales ACOS conversion rate. So a conversion rate of about 10% isn't.
+
+13:29
+·
+Juan Loor
+It's
+
+13:29
+·
+Christopher Teerlink
+okay. It's not amazing.
+
+13:31
+·
+Juan Loor
+It's just
+
+13:32
+·
+Christopher Teerlink
+kind of average.
+
+13:33
+·
+Juan Loor
+Our
+
+13:34
+·
+Christopher Teerlink
+ACOS is 100, 206 and 263. That's never going to work. In fact, this, these third terms, chewers, that's almost three times the cost of the product. So you can see that there's like, hey, we got to make an adjustment here and quick.
+
+13:47
+·
+Juan Loor
+Right,
+
+13:48
+·
+Maria Isabel Barriga
+Right,
+
+13:49
+·
+Christopher Teerlink
+Maria, is that making sense?
+
+13:50
+·
+Maria Isabel Barriga
+Yes, yes, yes.
+
+13:52
+·
+Christopher Teerlink
+Okay, good. So at this point, what we're really trying to do is we're trying to decide if it's an advertising problem, meaning we don't have clicks, we don't have orders, we don't have impressions, we don't have conversion rate. We don't so. Or we're trying to average, or we're trying to figure out if this is like a messaging problem. Now,
+
+14:11
+·
+Juan Loor
+when
+
+14:11
+·
+Christopher Teerlink
+it's a messaging problem, we see that clicks are low. That's not the case here. But we also see the acos is high, conversion rate is low. So we can, rather than waiting a month or two, in a week or two, we can say, hey, listen, Juan, listen, Maria, like,
+
+14:27
+·
+Maria Isabel Barriga
+we
+
+14:28
+·
+Christopher Teerlink
+have a messaging problem. People don't understand what our product is or they're not understanding
+
+14:33
+·
+Juan Loor
+it
+
+14:33
+·
+Christopher Teerlink
+quickly enough.
+
+14:35
+·
+Juan Loor
+Does
+
+14:35
+·
+Christopher Teerlink
+that make sense?
+
+14:36
+·
+Maria Isabel Barriga
+Yeah.
+
+14:37
+·
+Christopher Teerlink
+Okay,
+
+14:38
+·
+Juan Loor
+perfect.
+
+14:39
+·
+Christopher Teerlink
+I'm glad we're on the same page here. Now, let me explain
+
+14:42
+·
+Juan Loor
+how
+
+14:42
+·
+Christopher Teerlink
+we go about that on a daily basis here. I'll kind of show it to you here, and then I'll show it on Amazon and on your product as well. So the kind of the quick way. And I don't want to say quick, but the way that we do this is. So I just kind of explained how we do the top half of this. This loop right here. And the whole goal of what we just talked about is getting to answers more quickly. Now in business, right, the faster you get to answers, the faster you can eliminate ways, the faster you can zero in on profitability. And so
+
+15:16
+·
+Juan Loor
+the
+
+15:16
+·
+Christopher Teerlink
+bottom half of this circle, right, like the top, the half that goes right here, is coming back to the listings. We view your listings as being basically married with your advertising. It's
+
+15:27
+·
+Juan Loor
+like
+
+15:27
+·
+Christopher Teerlink
+you can have your advertising, you can have your listing, but if, as you guys know, if they don't work together, then
+
+15:34
+·
+Juan Loor
+they're
+
+15:35
+·
+Christopher Teerlink
+not really going to get the best version. Right?
+
+15:38
+·
+Juan Loor
+Right.
+
+15:38
+·
+Christopher Teerlink
+And so we, we take care of both. Right? And so if you have the,
+
+15:44
+·
+Maria Isabel Barriga
+if you
+
+15:45
+·
+Christopher Teerlink
+understand the reasons why people are buying, you understand what they care about, if you give them those specific answers immediately, even from the beginning,
+
+15:53
+·
+Juan Loor
+then
+
+15:53
+·
+Christopher Teerlink
+they're more likely to click, they're more likely to purchase, they're more likely to become a customer. And in your case, best case scenario, they also subscribe. So that all sounds nice. Let me explain how we do that so that it, it makes sense. Part of the. And honestly, this is one thing that I really, I really love explaining.
+
+16:12
+·
+Juan Loor
+No,
+
+16:13
+·
+Christopher Teerlink
+we're not going to talk about Lord of the Rings right here. Oh,
+
+16:15
+·
+Juan Loor
+I don't have
+
+16:15
+·
+Christopher Teerlink
+you.
+
+16:17
+·
+Juan Loor
+We
+
+16:17
+·
+Christopher Teerlink
+got Lord of the Rings right here, but we're not going to go there. Maria. So
+
+16:22
+·
+Juan Loor
+the
+
+16:22
+·
+Christopher Teerlink
+way, the way that we
+
+16:23
+·
+Juan Loor
+do that
+
+16:24
+·
+Christopher Teerlink
+is from an advertising perspective. We look at your data, we already talked about that, but we start to figure out semantic cores. And right
+
+16:33
+·
+Juan Loor
+when
+
+16:33
+·
+Christopher Teerlink
+I say semantic cores, I mean,
+
+16:36
+·
+Juan Loor
+these
+
+16:36
+·
+Christopher Teerlink
+are groups of words like we just looked at in the engram analysis
+
+16:41
+·
+Juan Loor
+that
+
+16:41
+·
+Christopher Teerlink
+show us the reasons why people come to us. So
+
+16:45
+·
+Maria Isabel Barriga
+even
+
+16:46
+·
+Christopher Teerlink
+just coming back here,
+
+16:47
+·
+Juan Loor
+we
+
+16:48
+·
+Christopher Teerlink
+can look at this and we can say, listen, we know that we're not profitable on these terms, but
+
+16:55
+·
+Juan Loor
+these
+
+16:55
+·
+Christopher Teerlink
+terms right here
+
+16:57
+·
+Juan Loor
+give
+
+16:58
+·
+Christopher Teerlink
+us a lot of opportunities to get sales. So you were speaking about that at the top one,
+
+17:02
+·
+Juan Loor
+you
+
+17:03
+·
+Christopher Teerlink
+see people clicking, but they're not buying,
+
+17:05
+·
+Juan Loor
+right?
+
+17:06
+·
+Christopher Teerlink
+So
+
+17:06
+·
+Maria Isabel Barriga
+for,
+
+17:08
+·
+Juan Loor
+for,
+
+17:08
+·
+Christopher Teerlink
+right here, for your product, the, the difference between being like a nice listing and a nice product versus conversion
+
+17:17
+·
+Maria Isabel Barriga
+is
+
+17:17
+·
+Christopher Teerlink
+really understanding the reasons why people click and really understanding the reasons why they buy. And so
+
+17:23
+·
+Juan Loor
+the
+
+17:24
+·
+Christopher Teerlink
+first step
+
+17:24
+·
+Maria Isabel Barriga
+in
+
+17:25
+·
+Christopher Teerlink
+going ahead and solving those questions for you is, okay,
+
+17:31
+·
+Juan Loor
+why
+
+17:32
+·
+Christopher Teerlink
+are the reasons that they are.
+
+17:33
+·
+Juan Loor
+Sorry,
+
+17:34
+·
+Christopher Teerlink
+what are the reasons why they are clicking and coming to my listing? This right here is part of that process. And we know that because looking at the overall, this column right here, D. I'm
+
+17:45
+·
+Juan Loor
+going
+
+17:45
+·
+Christopher Teerlink
+to
+
+17:46
+·
+Juan Loor
+highlight
+
+17:46
+·
+Christopher Teerlink
+it right here. These top, these top words right here. I'll say maybe like these.
+
+17:54
+·
+Juan Loor
+We'll
+
+17:54
+·
+Christopher Teerlink
+go to like right here.
+
+17:55
+·
+Juan Loor
+That
+
+17:56
+·
+Christopher Teerlink
+makes up essentially 90% of the reason why people click. You see how this column just dwindles down to 1? Onesie twosies after about 10 or 15 terms.
+
+18:06
+·
+Juan Loor
+Right.
+
+18:07
+·
+Christopher Teerlink
+So we can assess right here. Listen, all. All words that fit into these categories are the reasons why people are coming to us. Now, on.
+
+18:18
+·
+Juan Loor
+On
+
+18:18
+·
+Christopher Teerlink
+the listing, you want to include that in your title, you want to include that in your infographics, and you want to include that in a way that people consume
+
+18:29
+·
+Juan Loor
+information
+
+18:30
+·
+Christopher Teerlink
+on
+
+18:30
+·
+Juan Loor
+Amazon.
+
+18:31
+·
+Christopher Teerlink
+And that's where the expertise comes in. Right? So understanding where people's eyes go, understanding where they click most consistently, understanding how to raise that awareness
+
+18:43
+·
+Juan Loor
+and
+
+18:43
+·
+Christopher Teerlink
+go from there. Maria, is this all making sense?
+
+18:46
+·
+Maria Isabel Barriga
+Yes.
+
+18:47
+·
+Christopher Teerlink
+Okay. Any questions?
+
+18:50
+·
+Juan Loor
+Okay.
+
+18:51
+·
+Christopher Teerlink
+You still being skeptical?
+
+18:55
+·
+Juan Loor
+No. The thing, it is like, you know, like I was telling you, you know, it's not that. It' just that, you know, when, when we had that person that helped us, you know, to. And it was, and it was just, I. We should have known that from the beginning because there was nowhere in the contract that said that they were supposed to, you know, find us a company, but a profitable company. You know what I mean?
+
+19:17
+·
+Maria Isabel Barriga
+So what
+
+19:18
+·
+Juan Loor
+they did is
+
+19:19
+·
+Christopher Teerlink
+they
+
+19:19
+·
+Juan Loor
+just found us. They just found us a customer. And the customer was selling about 300 products a month. And, and there were about six people selling in Amazon the same product, though I was
+
+19:29
+·
+Christopher Teerlink
+going to be
+
+19:30
+·
+Juan Loor
+competing with. So bas. I was. I was going to be competing for the buy box probably with about five or six people selling about 20 of those products a month. So that's not a business, you know,
+
+19:42
+·
+Christopher Teerlink
+so.
+
+19:42
+·
+Juan Loor
+So they were happy to tell me that, you know, oh, we found you a company. So here you go. And it's like, that's. I could have done that. That's not what I. That's not what I wanted, you know.
+
+19:51
+·
+Christopher Teerlink
+Yeah,
+
+19:52
+·
+Juan Loor
+Let
+
+19:52
+·
+Christopher Teerlink
+me ask
+
+19:52
+·
+Juan Loor
+you
+
+19:52
+·
+Christopher Teerlink
+this. Yeah,
+
+19:53
+·
+Juan Loor
+sorry, I
+
+19:54
+·
+Christopher Teerlink
+didn't mean to cut you off, Juan. No,
+
+19:55
+·
+Juan Loor
+no, go ahead, go ahead.
+
+19:56
+·
+Christopher Teerlink
+Let me ask you guys this qu. This question. Like, for you, what would you success feel like?
+
+20:01
+·
+Maria Isabel Barriga
+Like, you
+
+20:02
+·
+Christopher Teerlink
+know, you want to. You want to generate a business? What does that
+
+20:06
+·
+Juan Loor
+look like
+
+20:06
+·
+Christopher Teerlink
+for you?
+
+20:07
+·
+Juan Loor
+So the way that we spoke about last time, you know, I mean, our goal has always been to, you know, to be able to sell, you know, an average of about $10,000 a month, you know, selling as many products as we have to sell to be able to get to that, to that, to that number. Now, like you said earlier, you know, we are, we are at a certain price right now, which I don't know if that's the price that it's going. It might, it might be a little lower. It might be, you know, it might stay the same. I don't know that yet, you know, so in order for us to be able to. To be, you know, successful at this, we just want to be profitable. You know, if we're going to be
+
+20:45
+·
+Christopher Teerlink
+selling
+
+20:46
+·
+Juan Loor
+a thousand items, a thousand items a month, and I'm going to be making a profit of about
+
+20:52
+·
+Maria Isabel Barriga
+$5
+
+20:53
+·
+Juan Loor
+on each one of them, you know, that's $5,000 a month. So. So, you know, it's. It's still better than what I'm doing right now, obviously, but. But our goal is still to be able to make an average of about $10,000 a month. So if
+
+21:09
+·
+Christopher Teerlink
+we're
+
+21:09
+·
+Juan Loor
+gonna be selling the product, I'm making a profit of $5 each one of them. And now we have to sell 2,000 of those in order for us to be able to make to that. That's my goal. You know, I don't think it's not reachable. It's just that, you know, again, we're a new product, a new company. We are, you know, we're new in the business. We don't know much about Amazon. You know, we obviously thought it was gonna be a lot easier what I found out, you know, I mean, when I, when I started selling, people were like, oh, yeah, yeah, you just go to Costco, buy a pallet or something, put it on Amazon and you can
+
+21:42
+·
+Christopher Teerlink
+sell
+
+21:42
+·
+Juan Loor
+it, you
+
+21:42
+·
+Maria Isabel Barriga
+know? Yeah, it
+
+21:43
+·
+Juan Loor
+was like, you know, okay, yeah, that sounds, that sounds like, like perfect, you know, but then as soon as you start realizing this, hold on a second, this is not how it works, you know, and then, and then obviously, once you get into it now, you got to start doing the campaigns, which I didn't know anything about campaigns, advertising, or any of that that I needed to do, you know, so you start finding all these little things, and then next thing you know, it's like, okay, hold on. You know, so I think we're at that point right now where we need help.
+
+22:10
+·
+Christopher Teerlink
+Yeah.
+
+22:12
+·
+Juan Loor
+Maria,
+
+22:12
+·
+Christopher Teerlink
+your, your thoughts. I'd love to hear from
+
+22:14
+·
+Maria Isabel Barriga
+you. My English is very, very vital.
+
+22:17
+·
+Juan Loor
+I
+
+22:18
+·
+Maria Isabel Barriga
+don't know what to say.
+
+22:19
+·
+Christopher Teerlink
+That's okay. That's okay. Yeah, that's, that's totally fine. So, yes, Amazon is much more complex than I, than most people realize. And
+
+22:29
+·
+Juan Loor
+unfortunately,
+
+22:30
+·
+Christopher Teerlink
+I, I,
+
+22:31
+·
+Juan Loor
+I
+
+22:32
+·
+Christopher Teerlink
+hate that. You know, there's
+
+22:34
+·
+Juan Loor
+people
+
+22:34
+·
+Christopher Teerlink
+on YouTube that say, you
+
+22:36
+·
+Juan Loor
+know,
+
+22:36
+·
+Christopher Teerlink
+this one products made me like $50,000 a month.
+
+22:39
+·
+Juan Loor
+Right.
+
+22:41
+·
+Christopher Teerlink
+You know,
+
+22:44
+·
+Juan Loor
+and then
+
+22:44
+·
+Christopher Teerlink
+you find
+
+22:44
+·
+Juan Loor
+out that there is a whole bunch of scammers out there too, you know, so they're trying to get,
+
+22:48
+·
+Maria Isabel Barriga
+to get
+
+22:48
+·
+Juan Loor
+you, to get you to
+
+22:49
+·
+Christopher Teerlink
+buy the
+
+22:49
+·
+Juan Loor
+product, you know, and then, and then next thing you know, that they're not even a company, you know, they're just trying to take your money. So it's been, it's been a long journey, you know, since we, since we started. And we've, we spend a lot of time, you know, figuring it out. We've already in here, so I, we don't want to give up, you know, so we want to
+
+23:06
+·
+Christopher Teerlink
+know,
+
+23:07
+·
+Juan Loor
+we want to make sure that, you know, if we're going to partner with someone, you know that that it becomes it becomes a business and it becomes profitable for
+
+23:14
+·
+Christopher Teerlink
+you
+
+23:14
+·
+Juan Loor
+know for you guys. You know in the sense that you know we'll we'll be paying you on a monthly basis for this to continue doing going the right way and for us to be able to finally start selling and to finally see you know the fruits of all these effort you
+
+23:31
+·
+Christopher Teerlink
+Mm and and as a as a quick reminder and for you Maria for
+
+23:36
+·
+Juan Loor
+just
+
+23:36
+·
+Christopher Teerlink
+kind of for your information so our the re
+
+23:40
+·
+Juan Loor
+part of
+
+23:40
+·
+Christopher Teerlink
+the reason why we don't take on everybody is because
+
+23:44
+·
+Juan Loor
+you
+
+23:45
+·
+Christopher Teerlink
+know we we want to invest in brands that are committed to becoming you know
+
+23:51
+·
+Juan Loor
+they want
+
+23:51
+·
+Christopher Teerlink
+they want to do exactly what you're doing. They want to be profitable. They want to be like a legitimate brand. They want to be selling for us to sell products. That's not really the goal here. We want to work with people. People that want to
+
+24:04
+·
+Juan Loor
+make
+
+24:04
+·
+Christopher Teerlink
+big brands and, and full transparency. You know, when you are doing a hundred thousand a month and we're making 3, $4,000 in commission, you know, that's where we're
+
+24:16
+·
+Juan Loor
+healthy
+
+24:16
+·
+Christopher Teerlink
+as a company. And
+
+24:18
+·
+Juan Loor
+you
+
+24:18
+·
+Christopher Teerlink
+are, you are even more healthy as a company, you know,
+
+24:21
+·
+Juan Loor
+so
+
+24:22
+·
+Christopher Teerlink
+that's, that's the goal, you know, that's the goal every time, you know, I'm, I'm asked to be like, hey, listen, or Juan and Maria, the right mindset to
+
+24:31
+·
+Maria Isabel Barriga
+grow
+
+24:31
+·
+Christopher Teerlink
+to a hundred thousand a month,
+
+24:33
+·
+Juan Loor
+you
+
+24:33
+·
+Christopher Teerlink
+know,
+
+24:33
+·
+Juan Loor
+and
+
+24:34
+·
+Christopher Teerlink
+go from there. So at the management, you know, we, we certainly are here to make you grow. And that's our, that's our
+
+24:46
+·
+Juan Loor
+goal. You
+
+24:47
+·
+Christopher Teerlink
+know, we, we want to make sure that you turn into a profitable venture and a company that is well on its way and, and is setting, setting, you know, doing really well, really healthy.
+
+25:01
+·
+Juan Loor
+Yeah, I mean the goal, like I said, the goal is not just to, to stay with this. Like I was telling you last time, you know, I wanna, I wanna bring different Asins as well, you know, not just
+
+25:09
+·
+Christopher Teerlink
+this,
+
+25:10
+·
+Juan Loor
+but you know, I have in mind and I've already, I've already talked to the distributors on that, you know, like, like multivitamin and it's all for or for dogs, you know, but I want to stay in that same, the same field.
+
+25:21
+·
+Maria Isabel Barriga
+So,
+
+25:21
+·
+Juan Loor
+so multivitamins. I got probiotics. We got this one which is for the hip and joint and there's also another one that it's for, you know, for
+
+25:28
+·
+Christopher Teerlink
+the dogs
+
+25:29
+·
+Juan Loor
+to be calmed. And you know, so, so we have, we have, you know, we have other ideas that we want to continue, you know,
+
+25:36
+·
+Christopher Teerlink
+bringing
+
+25:37
+·
+Juan Loor
+in. And then eventually, like I said, eventually, not just for, for, for, for us, but you know, in your case, you know, if you guys can help us with this, then, then we can bring the other, the other one and then that'll be another Asin for you guys and then we can
+
+25:49
+·
+Christopher Teerlink
+bring the
+
+25:50
+·
+Juan Loor
+other one and then that'll be just another one for. So, you know, it, it. The idea is to grow. The idea is for us to be able to stop doing what we're doing. You know, me not living in Texas and moving back to Miami and then live off of of whatever our, our Amazon store will be able to do for us. So that's
+
+26:07
+·
+Christopher Teerlink
+the main
+
+26:08
+·
+Juan Loor
+goal.
+
+26:08
+·
+Christopher Teerlink
+Perfect now.
+
+26:11
+·
+Juan Loor
+Perfect. Are
+
+26:12
+·
+Christopher Teerlink
+you guys, let me ask you about reinvestment. Are you guys willing to reinvest back in, to, to growth?
+
+26:21
+·
+Juan Loor
+Yeah. Yeah, yeah, yeah, that's the, that's the plan.
+
+26:33
+·
+Maria Isabel Barriga
+Yeah,
+
+26:33
+·
+Juan Loor
+that's what she says, you know, obviously, we gotta. We gotta see results, you know, to continue.
+
+26:37
+·
+Christopher Teerlink
+Yeah, of course.
+
+26:38
+·
+Maria Isabel Barriga
+Of
+
+26:39
+·
+Christopher Teerlink
+course.
+
+26:39
+·
+Juan Loor
+Yeah.
+
+26:40
+·
+Christopher Teerlink
+So just being. Just kind of just being straight, like, to do, like 20,000amonth. Well, let me say it this way. When clients are growing,
+
+26:55
+·
+Juan Loor
+and
+
+26:55
+·
+Christopher Teerlink
+growth really depends on where you want to be, if your first
+
+26:58
+·
+Juan Loor
+benchmark
+
+26:59
+·
+Christopher Teerlink
+for getting out of kind of the launch phase
+
+27:01
+·
+Juan Loor
+is,
+
+27:02
+·
+Christopher Teerlink
+let's say, 10,000. Thousand a month, then 0 to 10 or where you are to 10
+
+27:07
+·
+Juan Loor
+is
+
+27:07
+·
+Christopher Teerlink
+the launch phase.
+
+27:09
+·
+Juan Loor
+And
+
+27:09
+·
+Christopher Teerlink
+so for launch, I, we usually tell people that you should plan on about a 30 ACOS. So
+
+27:17
+·
+Juan Loor
+as
+
+27:17
+·
+Christopher Teerlink
+you are, as you are in the launch phase, plan on about 30% of sales in advertising,
+
+27:23
+·
+Juan Loor
+right.
+
+27:23
+·
+Christopher Teerlink
+Then
+
+27:24
+·
+Juan Loor
+from
+
+27:24
+·
+Christopher Teerlink
+there, the second phase of a product's life cycle is growth.
+
+27:29
+·
+Juan Loor
+And
+
+27:29
+·
+Christopher Teerlink
+so if Your goal is 50,000amonth, everything between 10,000 and 50,000 is growth.
+
+27:38
+·
+Juan Loor
+Correct.
+
+27:39
+·
+Christopher Teerlink
+So during growth, we usually tell people that you should plan on about 20% of sales to go back into advertising.
+
+27:48
+·
+Juan Loor
+Correct.
+
+27:49
+·
+Christopher Teerlink
+And so if you think about that, right, like that's some reinvestment.
+
+27:53
+·
+Juan Loor
+Like
+
+27:53
+·
+Christopher Teerlink
+that's not money that's coming out of your bank account or your personal bank account. It's money.
+
+27:57
+·
+Juan Loor
+Right.
+
+27:59
+·
+Christopher Teerlink
+You have to dedicate towards growth. And then if your goal is 50,000amonth, when you hit 50,000amonth,
+
+28:04
+·
+Juan Loor
+then
+
+28:04
+·
+Christopher Teerlink
+you can plan on about 10%
+
+28:07
+·
+Juan Loor
+of
+
+28:07
+·
+Christopher Teerlink
+your ad spend in, in maintenance and advertising. So
+
+28:13
+·
+Maria Isabel Barriga
+just think
+
+28:13
+·
+Christopher Teerlink
+about that as your. And it's okay, whenever you're launching a brand and launching new products to think of them as kind of different businesses, because there are different stages.
+
+28:21
+·
+Maria Isabel Barriga
+But
+
+28:22
+·
+Christopher Teerlink
+I just want you to think about it in that way. It's like, you know, if this product is at 50,000,
+
+28:27
+·
+Maria Isabel Barriga
+you know,
+
+28:27
+·
+Christopher Teerlink
+here's what we should plan on for Aspen for that product.
+
+28:30
+·
+Juan Loor
+But
+
+28:30
+·
+Christopher Teerlink
+then with the second product, they're at 12,000 and they're in growth.
+
+28:34
+·
+Maria Isabel Barriga
+So
+
+28:34
+·
+Juan Loor
+I have to
+
+28:34
+·
+Christopher Teerlink
+think about them differently from an advertiser,
+
+28:36
+·
+Juan Loor
+Correct? Exactly.
+
+28:38
+·
+Christopher Teerlink
+So I just want to. Yeah, like you guys, I mean, I, I think you guys have a good mindset, right?
+
+28:45
+·
+Juan Loor
+You
+
+28:45
+·
+Christopher Teerlink
+understand that,
+
+28:47
+·
+Juan Loor
+you
+
+28:47
+·
+Christopher Teerlink
+know, you have to reinvest, you have to, you have to give the brand an opportunity to go. And for us,
+
+28:56
+·
+Maria Isabel Barriga
+with
+
+28:56
+·
+Christopher Teerlink
+that mindset, it
+
+28:57
+·
+Maria Isabel Barriga
+gives
+
+28:57
+·
+Christopher Teerlink
+us much more, many more tools, or I don't want to say wiggle room, but like, it gives us more resources to get you the results that you're looking for. Unfortunately, sometimes people think that if you spend
+
+29:09
+·
+Maria Isabel Barriga
+fifteen
+
+29:09
+·
+Christopher Teerlink
+hundred dollars, you're going to do three thousand or thirty thousand in sales, which can happen, but it's rare, right?
+
+29:16
+·
+Juan Loor
+It's
+
+29:16
+·
+Christopher Teerlink
+not the norm. Right.
+
+29:21
+·
+Christopher Teerlink
+Okay, so let me come, let me come back. That you guys, you guys have a really good mindset for growth.
+
+29:28
+·
+Juan Loor
+We
+
+29:28
+·
+Christopher Teerlink
+were talking about how we generate sales for you and how we warm up the customers before they ever get to your listing. And this is one thing that we do
+
+29:37
+·
+Maria Isabel Barriga
+for
+
+29:37
+·
+Christopher Teerlink
+people. I'm frozen. Sorry. I'll be back. We'll be back. Here we come. So
+
+29:47
+·
+Christopher Teerlink
+when it comes to. Let me bring us back over to the conversation
+
+29:50
+·
+Maria Isabel Barriga
+so
+
+29:50
+·
+Christopher Teerlink
+you can see what I'm talking about. I like this. Kind of like.
+
+29:55
+·
+Christopher Teerlink
+What's it called? Stop motion version of sharing our screen.
+
+30:00
+·
+Juan Loor
+Okay,
+
+30:00
+·
+Christopher Teerlink
+Right,
+
+30:01
+·
+Juan Loor
+okay.
+
+30:03
+·
+Christopher Teerlink
+So for us, we usually go with about 30 to 40% of your ad budget. In sponsor brand video spot, there's three. There's three types of ads on Amazon that you can really lean into. It's not loading, so I can't really show you, but three ad types. Right? So we have sponsored products right here on the left. Sponsored brands and then
+
+30:26
+·
+Maria Isabel Barriga
+sponsored
+
+30:26
+·
+Christopher Teerlink
+display. And so each of those three different types of ad types are available whenever you are brand registered. Now, if I remember correctly, you guys are brand registered, correct?
+
+30:39
+·
+Juan Loor
+Correct, yes.
+
+30:41
+·
+Christopher Teerlink
+Okay. Yeah, I thought so. So that's, that's not a problem with. So you have, you have access to each of these
+
+30:49
+·
+Maria Isabel Barriga
+kinds.
+
+30:50
+·
+Christopher Teerlink
+Now,
+
+30:50
+·
+Juan Loor
+looking
+
+30:51
+·
+Christopher Teerlink
+at your listing, it looks like we need to get your store created. Is that right?
+
+30:57
+·
+Juan Loor
+Meaning what?
+
+31:00
+·
+Christopher Teerlink
+So, so the fact that it says brand come more. There's. Let me show you just, I
+
+31:06
+·
+Juan Loor
+don't know
+
+31:06
+·
+Christopher Teerlink
+a better way of explaining it than showing you. So let me show you real
+
+31:09
+·
+Juan Loor
+fast. Okay. Huh.
+
+31:16
+·
+Christopher Teerlink
+Okay, let's go to, like, protein,
+
+31:21
+·
+Juan Loor
+an
+
+31:21
+·
+Christopher Teerlink
+easy one.
+
+31:26
+·
+Christopher Teerlink
+Okay, let's see. So let me just click on this one. They're big. I'm sure that they're going to have what we're looking for. So coming over here, just a really quick indicator that the store hasn't been set up is right here. It says, visit the Optimum Nutrition Store. Can you see
+
+31:46
+·
+Maria Isabel Barriga
+okay.
+
+31:49
+·
+Christopher Teerlink
+Okay. The picture popped out, so that's fine. So that means that their store is created. If I click on this right here, it'll take me to their store. The
+
+32:01
+·
+Juan Loor
+biggest
+
+32:02
+·
+Christopher Teerlink
+reason why I bring up the store is because the store makes a brand feel like an established brand as opposed to selling a product.
+
+32:11
+·
+Juan Loor
+Okay.
+
+32:12
+·
+Christopher Teerlink
+When I click on
+
+32:12
+·
+Juan Loor
+that,
+
+32:13
+·
+Christopher Teerlink
+it brings me over here to their store
+
+32:15
+·
+Juan Loor
+and it
+
+32:15
+·
+Christopher Teerlink
+shows, yada, yada. The other thing, strategically and again, I'm trying to be straightforward with you guys. I'm not trying to, you know, make anybody feel bad. I'm just trying to be straightforward because I want you guys to
+
+32:27
+·
+Juan Loor
+know
+
+32:28
+·
+Christopher Teerlink
+everything that we're working with here. So the other thing about the store is this gives you more real estate for ranking
+
+32:35
+·
+Juan Loor
+on
+
+32:35
+·
+Christopher Teerlink
+Amazon. So,
+
+32:38
+·
+Juan Loor
+you
+
+32:38
+·
+Christopher Teerlink
+know, whenever you see the brands that are doing 20,000 units a month, it's not everything, but part of that is having a store because
+
+32:47
+·
+Maria Isabel Barriga
+they
+
+32:47
+·
+Christopher Teerlink
+have all this real estate for their products to be able to
+
+32:50
+·
+Juan Loor
+be
+
+32:51
+·
+Christopher Teerlink
+found, if that
+
+32:53
+·
+Juan Loor
+makes
+
+32:53
+·
+Christopher Teerlink
+sense.
+
+32:54
+·
+Juan Loor
+Yeah.
+
+32:54
+·
+Christopher Teerlink
+So when I come back over here to your listing.
+
+32:59
+·
+Juan Loor
+No, we don't have a store yet.
+
+33:01
+·
+Christopher Teerlink
+Yeah.
+
+33:02
+·
+Maria Isabel Barriga
+So
+
+33:02
+·
+Christopher Teerlink
+I just want to point that out. Right. That's something to put on the shelf
+
+33:05
+·
+Juan Loor
+and go
+
+33:06
+·
+Christopher Teerlink
+from there. When I click on the brand Kamur,
+
+33:08
+·
+Juan Loor
+it
+
+33:08
+·
+Christopher Teerlink
+takes me to anything that has the name Kamor in it on
+
+33:12
+·
+Juan Loor
+products. Right.
+
+33:14
+·
+Christopher Teerlink
+And then there's other products as well.
+
+33:16
+·
+Maria Isabel Barriga
+Right.
+
+33:16
+·
+Christopher Teerlink
+So it makes, it makes the products feel more like a product as opposed to an established brand.
+
+33:23
+·
+Juan Loor
+Right. Okay.
+
+33:24
+·
+Maria Isabel Barriga
+From a
+
+33:24
+·
+Christopher Teerlink
+shopping perspective,
+
+33:26
+·
+Juan Loor
+it
+
+33:26
+·
+Christopher Teerlink
+just makes you feel more credible. That's all it
+
+33:28
+·
+Maria Isabel Barriga
+is.
+
+33:29
+·
+Christopher Teerlink
+Again, I just want to put that on the shelf and think about that a little bit later. But I wanted to point that out
+
+33:34
+·
+Juan Loor
+from
+
+33:34
+·
+Christopher Teerlink
+a strategy perspective. It's something that allows you to be able to be found and be more credible.
+
+33:42
+·
+Juan Loor
+Okay.
+
+33:43
+·
+Christopher Teerlink
+Even if
+
+33:43
+·
+Juan Loor
+you only have one product right now for sale, that's
+
+33:46
+·
+Christopher Teerlink
+fine.
+
+33:47
+·
+Juan Loor
+Just advertise that product.
+
+33:49
+·
+Christopher Teerlink
+Yeah, that's fine.
+
+33:50
+·
+Juan Loor
+We
+
+33:50
+·
+Christopher Teerlink
+work with, we work with people on one product all the time. And you can still create a store with one product.
+
+33:57
+·
+Juan Loor
+You
+
+33:57
+·
+Christopher Teerlink
+just have more.
+
+33:59
+·
+Juan Loor
+You
+
+33:59
+·
+Christopher Teerlink
+can kind of lean more into the idea of the unique selling points and what makes it different.
+
+34:05
+·
+Juan Loor
+Right.
+
+34:05
+·
+Christopher Teerlink
+Like active lifestyle shop now. Advanced fitness shop. You get the idea,
+
+34:11
+·
+Juan Loor
+right?
+
+34:11
+·
+Christopher Teerlink
+Weight
+
+34:12
+·
+Juan Loor
+gainer
+
+34:12
+·
+Christopher Teerlink
+shop now anyways, you get the idea. So. Okay, coming back over here now, as it relates to advertising, we use sponsored brand video to open up the top of the funnel for you. The funnel being the amount of people that see your listing
+
+34:28
+·
+Maria Isabel Barriga
+with
+
+34:29
+·
+Christopher Teerlink
+sponsor brand video. When I'm on Amazon, Sponsored brand video is right here at the top whenever I type in a search term. So we're going to go back out to the. What's called a search find buy, and we're going to click on this again,
+
+34:43
+·
+Juan Loor
+protein.
+
+34:43
+·
+Christopher Teerlink
+And right at the top you'll see right here, this is a sponsor brand creative. Right at the top, this is actually sponsor brand display.
+
+34:52
+·
+Juan Loor
+Huh.
+
+34:54
+·
+Christopher Teerlink
+And
+
+34:54
+·
+Juan Loor
+the
+
+34:55
+·
+Christopher Teerlink
+reason why it's display or video is simply because if it's a picture or a video.
+
+35:00
+·
+Juan Loor
+Right. You
+
+35:01
+·
+Christopher Teerlink
+know,
+
+35:01
+·
+Juan Loor
+don't
+
+35:02
+·
+Christopher Teerlink
+need to make things overly complicated here.
+
+35:04
+·
+Maria Isabel Barriga
+This
+
+35:04
+·
+Christopher Teerlink
+is,
+
+35:05
+·
+Juan Loor
+this is
+
+35:05
+·
+Christopher Teerlink
+a sponsored brand display because Naked Way has paid to be at the top of the advertising placement right here with a sponsor brand display
+
+35:15
+·
+Juan Loor
+on
+
+35:15
+·
+Christopher Teerlink
+the search term protein.
+
+35:18
+·
+Juan Loor
+Okay.
+
+35:18
+·
+Christopher Teerlink
+So
+
+35:19
+·
+Juan Loor
+coming
+
+35:19
+·
+Christopher Teerlink
+back over here, what we do is we try to make it as easy as possible for people to understand what your product is. Now let me zoom in really quickly.
+
+35:31
+·
+Juan Loor
+There
+
+35:31
+·
+Christopher Teerlink
+are lots of people that do advertising on Amazon and that's great, but there are only so many people that do advertising that make it really easy and warm up your customer before they ever come to your listing. What
+
+35:42
+·
+Juan Loor
+I
+
+35:42
+·
+Christopher Teerlink
+mean by that is, and this is obviously an example, it's not a one to one, but the example here is, listen, we have a ball that is a massage ball.
+
+35:52
+·
+Juan Loor
+And
+
+35:52
+·
+Christopher Teerlink
+we as the brand owners, feel like our massage ball can be used for your back.
+
+35:57
+·
+Juan Loor
+And
+
+35:58
+·
+Christopher Teerlink
+so when I put a video out there that says that. That shows people using my massage ball. It's a really nice video, right? And attract clearly a fit, attractive woman, maybe like even my ideal client profile.
+
+36:13
+·
+Juan Loor
+I
+
+36:13
+·
+Christopher Teerlink
+want females that are fit and deal with muscle soreness because they're in the gym and they're active. That's great.
+
+36:20
+·
+Juan Loor
+But
+
+36:20
+·
+Christopher Teerlink
+what I'm saying is, is that whenever we rank on those terms that are the most highly relevant. Again, going back to that list of terms that I showed you,
+
+36:29
+·
+Juan Loor
+right?
+
+36:30
+·
+Christopher Teerlink
+The top, that make up like 90% of the reason why people are coming to you.
+
+36:34
+·
+Juan Loor
+When
+
+36:34
+·
+Christopher Teerlink
+on Amazon, those lists, those terms look like this, right? Massage ball for shoulder. My massage ball is meant for your shoulder, but
+
+36:43
+·
+Juan Loor
+I'm
+
+36:43
+·
+Christopher Teerlink
+not showing you that and I'm not telling you that whenever advertising. And so when people start to click on the listing,
+
+36:54
+·
+Juan Loor
+they
+
+36:54
+·
+Christopher Teerlink
+still have to figure out if my massage ball will massage their shoulder. And so
+
+36:59
+·
+Juan Loor
+what we
+
+37:00
+·
+Christopher Teerlink
+prefer to do is we prefer to just make it really easy for you to know. Again, here's another term from the end ground analysis that makes sense for your product. And so this is a massage ball for your back. Now, we want people to know that this is for my back. When I'm searching for a massage ball for my back. That's very.
+
+37:19
+·
+Maria Isabel Barriga
+That's
+
+37:20
+·
+Christopher Teerlink
+something that's like, can we agree upon that? Right? Like,
+
+37:23
+·
+Juan Loor
+if I
+
+37:24
+·
+Christopher Teerlink
+make a massage ball and I want people to massage their back, I want them to know that they can massage their back. Can we agree on that?
+
+37:30
+·
+Juan Loor
+Yeah.
+
+37:32
+·
+Christopher Teerlink
+Okay. Yeah. So the best way to do that is to just tell them. So right here we show a picture of the woman using the massage ball on her back, and she's happy about it. We tell them that it's for the lower back.
+
+37:45
+·
+Juan Loor
+We
+
+37:45
+·
+Christopher Teerlink
+even go so far as to tell them that it's heated and it feels amazing. Now,
+
+37:51
+·
+Juan Loor
+to
+
+37:51
+·
+Christopher Teerlink
+do that, you have to create a different piece of creative for every search term right here, right? So there's sometimes 50, even as many as 100 search terms that you're trying to rank for and you're trying to get conversions for.
+
+38:04
+·
+Juan Loor
+And
+
+38:04
+·
+Christopher Teerlink
+so you have to create
+
+38:06
+·
+Maria Isabel Barriga
+a piece
+
+38:06
+·
+Christopher Teerlink
+of creative like this that is specific to every search term. Now, I don't want to. I don't want you to be like, holy cow, how do we do that?
+
+38:16
+·
+Juan Loor
+Right. I
+
+38:16
+·
+Christopher Teerlink
+was going to
+
+38:17
+·
+Juan Loor
+ask you that. Just that. So in other words, it depends. If we have a hundred search terms, we got to do a hundred, 100 advertising for each search search term. So in this case, it's for the bag, but if we do another one for the. For the shoulder. There should be another one that specifically says that this is for the shoulder.
+
+38:31
+·
+Christopher Teerlink
+Yes. Yes.
+
+38:33
+·
+Juan Loor
+Okay.
+
+38:34
+·
+Christopher Teerlink
+So the idea is the customer doesn't have to figure out if it's for the shoulder or the. For the back when I'm
+
+38:39
+·
+Juan Loor
+searching
+
+38:40
+·
+Christopher Teerlink
+for a massage ball. And so we. We do this for people. Now, I'll tell you right now, Juan, because the last time we spoke, the price that I quoted for you does not include
+
+38:51
+·
+Juan Loor
+us
+
+38:51
+·
+Christopher Teerlink
+creating content for you.
+
+38:54
+·
+Juan Loor
+Correct.
+
+38:54
+·
+Christopher Teerlink
+And I did that because I didn't want you. Like, I know that finances are very important, so I went to the. The lowest price point possible right
+
+39:03
+·
+Juan Loor
+out
+
+39:03
+·
+Christopher Teerlink
+of the
+
+39:03
+·
+Juan Loor
+gate. Right
+
+39:05
+·
+Christopher Teerlink
+at the price point that we talked about, that does not include content.
+
+39:10
+·
+Juan Loor
+And so I
+
+39:10
+·
+Christopher Teerlink
+want to speak to that now, saying in that situation, what we do is we work with people
+
+39:16
+·
+Juan Loor
+to
+
+39:16
+·
+Christopher Teerlink
+help them to be able to create content.
+
+39:18
+·
+Maria Isabel Barriga
+And
+
+39:19
+·
+Christopher Teerlink
+I'll tell you, this piece of content right here, actually the only thing that we do is we switch up the picture
+
+39:27
+·
+Juan Loor
+and
+
+39:27
+·
+Christopher Teerlink
+we switch up the wording. So this is a video, but the only thing that this is on a video is the red lines coming off of the ball radiating out, showing that it's heated.
+
+39:38
+·
+Juan Loor
+And
+
+39:38
+·
+Christopher Teerlink
+so we typically, we like to create these pieces of content really quickly and it's not something that happens overnight. So I don't want you to be like, holy crap, how am I gonna, how am I gonna do that? That's a
+
+39:51
+·
+Juan Loor
+lot to
+
+39:51
+·
+Christopher Teerlink
+do,
+
+39:52
+·
+Juan Loor
+yada yada.
+
+39:54
+·
+Christopher Teerlink
+So we work with our clients and honestly, sometimes we, we kind of talk them through step by step how to do this.
+
+40:03
+·
+Juan Loor
+The
+
+40:03
+·
+Christopher Teerlink
+idea that I want you to get from this is, you know, we don't say, okay, Juan, peace, like we're going to do advertising. You do content, hope it works. Like that's not the goal. Rather, what we do is we say, hey, we're doing advertising, we're taking over generating sales for you. But here's how we want you to create this picture.
+
+40:23
+·
+Juan Loor
+Here's
+
+40:24
+·
+Christopher Teerlink
+what it should say say.
+
+40:25
+·
+Maria Isabel Barriga
+Here's
+
+40:26
+·
+Christopher Teerlink
+what the information is saying. We're a team here. Let's get across the finish line together.
+
+40:32
+·
+Juan Loor
+Okay. Makes
+
+40:33
+·
+Christopher Teerlink
+sense.
+
+40:34
+·
+Juan Loor
+Yes.
+
+40:35
+·
+Christopher Teerlink
+Okay, perfect. So from an advertising perspective, Maria, you like that. Does that make sense?
+
+40:42
+·
+Maria Isabel Barriga
+Ya. Pero quiero preguntar. Si es que ellos hacen todo eso?
+
+40:47
+·
+Juan Loor
+Ellos hacen te ayudan. Pero ellos te cobran extra. Si es que nosotros queremos que ellos nos hagan eso. Entonces, tenemos dos opciones o pagamos. Por eso nos cuesta un poco más o lo hacemos nosotros y ellos nos ayudan a hacerlo. Y
+
+41:01
+·
+Maria Isabel Barriga
+ese cuánto no ha dicho. Cuánto es? No
+
+41:03
+·
+Juan Loor
+después, después.
+
+41:06
+·
+Maria Isabel Barriga
+Ok.
+
+41:06
+·
+Juan Loor
+Yeah, she was just wondering if, you know, if you guys, what you were just talking about right now, if you guys are doing that or if you guys can do that and then obviously, how much extra would that be? So. So I told
+
+41:19
+·
+Christopher Teerlink
+him, you
+
+41:20
+·
+Juan Loor
+know, we'll figure it out.
+
+41:22
+·
+Christopher Teerlink
+Yeah, I mean, I will talk you through all of that. Happen again. Just so you know, I started at the lowest price point because of the current finances.
+
+41:34
+·
+Juan Loor
+No, that's fine.
+
+41:35
+·
+Christopher Teerlink
+So from here, Right. So like, we've talked about understanding the reasons why customers buy. Oh, let me zoom out. We talked about the reasons why customer. We zeroing in on the reasons why customers
+
+41:49
+·
+Juan Loor
+buy.
+
+41:50
+·
+Christopher Teerlink
+I zoomed in really far. There we go. The next thing is we focus very heavily on click through rate
+
+41:56
+·
+Juan Loor
+and
+
+41:56
+·
+Christopher Teerlink
+conversion rate. Now,
+
+41:58
+·
+Juan Loor
+when I
+
+41:58
+·
+Christopher Teerlink
+say click through rate and conversion rate, do those make sense to you? Is that something that you guys understand what they are and what they do?
+
+42:05
+·
+Juan Loor
+Yeah, I, I do like the click to rate and the conversion rate. I, I, I have an understanding of that.
+
+42:09
+·
+Maria Isabel Barriga
+Okay,
+
+42:11
+·
+Christopher Teerlink
+perfect. Then I'll skip what they are and I'll go right to how we, how we go about optimizing those for our customers.
+
+42:19
+·
+Juan Loor
+Okay,
+
+42:19
+·
+Christopher Teerlink
+so from a
+
+42:20
+·
+Maria Isabel Barriga
+click
+
+42:20
+·
+Christopher Teerlink
+through rate perspective, here's an example. We had a customer come to us and again, Juan, this is, this is where I showed you. Sean. I'm doing the exact same thing so that we don't have
+
+42:29
+·
+Juan Loor
+any
+
+42:29
+·
+Christopher Teerlink
+new information.
+
+42:31
+·
+Juan Loor
+Right,
+
+42:31
+·
+Christopher Teerlink
+right. So like you remember, we talked about this broom, it was a 36 inch broom, but it was $90. Right. Normal broom, $14. A 24 inch industrial broom for $80
+
+42:42
+·
+Juan Loor
+next to
+
+42:43
+·
+Christopher Teerlink
+a 26 and a $14 broom, that's obviously a challenge because it's
+
+42:47
+·
+Juan Loor
+much
+
+42:47
+·
+Christopher Teerlink
+more expensive. And so this is, this is a point where I want to pause
+
+42:51
+·
+Juan Loor
+and
+
+42:51
+·
+Christopher Teerlink
+I want to say to you that price point
+
+42:54
+·
+Maria Isabel Barriga
+doesn't
+
+42:54
+·
+Christopher Teerlink
+have to be the end all, be all on Amazon.
+
+42:58
+·
+Juan Loor
+Right.
+
+42:58
+·
+Christopher Teerlink
+In fact, I'll tell you this right now when it makes sense. Our strategy as often as possible is to raise the price for our customers so that their margins are increased.
+
+43:09
+·
+Juan Loor
+Right
+
+43:09
+·
+Christopher Teerlink
+now,
+
+43:10
+·
+Juan Loor
+sometimes,
+
+43:10
+·
+Christopher Teerlink
+sometimes that delayed, sometimes that doesn't make sense. But that's something that we, that we strive to do for every customer because obviously you're going to make more money when you charge more money.
+
+43:19
+·
+Juan Loor
+That's
+
+43:19
+·
+Christopher Teerlink
+part of
+
+43:20
+·
+Juan Loor
+the
+
+43:20
+·
+Christopher Teerlink
+goal.
+
+43:21
+·
+Juan Loor
+Right. Part
+
+43:21
+·
+Christopher Teerlink
+of the strategy.
+
+43:22
+·
+Juan Loor
+And
+
+43:23
+·
+Christopher Teerlink
+you just kind of like coming back to this picture and also combining those two.
+
+43:27
+·
+Maria Isabel Barriga
+The
+
+43:28
+·
+Christopher Teerlink
+way you do that is when you're at the top and you have a store and you're getting sales velocity, you have lots of reviews,
+
+43:35
+·
+Juan Loor
+your
+
+43:35
+·
+Christopher Teerlink
+Amazon's ranking you for 100, 200, 300 search terms at the top of the page. And someone is looking for hip and joint supplements for dogs. And they see you four, five, six, seven times as they're trying to find one that fits what they're looking for for their customer or for their dog. They, they believe that you are credible, that you're a good product, that
+
+43:58
+·
+Juan Loor
+you are
+
+43:59
+·
+Christopher Teerlink
+a real company and one that they can trust. And so then you can charge a higher price point.
+
+44:04
+·
+Juan Loor
+I
+
+44:04
+·
+Christopher Teerlink
+don't want to, I don't want to promise that,
+
+44:06
+·
+Maria Isabel Barriga
+you know,
+
+44:07
+·
+Christopher Teerlink
+it makes Sense to charge 34.95 by January,
+
+44:11
+·
+Juan Loor
+but
+
+44:11
+·
+Christopher Teerlink
+maybe by maybe down the road that does make sense because you're so credible and you're doing such a great job for your customers, you know.
+
+44:17
+·
+Juan Loor
+Right. Okay. And
+
+44:19
+·
+Christopher Teerlink
+that would certainly be a goal. Excuse me just a second.
+
+44:25
+·
+Christopher Teerlink
+Getting excited over here. I'm getting short of breath. I had to take a drink.
+
+44:30
+·
+Christopher Teerlink
+So as it relates to how we work with customers and we're only about five more minutes of this and then I'd love to talk to your
+
+44:37
+·
+Juan Loor
+questions. Okay.
+
+44:38
+·
+Christopher Teerlink
+But,
+
+44:39
+·
+Juan Loor
+but
+
+44:39
+·
+Christopher Teerlink
+yeah, how it relates to click through rate and conversion rate,
+
+44:43
+·
+Juan Loor
+you know,
+
+44:44
+·
+Christopher Teerlink
+we, we strive to get our customers. If you're not doing at least a .5% click through rate, then it's really difficult to be profitable. Meaning
+
+44:54
+·
+Juan Loor
+if
+
+44:55
+·
+Christopher Teerlink
+you're not getting at least a half a percent of people that click on your impressions, then it's you're not really getting enough people coming to your listing to be able to give yourself. Yourself a chance to get enough sales to be profitable. Juan, let me ask you this quick question. Do you, off the top of your head, do you know your click through rate
+
+45:13
+·
+Juan Loor
+right
+
+45:13
+·
+Christopher Teerlink
+now on your account?
+
+45:15
+·
+Juan Loor
+No, I don't. No.
+
+45:16
+·
+Christopher Teerlink
+Okay,
+
+45:17
+·
+Maria Isabel Barriga
+not
+
+45:18
+·
+Christopher Teerlink
+a problem.
+
+45:18
+·
+Juan Loor
+I'm
+
+45:19
+·
+Christopher Teerlink
+gonna ask you the same question and don't feel bad if you don't know the answer. It just gives me information to work with. Do you know your conversion rate?
+
+45:26
+·
+Juan Loor
+That's, that can't be. That has to be like almost nothing. We haven't
+
+45:30
+·
+Christopher Teerlink
+sold
+
+45:30
+·
+Juan Loor
+anything, we haven't solved
+
+45:32
+·
+Christopher Teerlink
+anything in
+
+45:32
+·
+Juan Loor
+the last, in the last,
+
+45:33
+·
+Maria Isabel Barriga
+at least
+
+45:34
+·
+Juan Loor
+in the last 30 days.
+
+45:35
+·
+Christopher Teerlink
+So
+
+45:35
+·
+Juan Loor
+yeah, our conversion
+
+45:36
+·
+Christopher Teerlink
+rate is
+
+45:37
+·
+Juan Loor
+really almost zero.
+
+45:38
+·
+Christopher Teerlink
+Okay, okay, no problem. That's fair. So let me tell you this, I'll show you an example. And this example probably applies to you guys pretty quickly. So this, this example applies to the broom that we just looked at.
+
+45:52
+·
+Juan Loor
+And
+
+45:53
+·
+Christopher Teerlink
+so obviously like pricing,
+
+45:55
+·
+Maria Isabel Barriga
+it
+
+45:55
+·
+Christopher Teerlink
+does matter. But if you can show people why
+
+45:58
+·
+Maria Isabel Barriga
+you,
+
+45:58
+·
+Christopher Teerlink
+you charge what you do and they can see the value above your competition, then you can charge more
+
+46:03
+·
+Juan Loor
+and you
+
+46:04
+·
+Christopher Teerlink
+can do just fine. Now the reason why I say that is for that same customer that we just looked at. Here's an example of how we worked with him to increase his click through rate
+
+46:13
+·
+Juan Loor
+and
+
+46:14
+·
+Christopher Teerlink
+to use to upgrade his
+
+46:17
+·
+Juan Loor
+hero
+
+46:18
+·
+Christopher Teerlink
+image to be able to A, charge a high price point and B,
+
+46:22
+·
+Juan Loor
+increase
+
+46:23
+·
+Christopher Teerlink
+his sales and his clutch rate. So,
+
+46:25
+·
+Maria Isabel Barriga
+and I'm
+
+46:26
+·
+Christopher Teerlink
+gonna have to zoom in really close so we can see it
+
+46:29
+·
+Juan Loor
+right
+
+46:29
+·
+Christopher Teerlink
+here.
+
+46:30
+·
+Juan Loor
+You
+
+46:31
+·
+Christopher Teerlink
+know, when, when this broom is about 80 or $90,
+
+46:35
+·
+Juan Loor
+we
+
+46:35
+·
+Christopher Teerlink
+honestly in working with this customer, because this is one of our customers, they're still with us. What we did is we wanted, we had to let the customers know the reasons why this product was better than competition. So we showed them that it was made in the usa. We showed them what the handle looks like and, and we gave them more information to work with as far as what they're looking at and what they're getting really quickly with with this broom. And honestly, people just want to know why the, why the broom is more expensive.
+
+47:04
+·
+Juan Loor
+So
+
+47:04
+·
+Christopher Teerlink
+giving them more information made a huge difference right here.
+
+47:07
+·
+Juan Loor
+Now
+
+47:07
+·
+Christopher Teerlink
+we also looked at their buyer intent and so we understood the reasons why people cared about their product or what they wanted to know about their product. And so these two things right here, made in the usa, knowing what the handle looks like were
+
+47:21
+·
+Juan Loor
+two
+
+47:22
+·
+Christopher Teerlink
+things that very much mattered to them. And
+
+47:24
+·
+Maria Isabel Barriga
+so,
+
+47:25
+·
+Christopher Teerlink
+yeah, so this is what they came to us looking like. This is what we helped them look like. Honestly, again, at the top of the hour. I said, it's a bunch of things to get sales. This is one of those things that we did. I'm not sitting here trying to tell you that this one thing,
+
+47:40
+·
+Juan Loor
+like, you
+
+47:41
+·
+Christopher Teerlink
+know, multiplied their sales by 6x. It's a, it's several different things.
+
+47:46
+·
+Juan Loor
+Right.
+
+47:46
+·
+Christopher Teerlink
+And so we've talked about,
+
+47:48
+·
+Juan Loor
+we
+
+47:48
+·
+Christopher Teerlink
+talked about advertising. We talked about understanding buyer intent. We've talked about moving quickly, getting rid of waste, moving back.
+
+47:56
+·
+Juan Loor
+And
+
+47:56
+·
+Christopher Teerlink
+now we're talking about,
+
+47:58
+·
+Juan Loor
+on
+
+47:58
+·
+Christopher Teerlink
+the listing, the bottom half of that circle that we talked about.
+
+48:01
+·
+Juan Loor
+We're
+
+48:01
+·
+Christopher Teerlink
+talking about how when you make listing changes, it. It turns into sales. And
+
+48:06
+·
+Maria Isabel Barriga
+so
+
+48:06
+·
+Christopher Teerlink
+I'll kind of, I'll bring all that together at the end because I know that was the main question.
+
+48:11
+·
+Juan Loor
+But
+
+48:12
+·
+Christopher Teerlink
+for this customer, giving more information immediately right out of the gate, right? So they clicked on an ad that was targeted advertising and then they came here
+
+48:20
+·
+Juan Loor
+and they
+
+48:20
+·
+Christopher Teerlink
+saw that the hero image gives you a lot of information or more information right off the bat. For us, what we were able to do is this is where their click through rate was. It was really low. And that's normal whenever you're starting out to
+
+48:36
+·
+Maria Isabel Barriga
+have
+
+48:36
+·
+Christopher Teerlink
+a really low click through rate. But you don't have to stay there. So
+
+48:41
+·
+Juan Loor
+for
+
+48:41
+·
+Christopher Teerlink
+us, you can see right here, this is 0.2% again coming back 0.5.
+
+48:47
+·
+Juan Loor
+So
+
+48:47
+·
+Christopher Teerlink
+right here is kind of like the baseline for profitability and just getting a critical number of clicks to be able to get sales.
+
+48:55
+·
+Juan Loor
+And
+
+48:55
+·
+Christopher Teerlink
+so in working with them, we made the hero image changes right here and they were then able to get up to here. Now I know that I'm zooming back and forth and you can't see the numbers,
+
+49:06
+·
+Juan Loor
+but
+
+49:07
+·
+Christopher Teerlink
+if you kind of like look right here and remember this spot,
+
+49:11
+·
+Juan Loor
+I'll
+
+49:11
+·
+Christopher Teerlink
+even do this.
+
+49:13
+·
+Maria Isabel Barriga
+Right.
+
+49:13
+·
+Christopher Teerlink
+If I, if I zoom over here. No, we're losing the line. If I zoom over here, we can see that they were able to get above about a 0.6%.
+
+49:26
+·
+Juan Loor
+Right. They
+
+49:27
+·
+Christopher Teerlink
+13x their traffic and they 6x their sales. They went from 25,000 to 150,000amonth. So they were already doing 25,000, but
+
+49:36
+·
+Maria Isabel Barriga
+they
+
+49:36
+·
+Christopher Teerlink
+weren't profitable. And so,
+
+49:39
+·
+Juan Loor
+you
+
+49:39
+·
+Christopher Teerlink
+know, 25,000amonth is great, but like if you're not profitable, what are we doing? You know, that's the whole.
+
+49:44
+·
+Juan Loor
+Right?
+
+49:45
+·
+Christopher Teerlink
+Yeah. So with us, by getting 13 times the traffic and then increasing their click through rate. Click through rate is that second part that we lean into very heavy where we want to still zoomed in super close. We want to A, get you more sales for every 100 shoppers and B,
+
+50:09
+·
+Juan Loor
+get
+
+50:09
+·
+Christopher Teerlink
+you more people to click
+
+50:11
+·
+Juan Loor
+for
+
+50:11
+·
+Christopher Teerlink
+every 100 impressions. It starts to have a multiplication effect. And I want to talk through some numbers really fast and then we'll get to your questions.
+
+50:21
+·
+Juan Loor
+So like
+
+50:21
+·
+Christopher Teerlink
+if you're doing, if you're doing 10,000amonth right now and your click through rate goes from 0.5 to 1,
+
+50:29
+·
+Juan Loor
+that
+
+50:29
+·
+Christopher Teerlink
+10,000 number in sales will, everything being true, being
+
+50:33
+·
+Juan Loor
+equal will
+
+50:34
+·
+Christopher Teerlink
+jump up to 20,000.
+
+50:36
+·
+Juan Loor
+Right.
+
+50:36
+·
+Christopher Teerlink
+If your click through rate goes from 5% up to 10%,
+
+50:40
+·
+Juan Loor
+that
+
+50:40
+·
+Christopher Teerlink
+20,000 sales jumps up to 40,000. And so everything else is the same, except
+
+50:46
+·
+Juan Loor
+for you
+
+50:47
+·
+Christopher Teerlink
+doubled the number of sessions and you doubled the number of conversions. So you can see that if I was spending,
+
+50:54
+·
+Juan Loor
+you
+
+50:54
+·
+Christopher Teerlink
+know, $3,000 a month on advertising at 10,000, and then I was doing 3,000 at 20,000 in advertising and 3,000 at 40,000, You can see how profitability becomes very realistic in that scenario by just focusing in on click through rate and conversion rate.
+
+51:12
+·
+Juan Loor
+I
+
+51:12
+·
+Christopher Teerlink
+don't want to say just because it's not easy,
+
+51:14
+·
+Juan Loor
+it
+
+51:15
+·
+Christopher Teerlink
+requires a lot of effort. So again, I don't want to be like, oh yeah, just click through rate and conversion rate. But if you, if you focus in on click through rate and conversion, conversion rate, that's what we do.
+
+51:27
+·
+Juan Loor
+We
+
+51:28
+·
+Christopher Teerlink
+lean very heavy into click through rate and conversion rate based upon the reasons why people are buying. Right. That buyer intent that we talked about,
+
+51:35
+·
+Juan Loor
+we get
+
+51:36
+·
+Christopher Teerlink
+rid of, we get rid of the, the ad waste for you like we talked about on the engram analysis. And
+
+51:44
+·
+Juan Loor
+then
+
+51:44
+·
+Christopher Teerlink
+we focus in on taking, taking that information back to your listing and speaking to those reasons why people purchase. So it's, that kind of brings things full circle here and helps, helps customers to be able to, A, when they see your listing,
+
+52:03
+·
+Juan Loor
+know
+
+52:04
+·
+Christopher Teerlink
+exactly what you do and B, when you come,
+
+52:06
+·
+Juan Loor
+they,
+
+52:07
+·
+Christopher Teerlink
+then we speak to the reasons why they're coming to your listing and what matters to them and it increases their, their conversion rate. So.
+
+52:15
+·
+Juan Loor
+Right.
+
+52:16
+·
+Christopher Teerlink
+I know that was a lot of talking. I wanted to come back to you guys and answer any questions that you may have from all that talking at you.
+
+52:25
+·
+Juan Loor
+Right. No, I mean, obviously part of what you just showed right now with the, with the broom, for example, you know, you guys, you guys focus on the fact that it was made in the usa, the fact that our product is not made in the usa. Do you think that that's a negative thing for us to be able to, to overcome at some point or not necessarily.
+
+52:47
+·
+Christopher Teerlink
+I'm gonna say no, I'm not, I'm not worried about that.
+
+52:51
+·
+Juan Loor
+The
+
+52:52
+·
+Christopher Teerlink
+biggest thing that I will say to that is
+
+52:54
+·
+Juan Loor
+we would
+
+52:55
+·
+Christopher Teerlink
+want to look at the, at the category and at the competition to understand and then look at your advertising to understand.
+
+53:02
+·
+Juan Loor
+Okay.
+
+53:02
+·
+Christopher Teerlink
+You know what, what people care about as far as your products go.
+
+53:08
+·
+Juan Loor
+So. Okay, there's
+
+53:09
+·
+Christopher Teerlink
+a lot of people that order supplements from overseas, so I wouldn't be
+
+53:12
+·
+Juan Loor
+transferred
+
+53:13
+·
+Christopher Teerlink
+about that
+
+53:13
+·
+Juan Loor
+being
+
+53:14
+·
+Christopher Teerlink
+in, being in the space for over 10 years now, like I've
+
+53:18
+·
+Juan Loor
+kind
+
+53:18
+·
+Christopher Teerlink
+of seen supplements from all over the place and I don't think that's going to be a
+
+53:21
+·
+Maria Isabel Barriga
+problem
+
+53:21
+·
+Christopher Teerlink
+personally.
+
+53:22
+·
+Juan Loor
+Okay.
+
+53:23
+·
+Christopher Teerlink
+Yeah.
+
+53:24
+·
+Juan Loor
+And all right, so, so I know we talked about, you know, like conversion rates and stuff like that, clicks and stuff like that. I know you also said that you work with a lot of startups, companies and all that, you
+
+53:38
+·
+Christopher Teerlink
+know, companies
+
+53:38
+·
+Juan Loor
+that start from zero, you know, like, like,
+
+53:40
+·
+Christopher Teerlink
+like,
+
+53:41
+·
+Juan Loor
+like we are. So we spoke also earlier and the last time that we, that we talked about, in order for us to be able to, to, like you said, it has to be profitable, you know, in order for us to be able to continue doing what we're doing, you know, we have to be, we have to make money on, on the
+
+53:58
+·
+Christopher Teerlink
+like,
+
+53:58
+·
+Juan Loor
+like, obviously, the first time that we, that we sign, you know, the papers with you or whatever for the fort. For this to go through, it's gonna come out of our pocket, you know, and then my whole point is eventually I want all of this to come out from the sales generating from the product. In order for that to happen, you know, we need to have a certain amount of sales in a monthly basis, you know,
+
+54:26
+·
+Christopher Teerlink
+so
+
+54:26
+·
+Juan Loor
+the number that I was, that I was, that I keep looking at and all that, it's. In order for us to be able to become a company and be profitable and be able to afford, you gu. And be able to afford the advertising, you know, we got to sell at least 150 products a month. Is that something
+
+54:42
+·
+Christopher Teerlink
+that you
+
+54:43
+·
+Juan Loor
+think is, it's, it's, it's feasible. Is that something that you guys think
+
+54:46
+·
+Maria Isabel Barriga
+is
+
+54:47
+·
+Juan Loor
+doable? And then how long will it take for us to get to that number? Yeah,
+
+54:52
+·
+Christopher Teerlink
+great, great question. Let me, let me answer it based upon what we do pretty regularly for clients. And then I'll speak to a client that sells a supplement flow for people. But
+
+55:05
+·
+Juan Loor
+you
+
+55:05
+·
+Christopher Teerlink
+know, I can speak to what's happened with him in the first two to three months that he's worked with us that, that I brought on recently.
+
+55:11
+·
+Juan Loor
+Is
+
+55:12
+·
+Christopher Teerlink
+that gonna,
+
+55:12
+·
+Juan Loor
+is
+
+55:12
+·
+Christopher Teerlink
+that gonna work for you guys?
+
+55:14
+·
+Juan Loor
+Yeah,
+
+55:15
+·
+Christopher Teerlink
+I want to show you. I don't just
+
+55:16
+·
+Maria Isabel Barriga
+want to
+
+55:16
+·
+Christopher Teerlink
+tell you,
+
+55:17
+·
+Maria Isabel Barriga
+you
+
+55:17
+·
+Christopher Teerlink
+know.
+
+55:18
+·
+Juan Loor
+Okay,
+
+55:19
+·
+Christopher Teerlink
+so 150 units a month comes out to about five units a day. That's not crazy at all. That's
+
+55:24
+·
+Juan Loor
+very,
+
+55:25
+·
+Christopher Teerlink
+that's like very much doable. I'll tell you transparently in the, in the supplement space, whether it's human or animal,
+
+55:34
+·
+Juan Loor
+mostly
+
+55:35
+·
+Christopher Teerlink
+dog,
+
+55:35
+·
+Juan Loor
+because dogs
+
+55:36
+·
+Christopher Teerlink
+and
+
+55:36
+·
+Juan Loor
+dogs
+
+55:36
+·
+Christopher Teerlink
+and cats are the ones that have the most popular supplements
+
+55:39
+·
+Juan Loor
+on
+
+55:39
+·
+Christopher Teerlink
+Amazon. It is competitive,
+
+55:42
+·
+Juan Loor
+right?
+
+55:42
+·
+Christopher Teerlink
+So you're in a space that lots of people sell in. That doesn't mean that it's not doable because supplements are some of our specialties. Like, I have
+
+55:51
+·
+Juan Loor
+a
+
+55:51
+·
+Christopher Teerlink
+bunch of, I think I shared the case studies with you
+
+55:55
+·
+Juan Loor
+because I
+
+55:56
+·
+Christopher Teerlink
+wanted you guys to
+
+55:57
+·
+Juan Loor
+go
+
+55:57
+·
+Christopher Teerlink
+and see like some of the things we've done for our clients and so stuff. It's totally doable to be profitable,
+
+56:06
+·
+Juan Loor
+but
+
+56:07
+·
+Christopher Teerlink
+it will require reinvestment to grow fast and quickly.
+
+56:11
+·
+Juan Loor
+Right? When
+
+56:12
+·
+Christopher Teerlink
+I say
+
+56:12
+·
+Juan Loor
+fast
+
+56:13
+·
+Christopher Teerlink
+and quickly, like
+
+56:14
+·
+Juan Loor
+if
+
+56:14
+·
+Christopher Teerlink
+the goal is
+
+56:15
+·
+Maria Isabel Barriga
+to sell
+
+56:17
+·
+Christopher Teerlink
+500 units a month,
+
+56:19
+·
+Juan Loor
+that's,
+
+56:20
+·
+Christopher Teerlink
+that's definitely doable. Within, like, I don't want to promise something, but
+
+56:26
+·
+Maria Isabel Barriga
+like
+
+56:27
+·
+Christopher Teerlink
+150 units is completely normal within the first 90 days.
+
+56:32
+·
+Maria Isabel Barriga
+Like,
+
+56:32
+·
+Christopher Teerlink
+that's,
+
+56:33
+·
+Juan Loor
+that's
+
+56:33
+·
+Christopher Teerlink
+very normal. In fact, what I usually say to clients and I just so, you know, I say this to almost all clients that are starting, because
+
+56:41
+·
+Juan Loor
+it's
+
+56:42
+·
+Christopher Teerlink
+kind of like the first
+
+56:43
+·
+Juan Loor
+metric
+
+56:44
+·
+Christopher Teerlink
+that we shoot for with clients is to get them to, like, 10,000amonth in sales within the first 90 days. That's
+
+56:51
+·
+Juan Loor
+something
+
+56:51
+·
+Christopher Teerlink
+where we do almost for every client that's launching with us. And so 10,000 would be like,
+
+56:58
+·
+Juan Loor
+400
+
+56:59
+·
+Christopher Teerlink
+units for you a month,
+
+57:04
+·
+Christopher Teerlink
+so. I,
+
+57:05
+·
+Juan Loor
+you know,
+
+57:05
+·
+Christopher Teerlink
+I don't have a crystal ball. I can't promise everything. But what I can say is for our clients
+
+57:12
+·
+Maria Isabel Barriga
+that
+
+57:12
+·
+Christopher Teerlink
+do launch with us, it's, you know, we do this pretty much every time. You know, it's, it's something that we do. I don't want to promise every time. Right. Because I don't want to close
+
+57:24
+·
+Juan Loor
+the
+
+57:24
+·
+Christopher Teerlink
+wall. It's very common for us to do 10,000 in the first 90 days for
+
+57:27
+·
+Maria Isabel Barriga
+our
+
+57:27
+·
+Christopher Teerlink
+clients. Now that being said, that includes like split testing on advertising and split testing on your listing. Split testing meaning, you know, we've got your hero image. We're going to try 3, 4, 5, 6, maybe even 10 versions over 90 days of your hero image to get you the best version of your click through rate.
+
+57:48
+·
+Maria Isabel Barriga
+And
+
+57:48
+·
+Christopher Teerlink
+then we do
+
+57:49
+·
+Juan Loor
+the same
+
+57:49
+·
+Christopher Teerlink
+thing on your listing. We do the same thing on your bullet points. We, you know, and like, so as it relates to the bullet points, that's not difficult or even the, the description.
+
+58:03
+·
+Juan Loor
+Right.
+
+58:04
+·
+Christopher Teerlink
+But
+
+58:05
+·
+Maria Isabel Barriga
+to
+
+58:06
+·
+Christopher Teerlink
+get you to, you do have A plus content. That's good. This actually works really good. I remember you said that you did the content. It looks
+
+58:12
+·
+Juan Loor
+correct. Yes. Yeah. So do
+
+58:15
+·
+Christopher Teerlink
+you guys.
+
+58:16
+·
+Juan Loor
+I,
+
+58:16
+·
+Christopher Teerlink
+I don't remember asking. Do you guys have your dogs of your own?
+
+58:21
+·
+Juan Loor
+She does, yeah. Okay,
+
+58:24
+·
+Christopher Teerlink
+what kind, what kind of dog?
+
+58:26
+·
+Maria Isabel Barriga
+Golden doodle and schnauz.
+
+58:29
+·
+Juan Loor
+You have
+
+58:29
+·
+Christopher Teerlink
+a golden doodle?
+
+58:31
+·
+Maria Isabel Barriga
+Yeah.
+
+58:32
+·
+Christopher Teerlink
+Okay.
+
+58:34
+·
+Christopher Teerlink
+Got
+
+58:35
+·
+Juan Loor
+a
+
+58:35
+·
+Christopher Teerlink
+golden noodle right there.
+
+58:38
+·
+Christopher Teerlink
+Yeah, we have two.
+
+58:39
+·
+Maria Isabel Barriga
+Rocco,
+
+58:41
+·
+Juan Loor
+come here.
+
+58:42
+·
+Christopher Teerlink
+Taco.
+
+58:43
+·
+Juan Loor
+His name
+
+58:43
+·
+Christopher Teerlink
+is Rocco. Anyways,
+
+58:47
+·
+Juan Loor
+here
+
+58:48
+·
+Christopher Teerlink
+we go. Rocco. So
+
+58:49
+·
+Maria Isabel Barriga
+you're gonna
+
+58:50
+·
+Juan Loor
+buy
+
+58:50
+·
+Maria Isabel Barriga
+our product?
+
+58:52
+·
+Christopher Teerlink
+Yeah, exactly.
+
+58:53
+·
+Juan Loor
+Yeah, yeah, it looks
+
+58:55
+·
+Christopher Teerlink
+like,
+
+58:56
+·
+Juan Loor
+it looks like, like your dog.
+
+58:57
+·
+Maria Isabel Barriga
+Yeah,
+
+58:59
+·
+Juan Loor
+yeah,
+
+58:59
+·
+Christopher Teerlink
+exactly. We have another one downstairs. He's. He just, he's downstairs with my girlfriend's son. So. So to, to get to 10, 000amonth, honestly, it would be a lot of split testing. So. And I'm not saying that you guys have a bad product. I'm just saying that there's a big distance between where we are now to 10,000.
+
+59:24
+·
+Juan Loor
+And
+
+59:25
+·
+Christopher Teerlink
+so to get there the fastest, we want to get the answers of how to do that as fast as possible.
+
+59:30
+·
+Juan Loor
+Right.
+
+59:31
+·
+Christopher Teerlink
+So
+
+59:32
+·
+Juan Loor
+again,
+
+59:32
+·
+Christopher Teerlink
+not to be repetitive, just to repeat. So it makes sense. Right. Hero image, product display images, bullet points,
+
+59:40
+·
+Juan Loor
+A
+
+59:40
+·
+Christopher Teerlink
+plus content. We would want
+
+59:43
+·
+Juan Loor
+to,
+
+59:43
+·
+Christopher Teerlink
+as soon as it makes sense to create the store. It seems like you could probably do that if you would like to. We can walk you through how to do that.
+
+59:49
+·
+Juan Loor
+Right.
+
+59:51
+·
+Christopher Teerlink
+You can save on that.
+
+59:52
+·
+Juan Loor
+Okay.
+
+59:54
+·
+Christopher Teerlink
+And then from there,
+
+59:57
+·
+Juan Loor
+the
+
+59:57
+·
+Christopher Teerlink
+other thing that we may need to do is we'll probably test your pricing elasticity. If we can raise the price. Price, then we'll probably try to do that, obviously, like, if there's. We. We may test out the coupon to see what. How fast we can get. How fast we can get subscribers for you.
+
+60:18
+·
+Juan Loor
+Right.
+
+60:20
+·
+Christopher Teerlink
+And so I, I don't like to suggest lowering the price because typically people are at a price point that they're comfortable with as a business,
+
+60:27
+·
+Juan Loor
+so
+
+60:28
+·
+Christopher Teerlink
+we
+
+60:29
+·
+Juan Loor
+usually
+
+60:29
+·
+Christopher Teerlink
+try to avoid that as much as possible.
+
+60:32
+·
+Juan Loor
+Okay.
+
+60:33
+·
+Christopher Teerlink
+But
+
+60:34
+·
+Juan Loor
+when we do something like this, let's say that we start working together. Is this something that I'm going to be meeting with an account manager? The person is going to be in charge of my account, and that person is going to be my point of contact. Are we meeting on a daily basis? On a weekly basis, Monthly basis? How does that work? Great
+
+60:56
+·
+Christopher Teerlink
+questions. So. So, yes, you have an assigned strategist. Our strategists. Sophie, Society is a big company. We only hire people that have
+
+61:06
+·
+Maria Isabel Barriga
+been in the
+
+61:06
+·
+Christopher Teerlink
+industry for a long time. What I'm trying to say is we're not the company that hires someone that thinks, I want to learn how to do Amazon PPC.
+
+61:13
+·
+Juan Loor
+We
+
+61:14
+·
+Christopher Teerlink
+don't hire VAs. Right. We have American and European talent, people that have been in the industry for a while. And so you can just take that as like, okay, I know I'm working with someone that's seen a lot, seen essentially everything on Amazon.
+
+61:32
+·
+Juan Loor
+And
+
+61:32
+·
+Christopher Teerlink
+so from, from the perspective of your strategist, yes, you have a Slack channel. You're connected to them.
+
+61:40
+·
+Juan Loor
+And
+
+61:40
+·
+Christopher Teerlink
+so
+
+61:41
+·
+Juan Loor
+you,
+
+61:42
+·
+Christopher Teerlink
+you guys are on. Honestly, in the early days of working together, you're talking pretty much every day.
+
+61:47
+·
+Juan Loor
+And
+
+61:48
+·
+Christopher Teerlink
+so the conversation goes a little bit like, hey, listen, you know, we, we noticed this information. We want to talk to you about it. Here's your goal that we discussed at the beginning.
+
+61:59
+·
+Juan Loor
+How
+
+62:00
+·
+Christopher Teerlink
+do you feel about this
+
+62:01
+·
+Juan Loor
+proposed
+
+62:01
+·
+Christopher Teerlink
+change or the suggested change? You guys weigh in and say how you feel about that. And then we go from there.
+
+62:09
+·
+Juan Loor
+We
+
+62:09
+·
+Christopher Teerlink
+talk through content. And then for you, in the first month, there's usually three, sometimes four calls. First call being,
+
+62:19
+·
+Juan Loor
+hey,
+
+62:19
+·
+Christopher Teerlink
+let's understand your brand.
+
+62:21
+·
+Juan Loor
+The
+
+62:21
+·
+Christopher Teerlink
+second call being, here's the strategy we're putting together based upon your goals.
+
+62:26
+·
+Maria Isabel Barriga
+The
+
+62:26
+·
+Christopher Teerlink
+third call being, let's check in before too long to make sure that we're headed in the right direction. And then the fourth call, typically in the first month, if there is one, is similar to the
+
+62:37
+·
+Maria Isabel Barriga
+third
+
+62:37
+·
+Christopher Teerlink
+call, hey,
+
+62:38
+·
+Juan Loor
+we
+
+62:38
+·
+Christopher Teerlink
+would. We just want to make sure since we're newly out of the gates, that we're moving in the right direction.
+
+62:44
+·
+Juan Loor
+Then
+
+62:44
+·
+Christopher Teerlink
+going
+
+62:44
+·
+Juan Loor
+forward, you
+
+62:46
+·
+Christopher Teerlink
+and your strategist figure out kind of how frequently you want to meet,
+
+62:50
+·
+Juan Loor
+and you
+
+62:50
+·
+Christopher Teerlink
+go,
+
+62:51
+·
+Juan Loor
+I
+
+62:52
+·
+Christopher Teerlink
+will say that, that the most common frequency is about every other week.
+
+62:57
+·
+Juan Loor
+So,
+
+62:58
+·
+Christopher Teerlink
+okay, so, so that's, that's kind of the, the kind of like the onboarding for. Frequency of meeting. But also
+
+63:07
+·
+Juan Loor
+there is
+
+63:08
+·
+Christopher Teerlink
+one other thing that I wanted to show you really quickly. So you get your, you get your Slack channel, but every
+
+63:15
+·
+Maria Isabel Barriga
+partner
+
+63:15
+·
+Christopher Teerlink
+also receives what's called the Sophie Hub. This is our, our product where your Amazon Seller Central account is connected to, is connected to Seller Central or sorry, is connected to Quad.
+
+63:32
+·
+Juan Loor
+And
+
+63:32
+·
+Christopher Teerlink
+you have access to essentially any information that we do. And so you don't just have to take our word for anything. What we want, what the goal behind this is for you to be able to check the oil at any time that you would like within your Solar Central account.
+
+63:49
+·
+Juan Loor
+Okay.
+
+63:50
+·
+Christopher Teerlink
+So with the Hub it does require a cloud account. So if, if you don't have Claude, it's $20 a month. So if you,
+
+63:59
+·
+Juan Loor
+you
+
+64:00
+·
+Christopher Teerlink
+just say so. But
+
+64:02
+·
+Juan Loor
+I use, I use chat GPT, but if I have to change it, I'll change it to cloud. That's fine.
+
+64:07
+·
+Christopher Teerlink
+Okay. Yeah. So the idea here is
+
+64:11
+·
+Maria Isabel Barriga
+these
+
+64:11
+·
+Christopher Teerlink
+tools and there's about 40 of them now, but
+
+64:14
+·
+Juan Loor
+they're
+
+64:14
+·
+Christopher Teerlink
+continuing to grow. You connect your Seller Central account right here and your advertising account here. There's other tools if you would like to connect them.
+
+64:22
+·
+Maria Isabel Barriga
+There's
+
+64:22
+·
+Christopher Teerlink
+also TikTok shop
+
+64:24
+·
+Juan Loor
+if
+
+64:24
+·
+Christopher Teerlink
+you're doing, I think you said you're doing that already.
+
+64:28
+·
+Juan Loor
+We are, yeah. We're trying to like advertise in Tick tock and stuff like that. But again it's, it's just, you know, we're, we're, we're in the, we're in the, in the growing faces of,
+
+64:38
+·
+Christopher Teerlink
+of
+
+64:38
+·
+Juan Loor
+that type of advertising, you know.
+
+64:40
+·
+Christopher Teerlink
+Yeah, yeah, for sure.
+
+64:42
+·
+Maria Isabel Barriga
+So I
+
+64:42
+·
+Christopher Teerlink
+think for you the
+
+64:43
+·
+Maria Isabel Barriga
+biggest
+
+64:43
+·
+Christopher Teerlink
+value that comes from the Hub is that you can, you can run these Claude skills at any time to be able to gather information about your account. Now I want to say it like this. So like for the keyword harvesting tool,
+
+65:01
+·
+Juan Loor
+the
+
+65:02
+·
+Christopher Teerlink
+description right here says that you decide what to harvest and what to negate and then apply it. Right. So like typically you would have to go and download your search term report
+
+65:12
+·
+Juan Loor
+and
+
+65:13
+·
+Christopher Teerlink
+then you look at the analysis with, with a client skill, it already has the information or the, the directions built into it right here in the prompt. We wrote them. And so you literally, you install this once into Claude and then you copy and paste this prompt into a chat in Claude
+
+65:33
+·
+Juan Loor
+and
+
+65:33
+·
+Christopher Teerlink
+it gets the search term report for you and then it makes suggestions for advertising and you can kind of compare that to what we're doing for you and you can even say,
+
+65:44
+·
+Juan Loor
+hey,
+
+65:45
+·
+Christopher Teerlink
+you know, Jason my, my strategist, like
+
+65:48
+·
+Juan Loor
+I
+
+65:48
+·
+Christopher Teerlink
+saw that, you know, we're doing this? I was doing a little bit of research. Can we consider doing this yada yada on the account? There's. There's different forms of tools in here for you. I think one that would give you a lot of peace of mind is the weekly executive summit. Summary and so you can run this as often as you want and
+
+66:09
+·
+Maria Isabel Barriga
+be
+
+66:09
+·
+Christopher Teerlink
+able to understand what's going on within the account. So my,
+
+66:13
+·
+Juan Loor
+my goal
+
+66:14
+·
+Christopher Teerlink
+here is for you to
+
+66:15
+·
+Juan Loor
+feel,
+
+66:16
+·
+Christopher Teerlink
+have confidence in,
+
+66:17
+·
+Juan Loor
+in
+
+66:17
+·
+Christopher Teerlink
+what you're getting so that you don't feel like you're in the dark and you don't feel like all of a sudden it's like, why is this happening? What's going on? Like you've experienced before, you know.
+
+66:28
+·
+Juan Loor
+Right.
+
+66:30
+·
+Christopher Teerlink
+So there's, there's lots of different functions
+
+66:32
+·
+Maria Isabel Barriga
+within,
+
+66:33
+·
+Christopher Teerlink
+within the hub. This is included with the partnership. It's not cost
+
+66:38
+·
+Juan Loor
+and
+
+66:38
+·
+Christopher Teerlink
+it allows you to be able to also generate like sponsor brand video if you want to. If, if that's.
+
+66:45
+·
+Juan Loor
+If
+
+66:45
+·
+Christopher Teerlink
+content is not something that you're looking
+
+66:47
+·
+Juan Loor
+to
+
+66:48
+·
+Christopher Teerlink
+add. And, and I'm going to bring up the pricing right now here in just a second so that you understand what you're working with.
+
+66:54
+·
+Juan Loor
+Right.
+
+66:55
+·
+Christopher Teerlink
+But we have like content creation right here. Let me actually go right up here to the content creatives and branding. So let's see right here. This one right here tells you how to increase your listing ranking. This one right here is really great
+
+67:13
+·
+Juan Loor
+because I
+
+67:14
+·
+Christopher Teerlink
+talked about if
+
+67:14
+·
+Juan Loor
+we
+
+67:15
+·
+Christopher Teerlink
+do split testing for your hero image, this one right here will literally generate a B split test images for your hero image right here just in Claude,
+
+67:24
+·
+Juan Loor
+you
+
+67:24
+·
+Christopher Teerlink
+don't have to come
+
+67:24
+·
+Juan Loor
+with
+
+67:25
+·
+Christopher Teerlink
+ideas, it just does it for you.
+
+67:27
+·
+Juan Loor
+This
+
+67:27
+·
+Christopher Teerlink
+will plus content. This one creates sponsored brand video. So like if you need to create assets for sponsor and video, it'll do that.
+
+67:36
+·
+Juan Loor
+This
+
+67:36
+·
+Christopher Teerlink
+is brand story. You get the idea that
+
+67:39
+·
+Juan Loor
+this
+
+67:39
+·
+Christopher Teerlink
+will generate content
+
+67:40
+·
+Juan Loor
+for
+
+67:41
+·
+Christopher Teerlink
+you.
+
+67:41
+·
+Juan Loor
+Right,
+
+67:42
+·
+Christopher Teerlink
+right. And so
+
+67:44
+·
+Juan Loor
+it's,
+
+67:45
+·
+Christopher Teerlink
+it's really a toolkit to be able to, if we're, if we're doing PPC for you to know what's going on and if we're working together on content, this gives you tools to be able to do that quickly
+
+67:54
+·
+Juan Loor
+and
+
+67:54
+·
+Christopher Teerlink
+easily. Right?
+
+67:56
+·
+Juan Loor
+Okay.
+
+67:57
+·
+Christopher Teerlink
+Questions on that?
+
+68:00
+·
+Juan Loor
+No, not on this.
+
+68:01
+·
+Christopher Teerlink
+Okay,
+
+68:02
+·
+Maria Isabel Barriga
+perfect.
+
+68:03
+·
+Christopher Teerlink
+Let's go to the most important conversation.
+
+68:07
+·
+Christopher Teerlink
+Let me bring that up. We've got here. So there's a lot of information going on on this sheet. I'll talk you through it. So with regards to
+
+68:17
+·
+Juan Loor
+pricing,
+
+68:18
+·
+Christopher Teerlink
+I mentioned this to you last time, Juan. We,
+
+68:20
+·
+Juan Loor
+we,
+
+68:21
+·
+Christopher Teerlink
+we have a management
+
+68:22
+·
+Juan Loor
+and
+
+68:23
+·
+Christopher Teerlink
+a commission, but they're never together. It's either management or commission.
+
+68:27
+·
+Juan Loor
+Right.
+
+68:28
+·
+Christopher Teerlink
+So
+
+68:28
+·
+Juan Loor
+the
+
+68:29
+·
+Christopher Teerlink
+way that the pricing works is, and this defaults to content. So the pricing that I quoted you on, Juan, is 1347. And so that's
+
+68:37
+·
+Juan Loor
+for,
+
+68:37
+·
+Christopher Teerlink
+that's for generating sales. That's PPC. Management. That's a monthly
+
+68:42
+·
+Juan Loor
+1,
+
+68:42
+·
+Christopher Teerlink
+3, 4, 7. Now, what you see here is management plus or plus content. So
+
+68:49
+·
+Maria Isabel Barriga
+content
+
+68:50
+·
+Christopher Teerlink
+is 1,100amonth, and
+
+68:52
+·
+Juan Loor
+it
+
+68:52
+·
+Christopher Teerlink
+generates essentially about
+
+68:54
+·
+Juan Loor
+10
+
+68:54
+·
+Christopher Teerlink
+to 12 pieces of content a month.
+
+68:57
+·
+Maria Isabel Barriga
+So
+
+68:57
+·
+Christopher Teerlink
+it comes to you about every 48, 2 to 3 days,
+
+69:01
+·
+Juan Loor
+48, 72
+
+69:02
+·
+Christopher Teerlink
+hours,
+
+69:02
+·
+Juan Loor
+new
+
+69:02
+·
+Christopher Teerlink
+content comes to you.
+
+69:04
+·
+Juan Loor
+The
+
+69:04
+·
+Christopher Teerlink
+content.
+
+69:06
+·
+Juan Loor
+Can be
+
+69:06
+·
+Christopher Teerlink
+used for anything. The most important thing that I always stress to people is the
+
+69:10
+·
+Juan Loor
+split
+
+69:10
+·
+Christopher Teerlink
+testing to get to the best version of click through rate and conversion rate that we talked about. Does that make sense?
+
+69:16
+·
+Juan Loor
+Yeah.
+
+69:45
+·
+Maria Isabel Barriga
+Yeah.
+
+69:46
+·
+Juan Loor
+Okay.
+
+69:48
+·
+Maria Isabel Barriga
+Yeah.
+
+69:51
+·
+Christopher Teerlink
+Okay. So with regards to content, this just defaults to both. That's, that's actually our default
+
+70:00
+·
+Juan Loor
+product
+
+70:00
+·
+Christopher Teerlink
+offering is content and ppc.
+
+70:05
+·
+Juan Loor
+For
+
+70:06
+·
+Christopher Teerlink
+you,
+
+70:06
+·
+Juan Loor
+for
+
+70:06
+·
+Christopher Teerlink
+you. Right. Like where do you guys land on content? Is that something that you are thinking that you want to consider? Do you want to do the content
+
+70:15
+·
+Juan Loor
+yourself?
+
+70:16
+·
+Christopher Teerlink
+Both work.
+
+70:17
+·
+Juan Loor
+Yeah, I was just,
+
+70:17
+·
+Christopher Teerlink
+I
+
+70:18
+·
+Juan Loor
+was just telling her that, you know, that I, I've done the content so far, so I'm not, I don't feel intimidated by it.
+
+70:25
+·
+Christopher Teerlink
+Okay.
+
+70:26
+·
+Juan Loor
+So that's something that I, I can probably just handle and manage and then obviously, you know, I will be able to like do it with her. So that way if, if we ever
+
+70:35
+·
+Christopher Teerlink
+need to
+
+70:35
+·
+Juan Loor
+do it, if I can, she can, she can step in and help out. But, but I think that the content, it'll, it'll be easier for me to, to do now if it gets too crazy or something. Is this something that we can talk about in a, in a later,
+
+70:48
+·
+Christopher Teerlink
+later
+
+70:48
+·
+Juan Loor
+time? Yeah. Okay.
+
+70:50
+·
+Christopher Teerlink
+Yeah, it is, it's. Sorry, I didn't mean to cut you off. Yes, I was agreeing
+
+70:53
+·
+Juan Loor
+with
+
+70:54
+·
+Christopher Teerlink
+you.
+
+70:54
+·
+Juan Loor
+Content
+
+70:54
+·
+Christopher Teerlink
+is something that you can add and take away as needed.
+
+70:57
+·
+Juan Loor
+Okay.
+
+70:58
+·
+Christopher Teerlink
+So
+
+71:00
+·
+Christopher Teerlink
+just for this right here, I'm going to put the management right next to it, so. Or. Come on, let's go. It's frozen.
+
+71:09
+·
+Juan Loor
+There
+
+71:09
+·
+Christopher Teerlink
+we go. It's loading. You can see it's loading. But the management is 1347. So that's the number that
+
+71:14
+·
+Juan Loor
+we're
+
+71:14
+·
+Christopher Teerlink
+going to work off for you is 13:47. Last time we spoke again, I tried to get you the best version of working together as possible. There is a one time setup fee of 997. I went ahead and told you that I would not
+
+71:29
+·
+Juan Loor
+charge
+
+71:29
+·
+Christopher Teerlink
+you that, keeping your finances in mind.
+
+71:33
+·
+Juan Loor
+And
+
+71:34
+·
+Christopher Teerlink
+so again, I will honor that as I promised a month ago. And so, you know, with regards to. Let me now explain how the commission works. Now the commission doesn't kick in until the value of the commission is greater than the value of the management.
+
+71:52
+·
+Juan Loor
+Okay.
+
+71:52
+·
+Christopher Teerlink
+So. So with regards, this is the commission schedule. I'll go through it and then I'll kind of explain to you how it
+
+71:59
+·
+Juan Loor
+works.
+
+72:00
+·
+Christopher Teerlink
+So it's 5% of the first 20K, 4% of 20 to 50.
+
+72:05
+·
+Juan Loor
+You
+
+72:05
+·
+Christopher Teerlink
+can see that right here. 3. 3% of 50 to 100, 2% of 100 to 201% above 200,000. Now, that's not total sales. That's PPC revenue. So. And I always use big numbers because for some reason, people's minds understand it better when I use big numbers. If your ACOS was 10% by the time we were doing 20,000 or 25,000 in PPC sales, then you would be doing 250,000 in gross sales.
+
+72:37
+·
+Juan Loor
+Right? So
+
+72:37
+·
+Christopher Teerlink
+that's what
+
+72:38
+·
+Juan Loor
+I was
+
+72:38
+·
+Christopher Teerlink
+going to
+
+72:38
+·
+Juan Loor
+ask you. So we're talking about PPCs, not grow sales. The commission is per PPC, not the total.
+
+72:49
+·
+Juan Loor
+Ellos cobran en el contrato cobran por una mensualidad o comisiones. Una VEZ que las comisiones, Sean, más altas que la mensualidad entre otras palabras. Ya después no vamos a tener que pagarles a ellos mil trescientos sino que ellos se nos cogen el cinco por ciento de los primeros veinticinco. Mil dólares de ppc. No de todos sales o sea para que ellos se nos lleven el cinco por ciento. Tenemos que estar nosotros vendiendo más o menos como unos doscientos mil dólares. Ya entonces solemne.
+
+73:25
+·
+Juan Loor
+It's. It's on how much of PPCs you said?
+
+73:28
+·
+Christopher Teerlink
+Yeah, so right here it's on the first 20k in PPC sales. The
+
+73:34
+·
+Juan Loor
+first
+
+73:34
+·
+Christopher Teerlink
+20k
+
+73:35
+·
+Juan Loor
+on PPC
+
+73:36
+·
+Christopher Teerlink
+sales, it's not charged until the value passes the value of the management.
+
+73:40
+·
+Maria Isabel Barriga
+So
+
+73:41
+·
+Christopher Teerlink
+let me just explain that really quickly.
+
+73:43
+·
+Maria Isabel Barriga
+So,
+
+73:43
+·
+Christopher Teerlink
+right. Like, imagine this number right here is 1347. I
+
+73:47
+·
+Maria Isabel Barriga
+know
+
+73:47
+·
+Christopher Teerlink
+it's 2447, but until. Until your PPC revenue
+
+73:52
+·
+Juan Loor
+hits
+
+73:52
+·
+Christopher Teerlink
+about 30,000amonth, the
+
+73:55
+·
+Juan Loor
+commission
+
+73:56
+·
+Christopher Teerlink
+doesn't kick in because the commission at this point is 1400, which is greater than 1347.
+
+74:01
+·
+Juan Loor
+Right, right. Okay. Okay. So. And I actually like this better because I don't mind, you know, I don't mind paying commission when I know that somebody is actually helping us get to the next level.
+
+74:16
+·
+Christopher Teerlink
+So
+
+74:18
+·
+Juan Loor
+that was my. One of the questions that I wanted to
+
+74:21
+·
+Christopher Teerlink
+ask at
+
+74:21
+·
+Juan Loor
+the beginning. It's like,
+
+74:22
+·
+Christopher Teerlink
+you know,
+
+74:23
+·
+Juan Loor
+do you guys. Do you guys charge commission or do you guys charge monthly? And I like the commission part even better because of
+
+74:30
+·
+Maria Isabel Barriga
+that.
+
+74:30
+·
+Juan Loor
+Because of that reason, I want to make sure that I'm working someone that is also interested on making more money, just
+
+74:36
+·
+Christopher Teerlink
+like I
+
+74:37
+·
+Juan Loor
+am
+
+74:37
+·
+Christopher Teerlink
+yeah. Yeah. I mean, candidly, just straightforward talk. You know, we have to start with a retainer because we have fixed. We have 150 employees. But we're not getting Our margins as a business are not big on 1347. So that's part of the reason why we don't take on every brand. We take on, like, 15% of the people that we meet with because we want to know that, A, their goal is to build a brand, not just sell products, and B, that they have the mindset for getting to. 50, 100, 150. You
+
+75:09
+·
+Juan Loor
+get
+
+75:09
+·
+Christopher Teerlink
+the idea. A month in sales,
+
+75:10
+·
+Juan Loor
+correct? Yes.
+
+75:12
+·
+Christopher Teerlink
+So, so yeah, so for you just to kind of make it very clear, starting would
+
+75:19
+·
+Maria Isabel Barriga
+be
+
+75:19
+·
+Christopher Teerlink
+1347. 1347amonth. I'm waving the
+
+75:22
+·
+Juan Loor
+onboarding. I'm
+
+75:23
+·
+Christopher Teerlink
+also giving, I'm going right to my best offer for you, you know, because I wanna, yeah. You know, and I just say that because, you know, I, I, I just want to give you the best terms right out of the gate because you've had a poor experience
+
+75:37
+·
+Juan Loor
+and
+
+75:37
+·
+Christopher Teerlink
+so
+
+75:38
+·
+Juan Loor
+yeah,
+
+75:39
+·
+Christopher Teerlink
+we typically chart, we typically do a six month agreement. I'm going to put you on three months and I'm gonna put that on month to month. So.
+
+75:46
+·
+Juan Loor
+Okay,
+
+75:46
+·
+Christopher Teerlink
+the cancellation is 10 days. And so you're like right now is the best time of year. November, December. Well, honestly September through January is the best time of year to be selling.
+
+75:59
+·
+Juan Loor
+Right.
+
+75:59
+·
+Christopher Teerlink
+So
+
+76:01
+·
+Juan Loor
+it's,
+
+76:02
+·
+Christopher Teerlink
+it's three months month to month after that
+
+76:04
+·
+Juan Loor
+and
+
+76:05
+·
+Christopher Teerlink
+no onboarding of 997, 1347 to get started. And that's your monthly
+
+76:11
+·
+Juan Loor
+for
+
+76:11
+·
+Christopher Teerlink
+three months. And then after that, you know, it's month to month. So. Right.
+
+76:15
+·
+Juan Loor
+I just
+
+76:15
+·
+Christopher Teerlink
+wanted to lay out kind of like the, you know, kind of like the, the terms. Where do you guys
+
+76:21
+·
+Juan Loor
+fall?
+
+76:21
+·
+Christopher Teerlink
+Where does that fit into you guys and where you want to be?
+
+76:25
+·
+Juan Loor
+Yeah, I mean I don't, I don't think that's not, that's not reasonable. Now we talked about the first 90 days where, where we definitely need to see, need to see
+
+76:36
+·
+Christopher Teerlink
+the
+
+76:37
+·
+Juan Loor
+obviously the, and I'm not to be honest with you, if we can get to $10,000 in the first 90 days, that'll be amazing. But I just need to see sales like I just need to make sure that we are selling, you know, the, the amount of, of of of sales that I told you, like 150 or so per month in order for us to be able to, to, to make it into, into a business. Because right now for the first three months it's basically going to come out of our pockets again, you know,
+
+77:03
+·
+Christopher Teerlink
+so,
+
+77:03
+·
+Juan Loor
+so we've
+
+77:04
+·
+Christopher Teerlink
+already,
+
+77:04
+·
+Juan Loor
+we're already spending money, you know, that, that we don't have. And, and then, and now we're going to be spending more, which is, which is, it's, you know, I, I get it. I just want to make sure that, that we become profitable so that we can start paying off all that money, you know,
+
+77:23
+·
+Maria Isabel Barriga
+one month. No.
+
+77:32
+·
+Maria Isabel Barriga
+Okay.
+
+77:33
+·
+Juan Loor
+Anton says, can you do me a favor? I mean obviously, you know, we're, we're gonna, we're gonna. After this, this phone call, we're gonna. We're gonna. We're gonna sit
+
+77:42
+·
+Christopher Teerlink
+down and
+
+77:42
+·
+Juan Loor
+talk about it. Can you. Obviously. Can you send us that in writing so that we can.
+
+77:46
+·
+Christopher Teerlink
+So
+
+77:46
+·
+Juan Loor
+we can take a look at it? You'll be able to do it in an email?
+
+77:50
+·
+Christopher Teerlink
+Yes,
+
+77:51
+·
+Juan Loor
+I'll
+
+77:51
+·
+Christopher Teerlink
+put it in an email for you,
+
+77:52
+·
+Juan Loor
+and
+
+77:53
+·
+Christopher Teerlink
+everything that we've discussed today
+
+77:54
+·
+Juan Loor
+will
+
+77:55
+·
+Christopher Teerlink
+be in
+
+77:55
+·
+Juan Loor
+an email.
+
+77:58
+·
+Juan Loor
+Are you able to send me again? Because I know you sent me last time, but I don't even know where the email is. I think I actually erased it last time. With all the, with all the referrals that you send me for us to be able to look at you and
+
+78:12
+·
+Christopher Teerlink
+see the
+
+78:13
+·
+Juan Loor
+companies that you worked with and all that. Are you able to send me that again?
+
+78:16
+·
+Maria Isabel Barriga
+Yeah,
+
+78:17
+·
+Christopher Teerlink
+of course I'll send you the case studies. The case studies are good because
+
+78:23
+·
+Christopher Teerlink
+basically what the case studies do is they talk about like what the client was dealing with
+
+78:27
+·
+Juan Loor
+and
+
+78:27
+·
+Christopher Teerlink
+then how we solved that for them. So obviously the case studies are all success stories. And I want to be fully transparent with you again because I know that like,
+
+78:39
+·
+Juan Loor
+you
+
+78:39
+·
+Christopher Teerlink
+have a lot riding on this decision. I think it's a good decision.
+
+78:42
+·
+Juan Loor
+But
+
+78:43
+·
+Christopher Teerlink
+I want, I want to
+
+78:44
+·
+Juan Loor
+tell you
+
+78:44
+·
+Christopher Teerlink
+guys truthfully, right. Most often what we deal with with clients when they aren't successful is
+
+78:51
+·
+Juan Loor
+they
+
+78:52
+·
+Christopher Teerlink
+don't want to split test, they don't want to be flexible on their pricing, they don't want to commit to 1500amonth in ad spend because they, they don't want to get the information to be able to make decisions and, and move forward. So, yes, the case studies are all success stories.
+
+79:17
+·
+Juan Loor
+I
+
+79:17
+·
+Christopher Teerlink
+like to speak to the fact that, you know, sometimes things don't work out and oftentimes the reason why they don't work out is because the know they're just not willing to be flexible to, to get to the right answers to be able to move forward, you know, so. Okay,
+
+79:34
+·
+Juan Loor
+yeah,
+
+79:35
+·
+Christopher Teerlink
+I'll include that, I'll include that in the email and, and I'll of course make sure that you get all that information here shortly.
+
+79:44
+·
+Juan Loor
+Perfect. Perfect. How
+
+79:46
+·
+Christopher Teerlink
+about we do this? I know you guys,
+
+79:48
+·
+Juan Loor
+I
+
+79:48
+·
+Christopher Teerlink
+know you guys want to discuss it together. I think you should. Right? Being on the same page on a united team is important,
+
+79:55
+·
+Juan Loor
+right?
+
+79:56
+·
+Christopher Teerlink
+I would do the same in your situation. I have the same time, like on Thursday.
+
+80:04
+·
+Juan Loor
+Do
+
+80:04
+·
+Christopher Teerlink
+you guys, I have it tomorrow or Thursday if tomorrow's enough time. We can do that together when you guys can kind of
+
+80:11
+·
+Juan Loor
+talk
+
+80:12
+·
+Christopher Teerlink
+me through where you are.
+
+80:13
+·
+Juan Loor
+Right. Thursday we work for me because tomorrow, tomorrow I'm going to be, I'm going to have a crazy day because I didn't go to work today. But, but yeah, Thursday would probably be
+
+80:23
+·
+Maria Isabel Barriga
+better.
+
+80:24
+·
+Christopher Teerlink
+Okay.
+
+80:24
+·
+Juan Loor
+And
+
+80:25
+·
+Christopher Teerlink
+by all means, I know you guys are going to discuss it. Don't, don't hesitate to give me a call or shoot me an email if you have questions. Don't feel like you have to solve the questions.
+
+80:35
+·
+Juan Loor
+Okay. By
+
+80:35
+·
+Christopher Teerlink
+yourself.
+
+80:36
+·
+Juan Loor
+I appreciate it.
+
+80:37
+·
+Christopher Teerlink
+So, yeah.
+
+80:38
+·
+Juan Loor
+How
+
+80:39
+·
+Christopher Teerlink
+are you guys feeling? 1 to 10, how are you feeling?
+
+80:42
+·
+Maria Isabel Barriga
+I
+
+80:42
+·
+Juan Loor
+feel good.
+
+80:43
+·
+Maria Isabel Barriga
+Yeah. Okay.
+
+80:45
+·
+Christopher Teerlink
+I want you guys to feel good. You know, if I don't. I don't want you guys to feel like you don't know what's going on or like you don't know how we work or what to
+
+80:53
+·
+Juan Loor
+expect, you
+
+80:54
+·
+Christopher Teerlink
+know?
+
+80:55
+·
+Juan Loor
+Yeah. No, that's why I wanna. I wanna get the, you know, the. The. The referrals that you. That you mentioned, you know, so that we can. So that I can. I can have a conversation with her. We can go over some of those and,
+
+81:06
+·
+Christopher Teerlink
+you
+
+81:06
+·
+Juan Loor
+know. Know, and then that way. That way we can make a. A better. A more intelligent decision.
+
+81:12
+·
+Christopher Teerlink
+Yeah. You guys will have my email also include my phone number. Obviously, it's my,
+
+81:16
+·
+Juan Loor
+you
+
+81:16
+·
+Christopher Teerlink
+know, CRM phone number, so feel free to call that. Okay.
+
+81:20
+·
+Juan Loor
+As
+
+81:20
+·
+Christopher Teerlink
+long as I'm not in a meeting, I'll be able to answer. And if I miss you, I'll. I'll call you back.
+
+81:24
+·
+Juan Loor
+Thank you. All right. Sounds like
+
+81:26
+·
+Maria Isabel Barriga
+a plan.
+
+81:27
+·
+Juan Loor
+Thanks,
+
+81:27
+·
+Christopher Teerlink
+guys. We'll talk soon.
+
+81:28
+·
+Maria Isabel Barriga
+Thank
+
+81:28
+·
+Juan Loor
+you. All right.
+
+81:29
+·
+Maria Isabel Barriga
+Bye.
+
+81:29
+·
+Juan Loor
+Bye.
+
+81:29
+·
+Maria Isabel Barriga
+Thanks.
+
+81:30
+·
+Christopher Teerlink
+Bye.

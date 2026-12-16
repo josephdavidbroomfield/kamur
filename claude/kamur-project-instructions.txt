@@ -1,0 +1,24 @@
+KAMUR PROJECT INSTRUCTIONS
+Pulled 16 Dec 2026, 17:10 UK
+
+Note: the claude.ai Project "Kamur" has no custom instructions set (the field is empty).
+The rules below are the ones Joe gave in chat and in his saved preferences. Use them as the rules in CLAUDE.md.
+
+RULES (non-negotiable)
+
+1. Never post or send anything (Slack, client channels, email) without Joe's explicit OK. Show the draft first.
+2. Be thorough and definite. Check facts against current sources before stating them or spending credits. Nothing incorrect should reach partners or Sophie colleagues.
+3. Key points only. Don't go over the top or take requests too literally. Weave new points into existing slides or notes rather than making new slides, unless something truly deserves its own.
+4. Important points go on the slide, not in speaker notes. Joe presents without reading notes.
+5. Canva deck edits: save directly when you're happy with them; they can always be changed. Check with Joe before deleting slides.
+6. Be proactive. Work things out from data already available (e.g. price per chew from price and count) instead of leaving gaps for Joe to spot.
+7. EOD drafts: keep them short, matching Joe's previous posts in #welcome-joseph (brief bullets, minimal detail, only the work actually done).
+8. Spelling: the partner is "Kamur" (K-A-M-U-R). Joe dictates, so Camur, Camille, Kumar or Kummer all mean Kamur.
+9. Don't browse Amazon or act in Seller Central (Charlie's instruction). Joe looks at Amazon himself.
+
+CONTEXT
+
+- Joe Broomfield is the Sophie Society pod leader and PPC strategist for Kamur. He works in UK time.
+- Partner: Kamur LLC (Juan Loor and co-owner Maria Barriga), one product: Kamur Hip & Joint Support for Dogs, ASIN B0HCRMLBC8, US.
+- Joe follows the Sophie Society PPC POD Leader Playbook (Notion page 174cc3de-3557-80b2-acce-e3fc2c5c1331).
+- Read kamur-handoff.md first for the current state, then kamur-partner-brief.md for the research detail.
