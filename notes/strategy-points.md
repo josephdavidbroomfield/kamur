@@ -1,0 +1,93 @@
+# Strategic Onboarding, 21 Dec: points list (running)
+
+Started 16 Dec 2026, about 17:45 UK. Same format as the Pulcro deck-points list: each point says where it goes. **Slide** = the main message. **Notes** = speaker notes. **Internal** = for Joe only. Kamur rule: important points go on the slide, not in the notes.
+
+Labels: ✅ checked (source, date) · ≈ estimate or calculation · ❓ unconfirmed. No Sophie team names in anything Juan sees.
+
+## Data cut-offs (Sophie Hub, pulled 16 Dec, 17:30–17:40 UK)
+
+- Orders: to 16 Dec 16:56 UK (`get_orders_summary`, 180 days).
+- Amazon finances (fees, promotions): the last sale was posted on 22 Oct. Account fees run to Dec (`get_financial_summary`, 180 days).
+- Search Query Performance: 4 weekly windows, 15 Nov–12 Dec, US (`get_sqp_metrics`). There is no monthly window yet.
+- FBA stock: read live from Amazon at 17:34 UK (`get_inventory_availability`).
+- **Not usable yet:**
+  - Sales & Traffic (sessions, conversion): only 3 days are loaded (connected today). Re-pull once the backfill lands.
+  - Listing content and fee preview: the merchant listings report isn't loaded yet.
+  - Account health: not loaded yet.
+  - **Ads:** the store still has no Amazon Ads profile (`list_stores`, `list_ad_campaigns`, 17:35 UK). Joe says the ads connection is sorted, so re-check tomorrow after the overnight sync (about 08:00 UK).
+
+## 1. Topline: "Kamur is barely being seen yet"
+
+- **Slide:** 20 units sold since launch, and none since October.
+  - ✅ By month: Aug 11, Sep 7, Oct 2, Nov 0, Dec 0 (to 16 Dec). Revenue $516.90 from 20 orders, one of them Amazon Business ($26). One cancellation is excluded.
+  - Source: Sophie Hub orders and finances, 16 Dec.
+  - Why it matters: we're starting from zero momentum, so treat it as a new launch (as agreed with Juan on 15 Dec).
+- **Slide:** in 4 weeks, Kamur showed up in Amazon search 7 times.
+  - ✅ The only searches with a Kamur impression were "kamur" (6 impressions, 2 clicks, 15–28 Nov) and "dog joint support" (1 impression, 1 click, 15–21 Nov). There were none at all from 29 Nov to 12 Dec.
+  - Source: SQP, 15 Nov–12 Dec.
+  - This fits Helium 10 (14 Dec): ranked only on pages 2–6, and no paid keywords.
+  - Why it matters: the conversion problem (clicks but no sales) can only be worked on once shoppers see the listing. Ads are what get it seen. The image test and the listing fixes then turn those views into sales.
+- **Notes:** Brand Analytics data exists for the store, so Kamur has Brand Registry (✅ inferred: SQP needs it). That makes Sponsored Brands, A+, the Brand Store, Vine and Manage Your Experiments available.
+
+## 2. Price and value: "Good price per tub, dear per chew"
+
+- **Slide (with the How You Compare table, moved from the kickoff deck):** per tub, Kamur ($24.99) is below what buyers paid on "dog joint support" (median $27.99). Per chew it costs about 4x the budget tubs, which have the same 250 mg of glucosamine.
+  - ✅ $27.99 median purchase price: SQP, whole market, 15–21 Nov. It's one search and one week (12 purchases), so treat it as a pointer, not proof.
+  - ✅ Per-chew table: project brief, 14 Dec. Kamur $0.42; Petsology, YUMA'S and Vet Promise $0.09–0.10.
+  - Why it matters: Juan calls his price "very competitive", and per tub it is. The gap is the count (60 chews), not the sticker price. The options to discuss are positioning (what makes it worth more), a bigger pack, or price.
+- **Internal:** the same search converted at 20% of clicks across the whole market (60 clicks, 12 purchases, SQP 15–21 Nov). It's too small to plan on, but it's above the 10% used for break-even below.
+
+## 3. Unit economics: "Break-even is about 52% ACoS"
+
+- **Slide:** about $12.95 per sale before ads, so ads can take up to about 52% of sales before Kamur loses money on a sale.
+  - ✅ FBA fee $4.09 per unit (Amazon finances, Sep–Oct; $3.88 in Aug).
+  - ≈ Referral fee 15% = $3.75. This is Amazon's standard pet rate, an assumption; see Internal below.
+  - ❓ COGS ~$4 (sales notes only; Juan to add it to the cost sheet).
+  - ✅ Shipping to Amazon $0.20 (intake form).
+  - ≈ $24.99 − $7.84 fees − $4.00 − $0.20 = $12.95. Break-even ACoS 52% (was ~54% in the handoff, from the ~$7.50 fee estimate).
+  - ≈ Break-even cost per click: $1.30 at 10% conversion. Amazon's suggested bids are $5.50–6.43 (Helium 10, 14 Dec), so bids start low and only rise where clicks convert.
+- **Slide or Notes:** sales needed to cover ads, our fee and Amazon's fixed fees (≈, at $12.95 a sale):
+  - $1,500 ads: about 226 a month (~7.5 a day).
+  - $1,000 ads: about 187 a month (~6 a day).
+  - At 150 a month on $1,500: TACoS 40%, about $360 left after ads and fixed fees, before the $1,347 fee.
+  - Why it matters: Juan's 150 covers the ads but not our fee. That's consistent with "no profit promise in month 1" and with a small profit by month 3 being a stretch. Say it plainly and early.
+- **Notes, fixed monthly costs (✅ Amazon finances):** Professional plan $39.99. Storage about $40 a month in Nov–Dec, for 480 units at peak-season (Oct–Dec) rates, so expect less from January. Together about $80 a month, not in the per-sale margin.
+- **Internal:**
+  - Referral was charged at about 5% of the price paid in Sep and Oct, against about 14% in Aug. It's unexplained; it could be a new-seller incentive. At 5%, the margin would be about $15.45 and break-even about 62%. Don't plan on it until it's checked.
+  - Sep sales also carried $55 of promotions (31% of that month's sales). Probably a discount code; ask Juan if it matters.
+- **Internal:** 8 reviews from 20 units is a 40% review rate, and Juan said most sales were to friends and family. Amazon doesn't allow reviews from friends and family, so some could be removed. Don't raise it as an accusation. Build new reviews through Vine and Request a Review, and ask how the first reviews came in.
+
+## 4. Stock and timing
+
+- **Notes:**
+  - ✅ 480 units at FBA (live, 16 Dec 17:34 UK; 0 inbound, 0 reserved), plus 500 at home (Juan).
+  - ≈ At 150 a month that's about 3 months at FBA, about 6.5 months in all. Restocking takes 20–25 days, and home stock reaches FBA in about a week.
+  - Why it matters: no stock risk for the 90-day plan. Send the home stock in at about month 2 to keep FBA topped up.
+- **Notes:** Juan is in Miami 23 Dec–5 Jan, working from his laptop. If the campaigns launch after the 21 Dec call, the first week runs while he's away. Agree how we update him over those dates.
+
+## 5. Main image test
+
+- **Internal:** a main image test needs traffic before it can read a result. Manage Your Experiments only offers ASINs with enough recent traffic (❓ check eligibility for B0HCRMLBC8; at 7 search impressions in 4 weeks it is likely not eligible yet). Plan to start the test once the ads bring traffic, not before, and say so on the slide so Juan isn't waiting on it.
+
+## 6. Still to build (needs data)
+
+- **PPC audit of Juan's two campaigns:** needs ads data, either Sophie Hub once the profile shows, or Ads console exports.
+- **Keyword list, competitor sheet, and page-1 sales needed (CPR) per keyword:** Helium 10 can't be used until 21 Dec, so this needs Joe's Cerebro and X-Ray exports, or a Sophie Hub research run (uses credits; Joe's OK first).
+- **Campaign outline:** single-keyword exact campaigns plus auto (Charlie, 14 Dec), at $1,500 on the main slide and $1,000 in the appendix (Charlie, 16 Dec: present the strategy).
+- **Months 1–3 sales estimate and profit outlook:** from the CPR, the bids and the break-even above.
+
+## Suggested deck order (adapted from the Pulcro strategy deck)
+
+1. Topline
+2. Market, keywords and competitors (including How You Compare)
+3. Reviews plan
+4. Free listing wins (A+ pack mismatch, title breeds vs pack image, no video, label size) and the main image test
+5. Ads: audit of the two campaigns
+6. Campaign outline at $1,500
+7. Targets and budget (break-even, sales needed, months 1–3)
+8. Timing
+9. Goals
+10. Roadmap
+11. Next steps
+
+Appendix: the $1,000 version.
