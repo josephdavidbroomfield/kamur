@@ -28,7 +28,7 @@ Labels: ✅ checked (source, date) · ≈ estimate or calculation · ❓ unconfi
 
 **Corrections made while building:**
 - "~22k searches a month" is the top 3 general terms (Helium 10, 14 Dec: joint supplement for dogs 23,866 · glucosamine for dogs 21,860 · dog joint supplement 21,811). The 22,056 figure in the brief is Wuffes, a competitor brand term, so it isn't used.
-- "Typos" removed from the listing points: no typo was found in the 14 Dec listing PDF.
+- Typos are real (✅ live listing via Sophie Hub, 18 Dec): bullet 1 "Glucosamine HCI" (should be HCl), bullet 2 "adition". Now on slide 10 as "Fix 2 typos in the bullets" and in the free fixes on slide 23.
 
 **Ads audit (✅ Sophie Hub, pulled 18 Dec; data from 18 Oct):**
 - 3 campaigns, not 2: Exact (267672623927897), Sponsored Brands (92080715787879), Auto (38141595017326).
