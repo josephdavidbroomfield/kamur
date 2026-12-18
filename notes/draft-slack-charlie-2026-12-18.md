@@ -23,4 +23,4 @@ Cosequin: https://www.amazon.com/dp/B003ULL1NQ
 
 ## Follow-up (DRAFT, not sent)
 
-Also worth adding: they don't really have a USP to justify the price. The listing makes no claims at all: the bullets are just ingredient amounts, flavour, how to serve and the count. There's no vet recommendation, testing or quality seal, and it's a standard glucosamine, chondroitin and MSM formula with no signature ingredient. The pricier competitors back theirs up: Cosequin and Dasuquin with "#1 vet recommended" and "made in the US", Wuffes with "vet recommended" and extra ingredients like green-lipped mussel.
+Also, they don't really have a USP or any claims to justify the price. The listing just states ingredients, flavour and count, while pricier competitors lean on "vet recommended", "made in the US" or extra ingredients.
