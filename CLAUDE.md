@@ -14,7 +14,7 @@ Source: `claude/kamur-project-instructions.txt`, plus four rules Joe carried ove
 - **Be proactive.** Work things out from data already available (e.g. price per chew from price and count) instead of leaving gaps for Joe to spot.
 - **Never change bids, budgets, campaigns or the listing.** Recommendations only; skills that can write run in preview only. Juan agreed that Sophie can change, rename or delete his two campaigns, but Joe makes those changes, not Claude. Any other Sophie Hub write (saved research, the cost book): describe it and get Joe's OK first.
 - **Don't name Sophie team members in anything the partner sees or hears.**
-- **Don't browse Amazon or act in Seller Central** (Charlie's instruction). Joe looks at Amazon himself.
+- **Amazon: public pages only, never logged in, never Seller Central.** Joe lifted the no-browsing rule on 18 Dec: reading public Amazon product and search pages with no login (a fresh browser on this server) is fine, e.g. for competitor prices, counts, ingredients and claims. Never sign in, buy, or act in Seller Central (Charlie's instruction).
 - **EOD drafts** for #welcome-joseph: short, brief bullets, minimal detail, only the work actually done, matching Joe's earlier posts.
 - **Spelling:** the partner is "Kamur" (K-A-M-U-R). Joe dictates, so Camur, Camille, Kumar or Kummer all mean Kamur.
 

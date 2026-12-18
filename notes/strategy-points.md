@@ -79,6 +79,24 @@ Labels: ✅ checked (source, date) · ≈ estimate or calculation · ❓ unconfi
   - Why it matters: Juan calls his price "very competitive", and per tub it is. The gap is the count (60 chews), not the sticker price. The options to discuss are positioning (what makes it worth more), a bigger pack, or price.
 - **Internal:** the same search converted at 20% of clicks across the whole market (60 clicks, 12 purchases, SQP 15–21 Nov). It's too small to plan on, but it's above the 10% used for break-even below.
 
+**18 Dec price/value check (for Joe to ask Charlie).** Tub prices: research run 7e4ca45b, 18 Dec (50 competitors on "dog joint supplement"). ✅ Amazon = public product page read 18 Dec with no login (Amazon showed a robot check after 3 pages, so the rest is from brand and retailer pages via web search).
+
+- Per tub: $24.99 vs median $34.93; 32 of 50 cost more, 16 less. ~68% of estimated units sold are dearer tubs.
+
+| Product | Tub · chews | Per chew | Glucosamine per chew | Per 500 mg glucosamine | Extras | Claims | Sales |
+|---|---|---|---|---|---|---|---|
+| Kamur | $24.99 · 60 | $0.42 | 250 mg | $0.83 | chondroitin 96, MSM 179, vit C, E | none beyond "Hip & Joint Support" | ~0 |
+| Wuffes S/M | $38.95 · 60 | $0.65 | 400 mg (brand site) | $0.81 | MSM 200, chondroitin 50, green-lipped mussel, hyaluronic acid, omega-3 | "Vet Recommended"; ad: "90%+ positively rate Wuffes for mobility" | ~28k est. |
+| Dasuquin S/M ✅ Amazon | $49.99 · 84 | $0.60 | 600 mg | $0.50 | MSM 400, chondroitin 250, ASU, boswellia, green tea | "#1 veterinarian recommended", "backed by science", made in the US | 20K+ bought/mo |
+| Cosequin tablets ✅ Amazon | $34.91 · 132 | $0.26 | 600 mg | $0.22 | chondroitin 300, MSM 250 | "#1 vet recommended retail joint health supplement brand", made in the US | 30K+ bought/mo |
+| Pet Honesty | $27.99 · 90? | ~$0.31 if 90 | 625 mg (Petco, Vitacost, Chewy) | ~$0.25 | turmeric 500, MSM 325 | "vet-recommended" (Petco) | ~8k est. |
+| Amazon Basics | $29.86 · 120 | $0.25 | 200 mg (secondary sites) | $0.62 | MSM 100, green-lipped mussel 100 | "veterinarian-reviewed" | ~3.8k est. |
+| Chew + Heal B0FBBQKVYL | $24.99 · 60 | $0.42 | not found | – | green-lipped mussel | "Made in the USA" (title) | ~2.8k est. |
+| Petsology, YUMA'S | $21.59–23.99 · 240–250 | $0.09–0.10 | 250 mg (14 Dec) | $0.17–0.20 | – | – | 4–5k each est. |
+
+- Read: per tub cheap; per chew upper-middle (dearer than Cosequin, Pet Honesty, Amazon Basics and the budget tubs; cheaper than Dasuquin and Wuffes); per mg of glucosamine the dearest checked, level with Wuffes, which adds extra ingredients and vet/survey claims. Same tub price and count as Chew + Heal, which says "Made in the USA".
+- Pet Honesty's count on Amazon and Chew + Heal's milligrams are not confirmed. Zesty Paws, Strellalab and Native Pet: formulas vary by version; not matched to their ASINs.
+
 ## 3. Unit economics: "Break-even is about 52% ACoS"
 
 - **Slide:** about $12.95 per sale before ads, so ads can take up to about 52% of sales before Kamur loses money on a sale.

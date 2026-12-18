@@ -14,7 +14,7 @@ RULES (non-negotiable)
 6. Be proactive. Work things out from data already available (e.g. price per chew from price and count) instead of leaving gaps for Joe to spot.
 7. EOD drafts: keep them short, matching Joe's previous posts in #welcome-joseph (brief bullets, minimal detail, only the work actually done).
 8. Spelling: the partner is "Kamur" (K-A-M-U-R). Joe dictates, so Camur, Camille, Kumar or Kummer all mean Kamur.
-9. Don't browse Amazon or act in Seller Central (Charlie's instruction). Joe looks at Amazon himself.
+9. Don't act in Seller Central (Charlie's instruction). Browsing Amazon: lifted by Joe on 18 Dec for public pages with no login (see CLAUDE.md).
 
 CONTEXT
 

@@ -120,7 +120,7 @@ Where this section disagrees with the sections below, this one is newer. It was 
 6. **Be proactive.** Work things out from data already available (e.g. price per chew from price and count) instead of leaving gaps for Joe to spot.
 7. **EOD drafts:** keep them short, matching Joe's previous posts in #welcome-joseph (brief bullets, minimal detail).
 8. **Spelling:** "Kamur". Dictation variants (Camur, Camille, Kumar, Kummer) all mean Kamur.
-9. **Don't browse Amazon or act in Seller Central** (Charlie's instruction during kickoff prep). Joe looks at Amazon himself.
+9. **Don't act in Seller Central** (Charlie's instruction during kickoff prep). Browsing Amazon was also off-limits until 18 Dec, when Joe lifted it: public pages with no login are fine (see CLAUDE.md).
 
 ## 4. Goal right now
 
