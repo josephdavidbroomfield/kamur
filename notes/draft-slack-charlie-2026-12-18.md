@@ -12,4 +12,9 @@ I'm not sure how best to approach this:
 a) breaking it to Juan, and
 b) how we drive sales from here.
 
-I'm also not sure what research the sales team does before signing a partner, but this doesn't feel like a strong acquisition to me. It would be great to discuss how we move forward.
+I'm also not sure what research the sales team does before signing a partner, but this doesn't feel like a strong acquisition to me.
+
+It'd be great to get your thoughts on these when you get a chance.
+
+Kamur: https://www.amazon.com/dp/B0HCRMLBC8
+Cosequin: https://www.amazon.com/dp/B003ULL1NQ
