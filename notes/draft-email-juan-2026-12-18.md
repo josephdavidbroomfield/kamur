@@ -10,7 +10,7 @@ Hi Juan,
 
 Just checking you've seen the invite for our Strategy Onboarding Call on Monday, 21 Dec at 11:30am CT (45 minutes, Google Meet: https://meet.google.com/dax-ywqi-djv). It hasn't been accepted yet, and I'm preparing your full strategy, campaign plan and budget for that call. Could you accept it, or let me know if the time no longer works?
 
-Also, are you able to see Slack? It's our main channel: updates through the week, questions and your weekly report all go there, and it's much quicker for both of us. There's a summary of our kickoff call waiting for you there. If anything is stopping you from using it, like logging in or notifications, let me know and we'll sort it. If you'd really rather use email, tell me and we'll make it work, but we strongly prefer Slack.
+Also, are you able to see Slack? It's our main channel, where we keep everything for Kamur in one place: updates through the week, questions and your weekly report all go there. There's a summary of our kickoff call waiting for you there. If anything is stopping you from using it, like logging in or notifications, let me know and we'll sort it. If you'd really rather use email, tell me and we'll make it work, but we strongly prefer Slack.
 
 Thanks,
 Joe
