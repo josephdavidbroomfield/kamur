@@ -18,9 +18,10 @@ Labels: ✅ checked (source, date) · ≈ estimate or calculation · ❓ unconfi
 | 8 | Competitors: price-per-chew chart | ✅ done |
 | 10 | Product Page: listing screenshot and fixes | ✅ done |
 | 12 | PPC Audit: chart and findings | ✅ done |
+| 14 | Lifecycle overview: the template's "You are here" pin added at "Product live" (Phase 1, Launch). Slide 15 (Launch) already had the pin | ✅ done 18 Dec |
 | 19 | Goals: ~150 units a month · lift conversion · to agree: page 1 for core keywords / ~$10k a month profit · live off the store · 3 new launches | ✅ done |
-| 20 | Campaign Outline | ⏳ Monday |
-| 21 | Product Information Dashboard | ⏳ Monday |
+| 20 | Campaign Outline v1: Ranking (exact, one keyword each; 5 candidates with volumes) ~65% · Research (auto, close and loose, low bids) ~25% · Brand ('kamur' exact, his Sponsored Brands campaign reviewed, video later) ~10%. Footer: $1,500 (~$50 a day); on $1,000 the same plan with 3 ranking keywords; picks confirmed with research. Bids and the Sponsored Brands question in notes | ✅ v1 18 Dec; refine with research |
+| 21 | Product Information Dashboard: per-sale table ($24.99 − $3.75 referral − $4.09 FBA − $0.20 shipping − $4.00 cost "to confirm" = $12.95) + break-even boxes (52% · ~$1.30 click vs $5.50+ suggested · ~226 sales a month at $1,500, 187 at $1k). Sources in notes | ✅ done 18 Dec; update when COGS arrives |
 | 23 | How You Can Help: costs, lead time and MOQ · dose by weight · free page fixes · approve plan and budget | ✅ done |
 | 24 | Roadmap: Day 1 kickoff 14 Dec · Day 2 audits · Day 7 this call · Day 8 campaigns live once approved | ✅ done |
 | 27 | Next Steps: approve plan and make page fixes / take over existing campaigns · track rank on core keywords | ✅ done |
@@ -41,7 +42,9 @@ Labels: ✅ checked (source, date) · ≈ estimate or calculation · ❓ unconfi
 
 **Internal (Joe only, don't raise as an accusation):** one reviewer shares Juan's surname, one review mentions "bacon-flavored" (the product is chicken), and one is in Spanish. This adds to the friends-and-family review risk in section 3. Ask how the first reviews came in.
 
-**Left for Monday (needs Juan or Helium 10):** Campaign Outline (slide 20), unit economics with target and budget (needs COGS and CPR), the Product Information Dashboard (slide 21). Helium 10 quota resets 21 Dec. Still waiting on Juan (no reply since 17 Dec 10:13) for COGS, shipping, lead time, MOQ, the dose by weight, and accepting the invite. Budget ($1,000 vs $1,500) still open.
+**Left for Monday (needs Juan or Helium 10):** ~~Campaign Outline (slide 20)~~ v1 done, ~~the Product Information Dashboard (slide 21)~~ done 18 Dec. Still to do: months 1–3 sales estimate (needs the research run's results: page-1 sales needed per keyword), final keyword picks on slide 20, the real COGS on slide 21. Research run 7e4ca45b started 18 Dec 11:48 UTC; 50 candidate competitors waiting for Joe to choose. Helium 10 quota resets 21 Dec.
+
+**For Joe to decide (slide 20):** the ~65/25/10 budget split is my starting point, not a playbook figure. Bids: the notes say launch ads cost more than they earn (break-even ~$1.30 a click vs $5.50–6.43 suggested), which fits Launch ("profit negative") but differs from section 3's "bids start low and only rise where clicks convert". Pick one line for the call. The Launch slide's spend split shows SP 70% / SB 30%; the outline keeps Sponsored Brands small until his current SB campaign is reviewed and a video exists. Still waiting on Juan (no reply since 17 Dec 10:13) for COGS, shipping, lead time, MOQ, the dose by weight, and accepting the invite. Budget ($1,000 vs $1,500) still open.
 
 ## Data cut-offs (Sophie Hub, pulled 16 Dec, 17:30–17:40 UK)
 
