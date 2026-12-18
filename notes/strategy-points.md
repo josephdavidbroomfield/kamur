@@ -4,6 +4,45 @@ Started 16 Dec 2026, about 17:45 UK. Same format as the Pulcro deck-points list:
 
 Labels: ✅ checked (source, date) · ≈ estimate or calculation · ❓ unconfirmed. No Sophie team names in anything Juan sees.
 
+## 18 Dec update: deck built (stable slides)
+
+**Deck:** Canva copy DAHeE58i89M, "Kamur – Strategic Onboarding Call (21 Dec 2026)". Edit: https://www.canva.com/d/MUl_ScWsm1ZW6fp · view: https://www.canva.com/d/7fJtDUf096A-d9o. Master DAGdA5W4TsM untouched. Charts and the script that makes them: `deck/charts/`.
+
+**Slide map (34 pages):**
+
+| # | Slide | State |
+|---|---|---|
+| 3 | Title: "Kamur Hip & Joint Support · 21 Dec 2026" | ✅ done |
+| 5 | **Where You Stand** (new; Goals layout): Today = 20 sold since Aug, none since Oct · seen in search 7 times in 4 weeks · ads $14, 11 clicks, 0 sales. Room to grow = ~22k searches a month per top term · priced below the $27.99 median sale · free page fixes, then ads that show. Sources in notes | ✅ done |
+| 7 | Market: keyword volume chart; notes on brand vs general searches and the 95 page 2–6 rankings | ✅ done |
+| 8 | Competitors: price-per-chew chart | ✅ done |
+| 10 | Product Page: listing screenshot and fixes | ✅ done |
+| 12 | PPC Audit: chart and findings | ✅ done |
+| 19 | Goals: ~150 units a month · lift conversion · to agree: page 1 for core keywords / ~$10k a month profit · live off the store · 3 new launches | ✅ done |
+| 20 | Campaign Outline | ⏳ Monday |
+| 21 | Product Information Dashboard | ⏳ Monday |
+| 23 | How You Can Help: costs, lead time and MOQ · dose by weight · free page fixes · approve plan and budget | ✅ done |
+| 24 | Roadmap: Day 1 kickoff 14 Dec · Day 2 audits · Day 7 this call · Day 8 campaigns live once approved | ✅ done |
+| 27 | Next Steps: approve plan and make page fixes / take over existing campaigns · track rank on core keywords | ✅ done |
+| 31–34 | "Not presenting" divider, then the Make-a-Copy banner, the 1–3 ASIN roadmap and 30/60/90 (parked, not deleted) | ✅ parked |
+
+**Corrections made while building:**
+- "~22k searches a month" is the top 3 general terms (Helium 10, 14 Dec: joint supplement for dogs 23,866 · glucosamine for dogs 21,860 · dog joint supplement 21,811). The 22,056 figure in the brief is Wuffes, a competitor brand term, so it isn't used.
+- "Typos" removed from the listing points: no typo was found in the 14 Dec listing PDF.
+
+**Ads audit (✅ Sophie Hub, pulled 18 Dec; data from 18 Oct):**
+- 3 campaigns, not 2: Exact (267672623927897), Sponsored Brands (92080715787879), Auto (38141595017326).
+- Totals: $14.20 spend, 4,976 impressions, 11 clicks, 0 sales.
+- Bids $0.50–2.10 against $5.50+ suggested, so 95.8% of ad views were on other product pages, not in search.
+- All search terms were relevant: no wasted spend to cut. The issue is that the ads barely ran, not that they ran badly.
+- All changes were made outside Sophie; the latest was 19 Oct.
+
+**Listing (✅ listing PDF, 14 Dec):** Amazon's AI summary says "small and medium breed" while the pack shows a big dog. No video, and 2 empty image slots. 8 ratings at 4.8, 2 of them Vine. BSR #370,571.
+
+**Internal (Joe only, don't raise as an accusation):** one reviewer shares Juan's surname, one review mentions "bacon-flavored" (the product is chicken), and one is in Spanish. This adds to the friends-and-family review risk in section 3. Ask how the first reviews came in.
+
+**Left for Monday (needs Juan or Helium 10):** Campaign Outline (slide 20), unit economics with target and budget (needs COGS and CPR), the Product Information Dashboard (slide 21). Helium 10 quota resets 21 Dec. Still waiting on Juan (no reply since 17 Dec 10:13) for COGS, shipping, lead time, MOQ, the dose by weight, and accepting the invite. Budget ($1,000 vs $1,500) still open.
+
 ## Data cut-offs (Sophie Hub, pulled 16 Dec, 17:30–17:40 UK)
 
 - Orders: to 16 Dec 16:56 UK (`get_orders_summary`, 180 days).
@@ -71,7 +110,7 @@ Labels: ✅ checked (source, date) · ≈ estimate or calculation · ❓ unconfi
 
 ## 6. Still to build (needs data)
 
-- **PPC audit of Juan's two campaigns:** needs ads data, either Sophie Hub once the profile shows, or Ads console exports.
+- ~~**PPC audit of Juan's two campaigns:**~~ done 18 Dec (3 campaigns; see the 18 Dec update above).
 - **Keyword list, competitor sheet, and page-1 sales needed (CPR) per keyword:** Helium 10 can't be used until 21 Dec, so this needs Joe's Cerebro and X-Ray exports, or a Sophie Hub research run (uses credits; Joe's OK first).
 - **Campaign outline:** single-keyword exact campaigns plus auto (Charlie, 14 Dec), at $1,500 on the main slide and $1,000 in the appendix (Charlie, 16 Dec: present the strategy).
 - **Months 1–3 sales estimate and profit outlook:** from the CPR, the bids and the break-even above.
