@@ -7,7 +7,7 @@ Deck: Canva DAHeE58i89M, "Kamur – Strategic Onboarding Call (21 Dec 2026)", 34
 | # | Slide | On the slide | Source | Check |
 |---|---|---|---|---|
 | 3 | Title | Kamur Hip & Joint Support · 21 Dec 2026 | – | – |
-| 5 | Where You Stand | Today: 20 sold since Aug, none since Oct · seen in search 7 times in 4 weeks · ads $14, 11 clicks, 0 sales. Room to grow: ~22k searches a month per top term · priced below the $27.99 median sale · free page fixes, then ads that show | Sophie Hub orders (16 Dec), Search Query Performance 15 Nov–12 Dec, Sophie Hub ads (18 Dec), Helium 10 (14 Dec) | **"Priced below the $27.99 median sale" now works against the price message** (see flag 1) |
+| 5 | Where You Stand | Today: 20 sold since Aug, none since Oct · search views: 700+ in Aug, 34 in Nov · ads since 18 Oct: $14 spent, 0 sales. Room to grow: ~22k searches a month per top term · priced below the $27.99 median sale · free page fixes, then ads that show | Sophie Hub orders (16 Dec), Search Query Performance 16 Aug–12 Dec, Sophie Hub ads (to 18 Dec), Helium 10 (14 Dec) | Lines 2 and 3 reworded 19 Dec (see below). **"Priced below the $27.99 median sale" now works against the price message** (see flag 1) |
 | 7 | Market | ~22k searches a month on each top term · brand searches are bigger (Cosequin ~70k) · Kamur on pages 2–6 | Helium 10, 14 Dec | Tone fine? |
 | 8 | Competitors | Leaders sell ~19–28k a month, 7k–24k reviews · budget tubs: Kamur's price, 4x the chews · Kamur 4.8 stars from 8 reviews. Price-per-chew chart | Helium 10 Black Box 14 Dec; prices re-checked 18 Dec | Enough on price, or add the per-mg point? (flag 1) |
 | 10 | Product Page | Mixed size message (big dog on pack, "small and medium breeds" in Amazon's summary) · show dose by weight · add a video, 2 empty image slots · fix 2 typos | Listing PDF 14 Dec; live listing 18 Dec (typos "HCI", "adition") | Main image test not mentioned (flag 4) |
@@ -29,3 +29,11 @@ Deck: Canva DAHeE58i89M, "Kamur – Strategic Onboarding Call (21 Dec 2026)", 34
 4. **Main image test** is launched but not in the deck. One line on slide 10 or 24.
 5. **Unit cost** $4 is from the handover note, marked "to confirm" on the slide. Ask on the call.
 6. **Budget** $1,500 vs $1,000 is still open; the deck leads with $1,500.
+
+## 19 Dec: slide 5 search and ads check
+
+- **Search (Search Query Performance, weekly, Kamur's first week is 16 Aug):** 16 Aug–12 Dec, 2,105 search views, 165 clicks, 12 add to carts, 5 purchases. 728 views in 16–29 Aug, 34 in Nov, 7 in 15 Nov–12 Dec, none since 29 Nov.
+- **Brand vs generic:** "kamur" searches gave 131 of 165 clicks and 3 of 5 search purchases. Generic searches: 1,838 views, 34 clicks, 2 purchases. So 5 of 20 sales followed an Amazon search; the rest likely came from people who knew the brand or had a link (estimate).
+- **Ads:** Sophie Hub's ads data starts 18 Oct. 18 Oct–18 Dec: $14.20, 4,982 impressions, 11 clicks ($1.29 each), 0 sales; $0.62–5.18 a week. Pay per click; ~96% of ad views were on other product pages, so the ads barely show in the search figure.
+- **Ads before 18 Oct are not in our data.** Change history (from 2 Oct) shows the Exact campaign created 4 Oct and the Auto and SB campaigns already live with $12/day budgets on 13 Oct; the Auto campaign is named "Main - Aug 2026". Total spend since August is higher than $14; Campaign Manager shows the lifetime figure.
+- Slide 5 line 2 changed from "Seen in search 7 times in 4 weeks" to "Search views: 700+ in Aug, 34 in Nov"; line 3 from "Ads: $14 spent, 11 clicks, 0 sales" to "Ads since 18 Oct: $14 spent, 0 sales". Notes updated to match.
