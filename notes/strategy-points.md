@@ -13,7 +13,7 @@ Labels: ✅ checked (source, date) · ≈ estimate or calculation · ❓ unconfi
 | # | Slide | State |
 |---|---|---|
 | 3 | Title: "Kamur Hip & Joint Support · 21 Dec 2026" | ✅ done |
-| 5 | **Where You Stand** (new; Goals layout): Today = 20 sold since Aug, none since Oct · seen in search 7 times in 4 weeks · ads $14, 11 clicks, 0 sales. Room to grow = ~22k searches a month per top term · priced below the $27.99 median sale · free page fixes, then ads that show. Sources in notes | ✅ done |
+| 5 | **Where You Stand** (new; Goals layout): Today = 18 sold since Aug, none since Oct · search views: 700+ in Aug, 34 in Nov · ads since 18 Oct: $14 spent, 0 sales (lines reworded 19 Dec). Room to grow = ~22k searches a month per top term · priced below the $27.99 median sale · free page fixes, then ads that show. Sources in notes | ✅ done |
 | 7 | Market: keyword volume chart; notes on brand vs general searches and the 95 page 2–6 rankings | ✅ done |
 | 8 | Competitors: price-per-chew chart | ✅ done |
 | 10 | Product Page: listing screenshot and fixes | ✅ done |
@@ -60,8 +60,8 @@ Labels: ✅ checked (source, date) · ≈ estimate or calculation · ❓ unconfi
 
 ## 1. Topline: "Kamur is barely being seen yet"
 
-- **Slide:** 20 units sold since launch, and none since October.
-  - ✅ By month: Aug 11, Sep 7, Oct 2, Nov 0, Dec 0 (to 16 Dec). Revenue $516.90 from 20 orders, one of them Amazon Business ($26). One cancellation is excluded.
+- **Slide:** 18 paid units since launch, and none since October (19 Dec: was 20; 2 were Vine copies).
+  - ✅ By order date: Aug 16 (2 of them free Vine copies, ordered 22 and 25 Aug), Sep 3, Oct 1, Nov 0, Dec 0 (to 19 Dec). No orders before August. Finances count by shipped date instead (Aug 11, Sep 7, Oct 2). Revenue $516.90 from 20 orders, one of them Amazon Business ($26). One cancellation is excluded.
   - Source: Sophie Hub orders and finances, 16 Dec.
   - Why it matters: we're starting from zero momentum, so treat it as a new launch (as agreed with Juan on 15 Dec).
 - **Slide:** in 4 weeks, Kamur showed up in Amazon search 7 times.
@@ -114,8 +114,8 @@ Labels: ✅ checked (source, date) · ≈ estimate or calculation · ❓ unconfi
 - **Notes, fixed monthly costs (✅ Amazon finances):** Professional plan $39.99. Storage about $40 a month in Nov–Dec, for 480 units at peak-season (Oct–Dec) rates, so expect less from January. Together about $80 a month, not in the per-sale margin.
 - **Internal:**
   - Referral was charged at about 5% of the price paid in Sep and Oct, against about 14% in Aug. It's unexplained; it could be a new-seller incentive. At 5%, the margin would be about $15.45 and break-even about 62%. Don't plan on it until it's checked.
-  - Sep sales also carried $55 of promotions (31% of that month's sales). Probably a discount code; ask Juan if it matters.
-- **Internal:** 8 reviews from 20 units is a 40% review rate, and Juan said most sales were to friends and family. Amazon doesn't allow reviews from friends and family, so some could be removed. Don't raise it as an accusation. Build new reviews through Vine and Request a Review, and ask how the first reviews came in.
+  - Sep sales also carried $55 of promotions: ✅ 19 Dec, these are the 2 Vine units ($51.98 + $3.05 shipping), posted in Sep. Not a discount code.
+- **Internal:** 8 reviews from 18 paid units plus 2 Vine copies (at least one review is from a Vine reviewer, see slide 10 notes), and Juan said most sales were to friends and family. Amazon doesn't allow reviews from friends and family, so some could be removed. Don't raise it as an accusation. Build new reviews through Vine and Request a Review, and ask how the first reviews came in.
 
 ## 4. Stock and timing
 
