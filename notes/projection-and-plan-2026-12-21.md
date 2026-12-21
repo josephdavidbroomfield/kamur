@@ -1,6 +1,6 @@
 # Kamur: months 1–3 projection and ads plan (21 Dec, for the 17:30 call)
 
-Now on the slides: projection on 19, ads plan on 20, live bids on 21, USP and audit on 10, asks on 23. Figures below match the slides (recalculated 21 Dec; the first draft of this file had slightly wrong money and low-case figures).
+Now on the slides: projection on 20, ads plan on 21, live bids on 22, USP and audit on 10, main image test on 11, asks on 24 (a slide was added after 10 on 21 Dec). Figures below match the slides (recalculated 21 Dec; the first draft of this file had slightly wrong money and low-case figures).
 
 ## Projection at $1,500 a month of ads
 
@@ -17,9 +17,9 @@ Now on the slides: projection on 19, ads plan on 20, live bids on 21, USP and au
 | Left after ads, Amazon fees and the $4 unit cost, base (before our fee) | –$820 | –$290 | +$370 |
 | Same, low case | –$1,070 | –$850 | –$590 |
 
-- Break-even including our fee is ~226 sales a month (slide 21). Months 1–3 are a launch phase that loses money while rank and reviews build.
-- Month 3 base (~145) matches the short-term goal on slide 19 (~150 a month).
-- Stock: 480 units at Amazon (live, 21 Dec), none inbound. The base case sells ~290 in 3 months, leaving ~190 (under 6 weeks at month 3's rate); the low case leaves ~330. The reorder decision falls in month 2, so his lead time matters (slide 23 asks).
+- Break-even including our fee is ~226 sales a month (slide 22). Months 1–3 are a launch phase that loses money while rank and reviews build.
+- Month 3 base (~145) matches the short-term goal on slide 20 (~150 a month).
+- Stock: 480 units at Amazon (live, 21 Dec), none inbound. The base case sells ~290 in 3 months, leaving ~190 (under 6 weeks at month 3's rate); the low case leaves ~330. The reorder decision falls in month 2, so his lead time matters (slide 24 asks).
 
 ## Where the inputs come from
 
@@ -34,7 +34,7 @@ Now on the slides: projection on 19, ads plan on 20, live bids on 21, USP and au
 - **Organic on top:** an assumption, 10% of ad sales in month 1 rising to 40% in month 3 as rank builds. Kamur has almost no organic sales today.
 - **Competitor reference (research run 7e4ca45b, 21 Dec):** brands with a few hundred reviews sell ~2.8k–6.8k a month (Chew + Heal 524 reviews ~2.8k; Petsology 553 ~4.1k; Native Pet 398 ~6.8k). That is a 6–12 month picture, not months 1–3. The niche's median product has ~5,000 reviews.
 
-## Ads plan: what changes from slide 20 v1
+## Ads plan: what changes from slide 21 v1
 
 v1 put ~65% ($975) on exact match for the five biggest terms. At $8–12 a click that buys ~100 clicks a month, ~10 sales: not enough to rank on 20k-search terms. Proposed instead:
 
