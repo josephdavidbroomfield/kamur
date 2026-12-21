@@ -11,7 +11,7 @@ Internal only. Not for Juan or Maria.
 
 ## Question 1: who makes the page changes?
 
-What needs doing, in order: a reason to buy (USP) in the title, first images and A+; confirm or remove claims ("vet formulated", "clinically tested"); one size message plus the dose by dog weight; replace image 7 (shoppers can see a planning board with labels), fill 2 empty image slots, add a video; A+ (scored 50/100; it shows an AI jar that isn't the real tub, with a "VET RECOMMENDED" seal reading "DR DOGS BREBOB"); 2 typos.
+What needs doing, in order: a reason to buy (USP) in the title, first images and A+; confirm or remove claims ("vet formulated", "clinically tested"); change image 2's "small & medium" badge to all sizes (the pack, breed size field, A+ and dose chart already say all sizes); put the ad video where image 7 is (shoppers can see a planning board with labels) and make image 6 a real dog eating the chew (only 7 images show, and Amazon suggests 6 images + 1 video); a free Brand Story (image 7's copy can move there); A+ (scored 50/100; it shows an AI jar that isn't the real tub, with a "VET RECOMMENDED" seal reading "DR DOGS BREBOB"); 2 typos.
 
 The problem: Juan made the current A+ with AI, which is where the wrong jar and claims came from. Our content services cost extra, and I don't think he has the budget or the appetite: he believes the product is priced well and should already be selling.
 
@@ -32,9 +32,9 @@ The images we'd want made (deck "Image Ideas" slide), each tied to review data:
 
 | Image | Why (source) |
 |---|---|
-| A dog happily taking a chew | "Dog loves it" is the top praise in the niche (22%, Product Opportunity Explorer) and Wuffes' top praise (37%, Amazon review topics). No current image shows it. |
+| A real dog enjoying the chew (image 6) | "Dog loves it" is the top praise in the niche (22%, Product Opportunity Explorer) and Wuffes' top praise (37%, Amazon review topics). Image 6 says "dogs love" and image 4 shows a hand offering a chew, but no image shows a dog eating it. |
 | "Gentle on the stomach", only if Juan can back it | Upset stomach is the niche's top complaint (14%), and 23% of Wuffes' and 26% of Cosequin soft chews' complaints. Image 2 already claims "gentle & easy to digest", but the A+ says to ask a vet if the dog has a sensitive stomach. Kamur's 8 reviews have no stomach complaints. |
-| Dose by weight with cost per day (from 42¢) | Value is the 2nd complaint (12%); Chew + Heal, same $0.42 a chew, gets 39% of complaints on value. A Vine reviewer couldn't find the dose. |
+| Cost per day (from 42¢), added to image 4 | Value is the 2nd complaint (12%); Chew + Heal, same $0.42 a chew, gets 39% of complaints on value. The dose by weight is already on image 4 (checked 21 Dec); the Vine reviewer's issue was the tub label's tiny text. |
 | Real tub, label close-up; soft chew vs hard pills; the Sponsored Brands video | The A+ jar is AI-made; a Kamur reviewer praised soft chews over "hard, chalky pills". |
 
 Review quotes can't go on images or A+ (Amazon's rules ban customer reviews and testimonials there), so the images show the themes.
