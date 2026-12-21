@@ -28,6 +28,17 @@ My lean: B if the room agrees it's in scope, otherwise A with a tight brief. Why
 - Most of the work is decisions, not design. The copy already scores 97 against competitors' 79; what's missing is proof and a reason to buy, which only Juan can give us.
 - Conversion is what makes the ads pay. At 600–860 clicks a month, each extra point of conversion is about 6–9 more sales a month.
 
+The images we'd want made (deck "Image Ideas" slide), each tied to review data:
+
+| Image | Why (source) |
+|---|---|
+| A dog happily taking a chew | "Dog loves it" is the top praise in the niche (22%, Product Opportunity Explorer) and Wuffes' top praise (37%, Amazon review topics). No current image shows it. |
+| "Gentle on the stomach", only if Juan can back it | Upset stomach is the niche's top complaint (14%), and 23% of Wuffes' and 26% of Cosequin soft chews' complaints. Image 2 already claims "gentle & easy to digest", but the A+ says to ask a vet if the dog has a sensitive stomach. Kamur's 8 reviews have no stomach complaints. |
+| Dose by weight with cost per day (from 42¢) | Value is the 2nd complaint (12%); Chew + Heal, same $0.42 a chew, gets 39% of complaints on value. A Vine reviewer couldn't find the dose. |
+| Real tub, label close-up; soft chew vs hard pills; the Sponsored Brands video | The A+ jar is AI-made; a Kamur reviewer praised soft chews over "hard, chalky pills". |
+
+Review quotes can't go on images or A+ (Amazon's rules ban customer reviews and testimonials there), so the images show the themes.
+
 **Ask the room:** Can a PPC-only partner have A+ builder output? Do we have a standard "page fix brief" template? How do others stop clients undoing fixes with AI?
 
 ## Question 2: the price, and how to position it
