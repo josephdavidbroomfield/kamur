@@ -31,7 +31,8 @@ Slides, by name (the deck has 40 slides since the 21 Dec afternoon rebuild): Goa
 - **Conversion:** the market converts 22–27% of clicks on the main joint searches (Search Query Performance, weeks Kamur appeared, Aug–Dec: 231,716 clicks, 56,935 purchases on generic searches). That is the leaders' rate with thousands of reviews. Kamur has 8 reviews and no clear USP yet, so the plan assumes a third to a half of that: 8% rising to 12% as images, A+ and reviews improve. Kamur's own: 34 generic search clicks, 2 purchases (too few to plan on).
 - **Cost per click:** Amazon's suggested bids today (Sophie Hub, live, 21 Dec):
   - Main exact terms: $7.95–12.58 median ("joint supplement for dogs" $7.95, "glucosamine for dogs" $8.32, "dog joint supplement" $10.80, "hip and joint chews for dogs" $11.62).
-  - Longer terms with known search volume (keyword research, 21 Dec): "dog arthritis supplement" 3.0k a month, $6.69; "chondroitin for dogs" 2.0k, $6.87; "glucosamine chondroitin dogs" 1.9k, $7.45; "dog glucosamine chews" 1.0k, $6.79.
+  - Long-tail terms with known search volume (keyword research, 21 Dec): "chondroitin for dogs" 2.0k a month, $6.87; "glucosamine chondroitin dogs" 1.9k, $7.45; "dog joint chews" 1.5k, $9.59; "dog glucosamine chews" 1.0k, $6.79; "joint supplement for small dogs" 0.7k, $4.99.
+  - "dog arthritis supplement" (3.0k, $6.69) dropped 21 Dec (Joe): arthritis is a medical condition, the page never mentions it and a supplement can't claim to treat a disease. Replaced by "dog joint chews" (Helium 10 968 a month; Cerebro ranks Dasuquin 9, YUMA'S 18, Petsology 20, Kamur unranked; Amazon's suggested bid $9.59, low $5.57). Other option considered: "glucosamine chondroitin for dogs" (4.9k, $7.45), a near-duplicate of "glucosamine chondroitin dogs".
   - Large-dog terms are cheaper but have no search volume in our research: "glucosamine for large dogs" $2.79, "hip and joint chews for large dogs" $3.72, "glucosamine chondroitin msm for dogs" $4.92.
   - Automatic: close match $1.26, loose match $1.47, substitutes $1.49 (complements $0.92).
   - Competitor pages: Dasuquin $1.34, Cosequin soft chews $1.47, Petsology $2.01, YUMA'S $2.40, Cosequin tablets $2.55, Chew + Heal $2.60; Zesty Paws $6.03, Wuffes $6.31, Amazon Basics $7.57, Pet Honesty $10.00.
@@ -47,8 +48,8 @@ v1 put ~65% ($975) on exact match for the five biggest terms. At $8–12 a click
 |---|---|---|---|---|
 | Research (automatic) | 30% | $450 | close, loose, substitutes; searches that sell move to Ranking | $1.26–1.49 |
 | Competitor pages | 30% | $450 | where Kamur is the same or cheaper per chew: Dasuquin ($0.60 a chew), Cosequin soft chews ($0.45), Chew + Heal ($0.42). Petsology and YUMA'S ($0.09–0.10 a chew) as a test only; Wuffes ($6.31 bid) later | $1.34–2.60 |
-| Ranking (exact) | 20% | $300 | about 45 clicks a month at the suggested bids, so fewer keywords at a time; longer terms first: "dog arthritis supplement", "chondroitin for dogs", "glucosamine chondroitin dogs", "dog glucosamine chews"; plus "joint supplement for dogs" (28.7k) at a capped bid as a test | $6.69–7.95 |
-| Video ad + brand | 20% | $300 | Juan's Sponsored Brands video back on from day 1 ($1.01 a click, the only sale): paused keywords back on, no 1 Jan end date, bids above the $1.03 suggestion, plus 'kamur'. 20% (Joe, 21 Dec), taken from Ranking: ~200–300 clicks a month at ~$1 against ~45 ranking clicks at ~$7. More if it keeps selling | ~$1–1.50 |
+| Ranking (exact) | 20% | $300 | about 40 clicks a month at the suggested bids (average ~$7.30), so fewer keywords at a time; long-tail terms first: "chondroitin for dogs", "glucosamine chondroitin dogs", "dog joint chews", "dog glucosamine chews", "joint supplement for small dogs"; plus "joint supplement for dogs" (28.7k) at a capped bid as a test | $4.99–9.59 |
+| Video ad + brand | 20% | $300 | Juan's Sponsored Brands video back on from day 1 ($1.01 a click, the only sale): paused keywords back on, no 1 Jan end date, bids above the $1.03 suggestion, plus 'kamur'. 20% (Joe, 21 Dec), taken from Ranking: ~200–300 clicks a month at ~$1 against ~40 ranking clicks at ~$7. More if it keeps selling | ~$1–1.50 |
 
 - The main terms come in once conversion is proven, as winners from Research move to Ranking.
 - Large-dog terms fit the dosing (3 chews for dogs over 65 lb) only once the "Made for small & medium dogs" badge on image 2 is fixed.
@@ -75,3 +76,11 @@ v1 put ~65% ($975) on exact match for the five biggest terms. At $8–12 a click
 | Manufacturer "HS Viko bioengineering co. Ltd" | Amazon product details | sounds like an overseas maker, so "Made in the USA" is probably not available: confirm |
 
 Also on the live page: image 7 is a planning board with labels ("1. MAIN IMAGE … 7. BRAND STORY") that shoppers can see. The gallery shows cube-shaped chews and the main image shows bones: ask which is real.
+
+## Deck wording, 21 Dec evening (Joe's slide review)
+
+- Campaign Outline: "longer searches" now "long-tail searches"; "dog arthritis supplement" replaced by "dog joint chews" (above).
+- Projection: first bullet reworded to "$1,500 buys ~600 clicks at $2.50 each in month 1, ~860 at $1.75 by month 3" (cost per click $2.50 / $2.00 / $1.75 in months 1–3; clicks = $1,500 ÷ cost per click = ~600 / ~750 / ~860).
+- How You Can Help: "Reviews: we request one on every order. Can you enrol more Vine units?" (Amazon's free Request a Review, 5–30 days after delivery). No Amazon Ads review-request campaigns exist on the account (Sophie Hub, 21 Dec).
+- What Changes: suggested keyword bids now "$5–10" ($4.99–9.59).
+- Product Information Dashboard notes: Amazon's fee estimate today is $4.36 FBA (Fee Preview, 21 Dec; likely the holiday peak fee, not verified) against $4.09 actually charged Sep–Oct; at $4.36 a sale leaves $12.68, not $12.95. The slide keeps the actual $4.09.
