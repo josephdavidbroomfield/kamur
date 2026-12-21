@@ -66,7 +66,10 @@ No campaign targeted competitor products or the 'kamur' keyword.
 2. **The budget was not the limit.** About $0.70 a day was spent against $43 a day set now; earlier budgets were $12–20 a day per campaign.
 3. **Targets were too narrow.** They were generic joint searches only: no competitor product pages, and no 'kamur' keyword. Yet 131 of 165 search clicks Aug–Dec came from people searching 'kamur' (Search Query Performance).
 4. **No waste to cut.** The search terms were relevant. The gap is reach, plus the page giving shoppers reasons to buy.
-5. **The video ad did best.** It had the best click rate and the only sale, and it was the one campaign bid above Amazon's suggestion. It is set to end on 1 Jan 2027.
+5. **The video ad did best.** $1.01 a click (Auto $1.43, Exact $1.61, all three $1.19), the best click rate (1.45%) and the only sale. It was the one campaign bid above Amazon's suggestion ($1.26–1.50 vs $1.03). It is set to end on 1 Jan 2027.
+   - It is still switched on (campaign enabled, ad live; Sophie Hub, 21 Dec) but has barely shown since mid-November: 50 impressions and 0 clicks from 9 Nov to 20 Dec. Since 20 Oct: 242 impressions, 6 clicks, $4.90 ($0.82 a click). So about 37 of its 43 clicks came 20 Aug–19 Oct.
+   - On 13 Oct, 18 of its keywords were paused (all the exact ones, including 'joint supplement for dogs'), then 4 exact ones were turned back on; the budget went $12 → $20 → $15 that day; 'peanut butter' was added as a negative on 19 Oct. Nothing since. This is timing, not proof of cause (the holiday auction also raises prices).
+   - Recommendation: back on from day 1 as the "Video ad + brand" line (10%, $150 ≈ 100–150 clicks a month at $1–1.50, against ~20 a month at its best): remove the 1 Jan end date, turn the paused keywords back on, bid above the suggestion, add 'kamur'. More budget, taken from Ranking, if it keeps selling.
 
 ## Conversion
 
