@@ -47,13 +47,13 @@ v1 put ~65% ($975) on exact match for the five biggest terms. At $8–12 a click
 |---|---|---|---|---|
 | Research (automatic) | 30% | $450 | close, loose, substitutes; searches that sell move to Ranking | $1.26–1.49 |
 | Competitor pages | 30% | $450 | where Kamur is the same or cheaper per chew: Dasuquin ($0.60 a chew), Cosequin soft chews ($0.45), Chew + Heal ($0.42). Petsology and YUMA'S ($0.09–0.10 a chew) as a test only; Wuffes ($6.31 bid) later | $1.34–2.60 |
-| Ranking (exact) | 30% | $450 | longer terms first: "dog arthritis supplement", "chondroitin for dogs", "glucosamine chondroitin dogs", "dog glucosamine chews"; plus "joint supplement for dogs" (28.7k) at a capped bid as a test | $6.69–7.95 |
-| Video ad + brand | 10% | $150 | Juan's Sponsored Brands video back on from day 1 ($1.01 a click, the only sale): paused keywords back on, no 1 Jan end date, bids above the $1.03 suggestion, plus 'kamur'. More budget, from Ranking, if it keeps selling | ~$1–1.50 |
+| Ranking (exact) | 20% | $300 | about 45 clicks a month at the suggested bids, so fewer keywords at a time; longer terms first: "dog arthritis supplement", "chondroitin for dogs", "glucosamine chondroitin dogs", "dog glucosamine chews"; plus "joint supplement for dogs" (28.7k) at a capped bid as a test | $6.69–7.95 |
+| Video ad + brand | 20% | $300 | Juan's Sponsored Brands video back on from day 1 ($1.01 a click, the only sale): paused keywords back on, no 1 Jan end date, bids above the $1.03 suggestion, plus 'kamur'. 20% (Joe, 21 Dec), taken from Ranking: ~200–300 clicks a month at ~$1 against ~45 ranking clicks at ~$7. More if it keeps selling | ~$1–1.50 |
 
 - The main terms come in once conversion is proven, as winners from Research move to Ranking.
 - Large-dog terms fit the dosing (3 chews for dogs over 65 lb) only once the "Made for small & medium dogs" badge on image 2 is fixed.
-- On $1,000 a month: the same split ($300 / $300 / $300 / $100) with fewer ranking keywords.
-- Bids are Amazon's suggestions; Kamur's own clicks have cost $1.19 (video $1.01, auto $1.43, exact $1.61), so actual costs usually land below them. The projection assumes $2.50 falling to $1.75 a click on average across the four campaigns.
+- On $1,000 a month: the same split (research $300 / competitor pages $300 / ranking $200 / video $200) with fewer ranking keywords.
+- Bids are Amazon's suggestions; Kamur's own clicks have cost $1.19 (video $1.01, auto $1.43, exact $1.61), so actual costs usually land below them. At the suggested bids the 30/30/20/20 mix averages about $1.65 a click (1,500 ÷ ~915 clicks); the projection keeps the safer $2.50 falling to $1.75.
 
 ## Audit run by Joe (21 Dec 10:06)
 
