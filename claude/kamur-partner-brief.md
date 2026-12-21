@@ -19,7 +19,7 @@ Last updated: 14 Dec 2026 (before the kickoff call; adds the 2 Nov sales call an
 
 ## Deal and stage
 - **Package:** PPC Basic, $1,347/mo, month to month from day one
-- **Stage:** very early. About 20 units sold so far, mostly to friends and family.
+- **Stage:** very early. 18 paid units sold so far, mostly to friends and family, plus 2 free Vine review copies (corrected 21 Dec; was "about 20"). None since October.
 - **90-day plan:** ramp up to about 150 units a month on about $1,500 a month of ad spend
 - **Unit economics (from sales notes, confirm on the call):** $24.99 price, about $4 COGS, about $7.50 Amazon fees. That leaves about $13.50 margin before ads.
   - Breakeven ACoS is about 54%.

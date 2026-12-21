@@ -32,7 +32,7 @@ Where this section disagrees with the sections below, this one is newer. It was 
   - Sophie Hub still showed **no ads profile** at 17:35 UK (`list_stores` "Kamur", `list_ad_campaigns`).
   - **First thing on 17 Dec:** check again. If the profile is still missing, ask Joe for Ads console exports (Sponsored Products: campaign, search term, targeting, advertised product), as for Pulcro.
 - ✅ **First Sophie Hub data pull is done.** Findings, sources and cut-offs: `notes/strategy-points.md`, a running points list for the 21 Dec deck in the Pulcro format. In short:
-  - 20 units sold in all (Aug 11, Sep 7, Oct 2), **none since October**.
+  - **18 paid units** since launch, plus 2 free Vine review copies (ordered 22 and 25 Aug), **none since October**. By order date: Aug 16 (incl. the 2 Vine), Sep 3, Oct 1. (Corrected 21 Dec with Joe's OK: this said 20 units sold, Aug 11, Sep 7, Oct 2, which is the 20 orders counted by shipped date.)
   - Kamur showed in Amazon search **7 times in 4 weeks** (SQP, 15 Nov–12 Dec), and 6 of those were searches for "kamur".
   - Amazon's real FBA fee is $4.09 a unit. At a 15% referral fee and ~$4 COGS, that leaves **~$12.95 a sale before ads**: **break-even ~52% ACoS** (replaces the ~54% in section 7).
   - Sales needed to cover ads, the $1,347 fee and ~$80 a month of fixed Amazon fees: **~226 a month at $1,500** of ads, **~187 at $1,000**.
@@ -107,7 +107,7 @@ Where this section disagrees with the sections below, this one is newer. It was 
   - Per chew: glucosamine HCl 250 mg, MSM 178.6 mg, chondroitin 96.4 mg.
   - On 14 Dec: 4.8 stars from 8 reviews, Amazon's Choice badge.
 - ✅ **Package:** PPC Basic, $1,347/mo, month to month (Owen's handover). Tier 1. Came via the PPC Challenge. AI features: yes.
-- ✅ **Stage:** listing about 4 months old (Helium 10, 14 Dec) and ~20 units sold, mostly to friends and family. Ads were managed with ChatGPT; two campaigns, no sales.
+- ✅ **Stage:** listing about 4 months old (Helium 10, 14 Dec) and 18 paid units sold plus 2 free Vine copies (corrected 21 Dec; was ~20), mostly to friends and family. Ads were managed with ChatGPT; two campaigns, no sales.
 - ✅ **Why (intake form):** grow Kamur into a business Juan and Maria can both work on full time, so they no longer work for someone else.
 
 ## 3. Rules (mine, non-negotiable)
