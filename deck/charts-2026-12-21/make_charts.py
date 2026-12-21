@@ -51,7 +51,7 @@ fig.savefig(f"{OUT}/kamur-positioning.png",facecolor='white'); plt.close(fig)
 base=[33,66,108]; low=[16.5,25,35]
 fig=frame("~35 → ~65 → ~110 units\na month, months 1–3",
           "Base case at $1,500 a month of ads. Low case: clicks\ncost more and fewer shoppers buy.",
-          "*Sales minus ads, Amazon fees and a ~$4 unit cost (to confirm), before our fee.\nOrganic sales add 10% → 40% on top as rank builds. Estimates, not guarantees.")
+          "*Sales minus ads, per-sale Amazon fees and a ~$4 unit cost (to confirm), before our fee.\nOrganic sales add 10% → 40% on top as rank builds. Estimates, not guarantees.")
 ax=fig.add_axes([0.10,0.37,0.84,0.29])
 import numpy as np
 x=np.arange(3); w=0.32
@@ -71,16 +71,17 @@ fig.text(0.23,0.696,"Low",fontsize=16,color=TEXT,va='center')
 # table
 cols=[0.50,0.67,0.84]
 trows=[("Base case","Month 1","Month 2","Month 3"),
+       ("Average cost per click","$2.50","$2.00","$1.75"),
        ("Clicks ($1,500 of ads)","~600","~750","~860"),
        ("Clicks that buy","5%","7%","9%"),
        ("Units sold","~35","~65","~110"),
        ("Left after costs*","–$1,070","–$650","–$100")]
 y0=0.29
 for i,r in enumerate(trows):
-    y=y0-i*0.040
+    y=y0-i*0.036
     fig.text(0.06,y,r[0],fontsize=15 if i==0 else 17,color=SUB if i==0 else TEXT,va='center',fontweight='normal')
     for c,v in zip(cols,r[1:]):
-        fig.text(c,y,v,fontsize=15 if i==0 else 17,color=SUB if i==0 else TEXT,va='center',ha='center',fontweight='semibold' if i in (3,) else 'normal')
+        fig.text(c,y,v,fontsize=15 if i==0 else 17,color=SUB if i==0 else TEXT,va='center',ha='center',fontweight='semibold' if i in (4,) else 'normal')
     if i==0: fig.add_artist(plt.Line2D([0.06,0.95],[y-0.02,y-0.02],color=GRID,lw=1.5))
 fig.savefig(f"{OUT}/kamur-projection.png",facecolor='white'); plt.close(fig)
 print('ok')

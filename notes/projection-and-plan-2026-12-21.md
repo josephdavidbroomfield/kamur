@@ -22,6 +22,9 @@ Slides, by name (the deck has 40 slides since the 21 Dec afternoon rebuild): Goa
 - Break-even including our fee is ~226 sales a month, so months 1–3 are a launch phase.
 - Stock: 480 units at Amazon (21 Dec), none inbound. Base case sells ~210 in 3 months, leaving ~270 (about 2.5 months at month 3's rate); low case leaves ~400. Reorder decision in month 2, depending on lead time.
 - Why 5% → 9%: the market converts 22–27% of clicks on the main joint searches (Search Query Performance, Aug–Dec), but that's the leaders with thousands of reviews. Kamur's own ads: 1.4% (1 in 71) on today's page. If the true rate were 8%, a result as low as 1 in 71 would happen about 2% of the time, so 8% was too high a starting point. The rate rises as the USP, page fixes, image test and reviews land.
+- Including our fee ($1,347 a month): base about –$2,420 / –$2,000 / –$1,450; low case about –$2,640 / –$2,530 / –$2,400. Amazon's ~$80 a month of plan and storage fees come on top of both.
+- Break-even click, reconciled (21 Dec): $12.95 × share of clicks that buy. 5% → $0.65, 7% → $0.91, 9% → $1.17 (the projection's rates); the earlier ~$1.30 assumed 10%. Market rate 22–27% → $2.85–3.50. A $7.95 main-search click only breaks even if ~61% of clicks buy, so ranking bids are a launch cost. That is why only 30% goes to Ranking and the blend averages $2.50 → $1.75 a click.
+- Without the page fixes, expect something nearer the low case: 9% needs the USP, size badge, video and reviews to land.
 
 ## Where the inputs come from (first version; still the sources)
 
