@@ -1,6 +1,6 @@
 # Kamur: months 1–3 projection and ads plan (21 Dec, for the 17:30 call)
 
-Draft for Joe. Not on the slides yet.
+Now on the slides: projection on 19, ads plan on 20, live bids on 21, USP and audit on 10, asks on 23. Figures below match the slides (recalculated 21 Dec; the first draft of this file had slightly wrong money and low-case figures).
 
 ## Projection at $1,500 a month of ads
 
@@ -11,22 +11,24 @@ Draft for Joe. Not on the slides yet.
 | Ad sales at 8% / 10% / 12% conversion | ~48 | ~75 | ~103 |
 | Plus organic (10% / 25% / 40% on top) | ~5 | ~19 | ~41 |
 | **Units, base** | **~50** | **~95** | **~145** |
-| Units, low case ($3 clicks, 6/8/10% conversion) | ~35 | ~50 | ~65 |
+| Units, low case ($3 clicks, 6/8/10% conversion) | ~35 | ~50 | ~70 |
 | Sales, base | ~$1.3k | ~$2.3k | ~$3.6k |
 | Ads as % of sales (TACoS), base | 114% | 64% | 42% |
-| Left after ads and Amazon fees, base (before our fee) | –$900 | –$370 | +$290 |
+| Left after ads, Amazon fees and the $4 unit cost, base (before our fee) | –$820 | –$290 | +$370 |
+| Same, low case | –$1,070 | –$850 | –$590 |
 
 - Break-even including our fee is ~226 sales a month (slide 21). Months 1–3 are a launch phase that loses money while rank and reviews build.
 - Month 3 base (~145) matches the short-term goal on slide 19 (~150 a month).
-- Stock: 480 units at Amazon (live, 21 Dec), none inbound. The base case sells ~290 in 3 months, leaving ~190 (about 5 weeks at month 3's rate). The reorder decision falls in month 2, so his lead time matters (slide 23 asks).
+- Stock: 480 units at Amazon (live, 21 Dec), none inbound. The base case sells ~290 in 3 months, leaving ~190 (under 6 weeks at month 3's rate); the low case leaves ~330. The reorder decision falls in month 2, so his lead time matters (slide 23 asks).
 
 ## Where the inputs come from
 
 - **Conversion:** the market converts 22–27% of clicks on the main joint searches (Search Query Performance, weeks Kamur appeared, Aug–Dec: 231,716 clicks, 56,935 purchases on generic searches). That is the leaders' rate with thousands of reviews. Kamur has 8 reviews and no clear USP yet, so the plan assumes a third to a half of that: 8% rising to 12% as images, A+ and reviews improve. Kamur's own: 34 generic search clicks, 2 purchases (too few to plan on).
 - **Cost per click:** Amazon's suggested bids today (Sophie Hub, live, 21 Dec):
   - Main exact terms: $7.95–12.58 median ("joint supplement for dogs" $7.95, "glucosamine for dogs" $8.32, "dog joint supplement" $10.80, "hip and joint chews for dogs" $11.62).
-  - Longer terms: "glucosamine for large dogs" $2.79, "hip and joint chews for large dogs" $3.72, "glucosamine chondroitin msm for dogs" $4.92.
-  - Automatic: $0.92–1.49.
+  - Longer terms with known search volume (keyword research, 21 Dec): "dog arthritis supplement" 3.0k a month, $6.69; "chondroitin for dogs" 2.0k, $6.87; "glucosamine chondroitin dogs" 1.9k, $7.45; "dog glucosamine chews" 1.0k, $6.79.
+  - Large-dog terms are cheaper but have no search volume in our research: "glucosamine for large dogs" $2.79, "hip and joint chews for large dogs" $3.72, "glucosamine chondroitin msm for dogs" $4.92.
+  - Automatic: close match $1.26, loose match $1.47, substitutes $1.49 (complements $0.92).
   - Competitor pages: Dasuquin $1.34, Cosequin soft chews $1.47, Petsology $2.01, YUMA'S $2.40, Cosequin tablets $2.55, Chew + Heal $2.60; Zesty Paws $6.03, Wuffes $6.31, Amazon Basics $7.57, Pet Honesty $10.00.
   - Kamur's actual cost per click, 18 Oct–18 Dec: $1.29 (11 clicks, mostly on product pages).
 - **Organic on top:** an assumption, 10% of ad sales in month 1 rising to 40% in month 3 as rank builds. Kamur has almost no organic sales today.
@@ -38,13 +40,15 @@ v1 put ~65% ($975) on exact match for the five biggest terms. At $8–12 a click
 
 | Campaign | Share | Monthly | Targets | Suggested bid |
 |---|---|---|---|---|
-| Research (automatic) | 30% | $450 | close, loose, substitutes | $0.92–1.49 |
-| Competitor pages | 30% | $450 | Dasuquin and Cosequin soft chews (Kamur is cheaper per tub and per chew), Petsology, YUMA'S, Chew + Heal | $1.34–2.60 |
-| Ranking (exact) | 30% | $450 | longer terms first: "glucosamine for large dogs", "hip and joint chews for large dogs", "glucosamine chondroitin msm for dogs"; one main term at a capped bid as a test | $2.79–4.92 |
-| Brand | 10% | $150 | 'kamur' exact, Sponsored Brands | low |
+| Research (automatic) | 30% | $450 | close, loose, substitutes; searches that sell move to Ranking | $1.26–1.49 |
+| Competitor pages | 30% | $450 | where Kamur is the same or cheaper per chew: Dasuquin ($0.60 a chew), Cosequin soft chews ($0.45), Chew + Heal ($0.42). Petsology and YUMA'S ($0.09–0.10 a chew) as a test only; Wuffes ($6.31 bid) later | $1.34–2.60 |
+| Ranking (exact) | 30% | $450 | longer terms first: "dog arthritis supplement", "chondroitin for dogs", "glucosamine chondroitin dogs", "dog glucosamine chews"; plus "joint supplement for dogs" (28.7k) at a capped bid as a test | $6.69–7.95 |
+| Brand | 10% | $150 | 'kamur' exact, Juan's Sponsored Brands ad reviewed; video ads once a video is live | low |
 
 - The main terms come in once conversion is proven, as winners from Research move to Ranking.
 - Large-dog terms fit the dosing (3 chews for dogs over 65 lb) only once the "Made for small & medium dogs" badge on image 2 is fixed.
+- On $1,000 a month: the same split ($300 / $300 / $300 / $100) with fewer ranking keywords.
+- Bids are Amazon's suggestions; Kamur's own clicks have cost $1.29, so actual costs usually land below them. The projection assumes $2.50 falling to $1.75 a click on average across the four campaigns.
 
 ## Audit run by Joe (21 Dec 10:06)
 
