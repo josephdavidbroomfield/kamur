@@ -1,6 +1,8 @@
 # Kamur: months 1–3 projection and ads plan (21 Dec, for the 17:30 call)
 
-Now on the slides: projection on 20, ads plan on 21, live bids on 22, USP and audit on 10, main image test on 11, asks on 24 (a slide was added after 10 on 21 Dec). Figures below match the slides (recalculated 21 Dec; the first draft of this file had slightly wrong money and low-case figures).
+Slides, by name (the deck has 40 slides since the 21 Dec afternoon rebuild): Goals and Projection (projection), Campaign Outline (ads plan, bids), Product Information Dashboard (per-sale numbers), What Changes (ads then vs next), Positioning (price answer), Risks and Fixes, How You Can Help (asks).
+
+**Revised 21 Dec afternoon.** The first version used 8% → 12% of clicks buying (~50 → ~95 → ~145 units). The past-ads review (`notes/past-ads-review-2026-12-21.md`) showed 1 sale from 71 clicks since August (1.4%) with today's page, so the base case now starts at 5%.
 
 ## Projection at $1,500 a month of ads
 
@@ -8,20 +10,20 @@ Now on the slides: projection on 20, ads plan on 21, live bids on 22, USP and au
 |---|---|---|---|
 | Average cost per click (base) | $2.50 | $2.00 | $1.75 |
 | Clicks | ~600 | ~750 | ~860 |
-| Ad sales at 8% / 10% / 12% conversion | ~48 | ~75 | ~103 |
-| Plus organic (10% / 25% / 40% on top) | ~5 | ~19 | ~41 |
-| **Units, base** | **~50** | **~95** | **~145** |
-| Units, low case ($3 clicks, 6/8/10% conversion) | ~35 | ~50 | ~70 |
-| Sales, base | ~$1.3k | ~$2.3k | ~$3.6k |
-| Ads as % of sales (TACoS), base | 114% | 64% | 42% |
-| Left after ads, Amazon fees and the $4 unit cost, base (before our fee) | –$820 | –$290 | +$370 |
-| Same, low case | –$1,070 | –$850 | –$590 |
+| Clicks that buy (base) | 5% | 7% | 9% |
+| Ad sales | ~30 | ~53 | ~77 |
+| Organic on top | +10% | +25% | +40% |
+| **Units, base** | **~35** (33) | **~65** (66) | **~110** (108) |
+| Units, low case ($3 clicks, ~500 a month; 3% / 4% / 5%) | ~15 (16.5) | ~25 | ~35 |
+| Left after ads, Amazon fees and the ~$4 unit cost, base (before our fee) | –$1,070 | –$650 | –$100 |
+| Same, low case | –$1,290 | –$1,180 | –$1,050 |
 
-- Break-even including our fee is ~226 sales a month (slide 22). Months 1–3 are a launch phase that loses money while rank and reviews build.
-- Month 3 base (~145) matches the short-term goal on slide 20 (~150 a month).
-- Stock: 480 units at Amazon (live, 21 Dec), none inbound. The base case sells ~290 in 3 months, leaving ~190 (under 6 weeks at month 3's rate); the low case leaves ~330. The reorder decision falls in month 2, so his lead time matters (slide 24 asks).
+- Money = units × $12.95 (left per sale before ads, Product Information Dashboard slide) − $1,500 of ads. The $4 unit cost is from the November sales call and still to be confirmed by Juan.
+- Break-even including our fee is ~226 sales a month, so months 1–3 are a launch phase.
+- Stock: 480 units at Amazon (21 Dec), none inbound. Base case sells ~210 in 3 months, leaving ~270 (about 2.5 months at month 3's rate); low case leaves ~400. Reorder decision in month 2, depending on lead time.
+- Why 5% → 9%: the market converts 22–27% of clicks on the main joint searches (Search Query Performance, Aug–Dec), but that's the leaders with thousands of reviews. Kamur's own ads: 1.4% (1 in 71) on today's page. If the true rate were 8%, a result as low as 1 in 71 would happen about 2% of the time, so 8% was too high a starting point. The rate rises as the USP, page fixes, image test and reviews land.
 
-## Where the inputs come from
+## Where the inputs come from (first version; still the sources)
 
 - **Conversion:** the market converts 22–27% of clicks on the main joint searches (Search Query Performance, weeks Kamur appeared, Aug–Dec: 231,716 clicks, 56,935 purchases on generic searches). That is the leaders' rate with thousands of reviews. Kamur has 8 reviews and no clear USP yet, so the plan assumes a third to a half of that: 8% rising to 12% as images, A+ and reviews improve. Kamur's own: 34 generic search clicks, 2 purchases (too few to plan on).
 - **Cost per click:** Amazon's suggested bids today (Sophie Hub, live, 21 Dec):
@@ -34,7 +36,7 @@ Now on the slides: projection on 20, ads plan on 21, live bids on 22, USP and au
 - **Organic on top:** an assumption, 10% of ad sales in month 1 rising to 40% in month 3 as rank builds. Kamur has almost no organic sales today.
 - **Competitor reference (research run 7e4ca45b, 21 Dec):** brands with a few hundred reviews sell ~2.8k–6.8k a month (Chew + Heal 524 reviews ~2.8k; Petsology 553 ~4.1k; Native Pet 398 ~6.8k). That is a 6–12 month picture, not months 1–3. The niche's median product has ~5,000 reviews.
 
-## Ads plan: what changes from slide 21 v1
+## Ads plan (Campaign Outline slide): what changed from v1
 
 v1 put ~65% ($975) on exact match for the five biggest terms. At $8–12 a click that buys ~100 clicks a month, ~10 sales: not enough to rank on 20k-search terms. Proposed instead:
 
