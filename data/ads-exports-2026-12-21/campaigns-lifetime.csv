@@ -1,0 +1,4 @@
+﻿State,Campaign name,Campaign ID,Country,Status,Type,Targeting,Campaign start date,Campaign end date,Top-of-search bid adjustment,Campaign budget amount (converted),Campaign budget amount,Clicks,CTR,CPC (converted),CPC,Total cost (converted),Total cost,Top-of-search impression share
+ENABLED,Kamur - Hip & Joint - Exact,A07160673GHHI0NAZH9BW,United States,Delivering,SP,MANUAL,10/04/2026,10/24/2027,0.50,$3.00,$3.00,7,0.0013,$1.61,$1.61,$11.30,$11.30,<5%
+ENABLED,Kamur sponsored brands video Hip Joint,A037904813UDL0IYHW1H8,United States,Delivering,SB2,MANUAL,08/20/2026,01/01/2027,0,$20.10,$20.10,43,0.0145,$1.01,$1.01,$43.43,$43.43,<5%
+ENABLED,Hip and Joint - Main - Aug 2026,A020643439QB1GE3UX89V,United States,Delivering,SP,AUTOMATIC,08/18/2026,,0.50,$20.00,$20.00,21,0.0051,$1.43,$1.43,$29.96,$29.96,<5%

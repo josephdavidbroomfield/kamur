@@ -1,0 +1,5 @@
+﻿State,Automatic targeting groups,Target match type,Status,Suggested bid (low)(USD),Suggested bid (median)(USD),Suggested bid (high)(USD),Bid (USD),Impressions,Top-of-search impression share,Total cost (USD),Purchases,Sales (USD),ROAS
+ENABLED,close-match,—,Delivering,1.11,2.14,2.68,1.5,3308,<5%,21.66,0,0,0
+ENABLED,complements,—,Delivering,0.48,0.92,1.15,0.5,32,0,0,0,0,0
+ENABLED,loose-match,—,Delivering,1.63,2.5,3.12,1,493,<5%,8.3,0,0,0
+ENABLED,substitutes,—,Delivering,1.12,1.49,1.86,0.5,299,0,0,0,0,0
