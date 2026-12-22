@@ -30,6 +30,23 @@ Source: `claude/kamur-project-instructions.txt`, plus four rules Joe carried ove
 
 Read `kamur-handoff.md` first. It is the latest summary (16 Dec 2026, 16:55 UK), written when the work moved over from the claude.ai project "Kamur". `claude/kamur-partner-brief.md` stops at 15 Dec, so where they disagree, the handoff is newer. Update the docs only with Joe's OK.
 
+## Joe's HQ Timeline (Joe, 22 Dec)
+
+When Joe makes an ad or listing change you helped with outside Joe's HQ (a bulk file upload, an Amazon Ads console or Seller Central edit), add a note to HQ's Timeline as soon as the change is confirmed live. Don't wait to be asked. Otherwise a change made outside Sophie only reaches HQ the next morning, through Amazon's change history, and without the reason.
+
+How: find Joe's HQ by its title, "Joe's HQ", with `list_artifacts` (Joe owns it), then `db_write` on it, op `set`, path `log/chg-YYYY-MM-DD-<short-name>`, with these fields:
+- account: "kamur"
+- date: the day of the change, YYYY-MM-DD (UK)
+- kind: "Change"
+- what: what changed: campaign, target (name plus ASIN or keyword), old to new value
+- why: the reason, with the numbers behind it
+- next: what to check and when
+- by: who made it and how, e.g. "Joe (bulk upload in Ads console)"
+- at: when it went live, in milliseconds since 1970
+- src: "claude"
+
+Then tell Joe in one line that the note is in. Example: `log/chg-2026-12-21-rival-bids` (Pulcro, 21 Dec).
+
 ## What's where
 
 - `kamur-handoff.md`: where things stand, decisions, open questions, next steps, links and IDs (section 10, "Where things live") and tool notes (section 11).
