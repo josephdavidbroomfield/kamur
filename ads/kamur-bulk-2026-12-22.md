@@ -1,6 +1,6 @@
 # Kamur bulk file, 22 Dec 2026 (for Joe to upload after Juan's go-ahead)
 
-File: `ads/kamur-bulk-2026-12-22.xlsx` (Amazon Ads bulk sheets: "Sponsored Products Campaigns" 40 rows, "Sponsored Brands Campaigns" 31 rows). IDs and current settings read live from Sophie Hub on 22 Dec, ~15:30 UK. SKU KM-HJ-001 (480 at FBA, live 22 Dec). New campaigns start Wed 23 Dec. Names follow Sophie's PPC Cheat Sheet templates ("Product Name | ASIN | US | SPA/SPM/SBV | type").
+File: `ads/kamur-bulk-2026-12-22.xlsx` (Amazon Ads bulk sheets: "Sponsored Products Campaigns" 40 rows, "Sponsored Brands Campaigns" 31 rows). IDs and current settings read live from Sophie Hub on 22 Dec, ~15:30 UK. SKU KM-HJ-001 (480 at FBA, live 22 Dec). New campaigns start today, Tue 22 Dec (changed from 23 Dec after Joe confirmed campaigns are adapted today). Names follow Sophie's PPC Cheat Sheet templates ("Product Name | ASIN | US | SPA/SPM/SBV | type").
 
 Daily budgets: $15 + $3 + $7 + $15 + $10 = $50 (~$1,500 a month).
 
