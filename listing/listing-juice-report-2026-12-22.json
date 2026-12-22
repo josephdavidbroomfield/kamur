@@ -1,0 +1,407 @@
+{
+ "brand": "Kamur",
+ "date": "2026-12-22",
+ "mode": 4,
+ "is_screenshot_mode": false,
+ "has_flat_file_output": false,
+ "header_subtitle": "ASIN B0HCRMLBC8 . Dog Hip and Joint Care",
+ "marketplace": "US",
+ "provenance": "Listing: Sophie Hub listing content read 22 Dec 2026. Search Query Performance: this ASIN, 13 weeks 20 Sep to 19 Dec 2026, 60 searches. Helium 10 X-Ray of the dog joint supplement search page, products and keywords, exported 22 Dec 2026 (71 products after removing repeats). Ads: Sophie Hub search terms since 18 Oct 2026. Live images and A+ read on the public page 21 Dec 2026. Keyword volumes are Helium 10 monthly estimates; Search Query Performance counts are Amazon's, for 13 weeks.",
+ "headline_pill_class": "",
+ "headline_pill_text": "Shoppers rarely see the listing",
+ "headline_one_liner": "Kamur's title misses the word shoppers type most, Supplement, and its Item Highlights just repeats the title.",
+ "headline_plain": "In 13 weeks Kamur was shown 381 times across 60 searches that had 8,675,205 impressions in all. On joint supplement for dogs it was shown 33 times out of 1,004,374. When shoppers did see it they clicked at 3.41% against the market's 1.92%, but that is only 13 clicks, so it is a hint, not proof. The fix here is the words Amazon matches searches to: title, Item Highlights and backend.",
+ "top_opportunities": [
+  {
+   "rank": 1,
+   "primary": true,
+   "category": "Title",
+   "title": "Put Hip and Joint Supplement for Dogs right after the brand",
+   "body": "The four biggest searches on the page all contain the word supplement, 62,238 searches a month together, and the title says Support instead. Supplement is in 57 of 71 rival titles. The new title is 74 characters and matches all four searches in one phrase, keeps glucosamine and chondroitin, and shows the format (chews).",
+   "why_this_one": "The title is the strongest signal Amazon uses to match a listing to a search, and it costs nothing to change."
+  },
+  {
+   "rank": 2,
+   "primary": false,
+   "category": "Item Highlights",
+   "title": "Replace the copy of the title with new search words",
+   "body": "Item Highlights shows under the title and Amazon indexes it, but today it repeats the title. The new 123 characters add MSM, vitamins C and E, chicken flavor, soft chew, mobility and the dog sizes, none of which are in the new title.",
+   "why_this_one": "It ships with the title: the words the title gives up go here."
+  },
+  {
+   "rank": 3,
+   "primary": false,
+   "category": "Bullets",
+   "title": "Fix two typos and put the dose by weight in text",
+   "body": "Bullet 1 says HCI with a capital i (should be HCl, lower-case L) and bullet 2 says adition. The dose by weight (1, 2 or 3 chews a day) is only in an image, so a large-dog owner reading the text cannot tell how many chews they need or how long a tub lasts.",
+   "why_this_one": "Typos cost trust on a supplement, and the dose answers the first question a shopper asks."
+  }
+ ],
+ "sample_alexa_queries": [
+  "joint supplement for my large dog",
+  "glucosamine soft chews for dogs",
+  "how many joint chews for a 70 pound dog",
+  "chicken flavored hip and joint chews",
+  "dog joint supplement with MSM"
+ ],
+ "apply_steps": [
+  "<strong>Fix the typos first.</strong> Bullet 1 HCI (capital i) to HCl (lower-case L), bullet 2 adition to addition, and the same HCI in the Active Ingredients attribute.",
+  "<strong>Paste the new title.</strong> 74 characters, copy button below.",
+  "<strong>Replace the Item Highlights.</strong> Same edit screen, the field under the title.",
+  "<strong>Paste bullets 3 and 4, the description and backend terms.</strong> All from this report.",
+  "<strong>Check the live page 1 to 2 days later.</strong> Amazon can rewrite titles; brand owners get about 14 days in Review Listings Changes to accept or reject.",
+  "<strong>Measure after 4 weeks.</strong> Kamur impressions on joint supplement for dogs and glucosamine for dogs in Search Query Performance, against the 33 and 63 in the last 13 weeks."
+ ],
+ "input_inventory": [
+  {
+   "source": "Listing (Sophie Hub)",
+   "status": "ok",
+   "status_label": "Used",
+   "unlocked": "Title, Item Highlights, bullets, description, backend, attributes"
+  },
+  {
+   "source": "Search Query Performance",
+   "status": "med",
+   "status_label": "Used (low sample)",
+   "unlocked": "Which searches Kamur is missing; its own counts are small"
+  },
+  {
+   "source": "Helium 10 X-Ray, products",
+   "status": "ok",
+   "status_label": "Used",
+   "unlocked": "Rival title length, images, reviews, price, title words (71 products)"
+  },
+  {
+   "source": "Helium 10 X-Ray, keywords",
+   "status": "ok",
+   "status_label": "Used",
+   "unlocked": "Monthly search volume for the title and backend words"
+  },
+  {
+   "source": "Ad search terms",
+   "status": "low",
+   "status_label": "Used (low sample)",
+   "unlocked": "3 terms since 18 Oct, no orders"
+  },
+  {
+   "source": "Helium 10 Review Insights",
+   "status": "low",
+   "status_label": "Not provided",
+   "unlocked": "Kamur has 8 ratings; rivals' Amazon review topics used instead"
+  }
+ ],
+ "drift_flagged_asins": [],
+ "asins": [
+  {
+   "asin": "B0HCRMLBC8",
+   "product_name_short": "Hip and Joint Support soft chews, 60 count",
+   "asin_chip_text": "Title keyword gap",
+   "nothing_to_change": false,
+   "one_thing_headline": "Use the word shoppers search for, Supplement, at the front of the title.",
+   "one_thing_body": "Kamur was shown 381 times in 13 weeks on searches with 8,675,205 impressions. The title says Support, while 62,238 searches a month use Supplement.",
+   "one_thing_lever": "Paste the new 74-character title and the new Item Highlights together.",
+   "has_compliance_flag": true,
+   "compliance_flag_title": "A+ picture shows claims the listing does not back",
+   "compliance_flag_body": "The A+ jar picture says Clinically Tested and carries a Vet Recommended seal, and it is not the real tub. Supplement claims need proof on file. Replace that picture or confirm the proof before more traffic lands on the page.",
+   "has_sqp": true,
+   "funnel_impressions": "381",
+   "funnel_impressions_note": "Across 60 searches, 13 weeks to 19 Dec",
+   "funnel_clicks": "13",
+   "funnel_clicks_class": "",
+   "funnel_ctr": "3.41%",
+   "funnel_ctr_compare": "Market: 1.92%. Above, but only 13 clicks",
+   "funnel_ctr_compare_class": "good",
+   "funnel_purchases": "0",
+   "funnel_purch_class": "problem",
+   "funnel_cvr": "0%",
+   "funnel_cvr_compare": "Market: 24.9% of clicks buy. Kamur 0 of 13",
+   "funnel_cvr_compare_class": "warn",
+   "what_we_see_rows": "<li>Title: 71 characters, inside the 75 cap, but without the word Supplement.</li><li>Item Highlights repeats the title, so it adds no new search words.</li><li>Category: Dog Hip and Joint Care, best seller rank 3,416 (catalog, 20 Dec).</li><li>Price $24.99 for 60 chews, $0.42 a chew. Shoppers on these searches paid a median $27.60 (Search Query Performance, 59 searches); the rival median on the X-Ray page is $38.85.</li><li>8 ratings at 4.8 stars against a rival median of 1,303 reviews. Trust, not copy, is the biggest gap a shopper sees.</li><li>Images: main plus 6, against a rival median of 9. Two slots and the video slot are empty, and image 7 is the designer's planning board (checked on the live page, 21 Dec).</li><li>Bullets: 164, 109, 108, 245, 173 characters. Two typos: HCI with a capital i (should be HCl, lower-case L, for hydrochloride) and adition.</li><li>Backend search terms: 197 bytes, mostly words already in the title and bullets.</li><li>Ads: 3 search terms since 18 Oct, 5 clicks, $9.30, no orders (Sophie Hub).</li>",
+   "title_rewrite": {
+    "field_name": "Proposed title rewrite (75-character cap)",
+    "current_value": "Kamur Hip & Joint Support for Dogs Glucosamine Chondroitin & MSM 60 Ct.",
+    "proposed_value": "Kamur Hip and Joint Supplement for Dogs, Glucosamine Chondroitin, 60 Chews",
+    "evidence_text": "The current title never uses the word shoppers type most: Supplement. It says Support instead. The four biggest searches on this page all contain it: joint supplement for dogs (21,304 a month), dog joint supplement (16,315), hip and joint supplement dogs (16,308) and dog hip and joint supplement (8,311), 62,238 searches a month together (Helium 10 keyword X-Ray, 22 Dec). Supplement is in 57 of the 71 rival titles on the page. Hip and Joint Supplement for Dogs matches all four in one phrase, so it goes straight after the brand. Glucosamine stays because glucosamine for dogs is the next biggest search (17,851 a month). Chews replaces Ct so shoppers see the format, which is in 38 rival titles. MSM moves to Item Highlights to fit 75 characters. The ampersands are gone because Amazon only allows letters, numbers, spaces, hyphens, commas and periods.",
+    "has_assumption": false,
+    "assumption_text": "",
+    "tier_class": "",
+    "did_not_ship": false,
+    "current_meta": "71 chars",
+    "proposed_meta": "74 chars"
+   },
+   "has_title_compliance": false,
+   "product_facts": {
+    "pack_count": 60,
+    "pack_count_source": "title (60 Ct.) agrees with unit_count 60 Count",
+    "colour": "brown",
+    "material": null,
+    "on_pack_text": null,
+    "has_conflict": false,
+    "conflict_note": "",
+    "rationale": "Title and unit_count both say 60.",
+    "notes": {
+     "pack_count": null,
+     "colour": "Chew colour from the catalog attribute",
+     "material": "Not relevant for a soft chew",
+     "on_pack_text": "STUB: read from the actual product photo. The image skill must transcribe the on-pack text from the hero image, never invent it. Not derivable from listing or report data."
+    }
+   },
+   "bullet_rewrites": [
+    {
+     "field_name": "Item Highlights (Amazon's field under the title, 125-char cap)",
+     "current_value": "Kamur Hip & Joint Support for Dogs, Glucosamine Chondroitin MSM, 60 Ct.",
+     "proposed_value": "MSM plus vitamin C and E, chicken flavored soft chew, supports mobility, dosed by weight for small, medium and large breeds",
+     "evidence_text": "Today this field repeats the title almost word for word, so it adds no new search words. The new version carries only words that are not in the title: MSM, vitamin C and E, chicken flavor, soft chew, mobility (the word on the tub) and the dog sizes the dose chart covers. Amazon indexes this field and shows it under the title, and it only shows it while the title is inside 75 characters, which is why the two ship together. 123 characters, no title word repeated.",
+     "has_assumption": false,
+     "assumption_text": "",
+     "tier_class": "",
+     "did_not_ship": false,
+     "current_meta": "71 chars",
+     "proposed_meta": "123 chars"
+    },
+    {
+     "field_name": "Bullet 1",
+     "current_value": "Active ingredients per soft chew (2.5g): Glucosamine HCI (shellfish) 250 mg, MSM 178.58 mg, Chondroitin sulfate 96.4 mg, vitamin C 71.43 mg, and vitamin E 14.29 mg.",
+     "proposed_value": "Active ingredients per soft chew (2.5g): Glucosamine HCl (shellfish) 250 mg, MSM 178.58 mg, Chondroitin sulfate 96.4 mg, vitamin C 71.43 mg, and vitamin E 14.29 mg, to support your dog's hip and joint health.",
+     "evidence_text": "Fixes the typo HCI (capital i) to HCl (lower-case L, short for hydrochloride). Adds one line on what the chew is for, using support language that is allowed for supplements. Amounts are unchanged from your current bullet.",
+     "has_assumption": false,
+     "assumption_text": "",
+     "tier_class": "",
+     "did_not_ship": false
+    },
+    {
+     "field_name": "Bullet 2",
+     "current_value": "Chicken Flavor: Chicken-flavored soft chews make a convenient adition to your dog's daily supplement routine.",
+     "proposed_value": "Chicken Flavor: Chicken-flavored soft chews make a convenient addition to your dog's daily supplement routine. Give by hand like a treat or add to your dog's food.",
+     "evidence_text": "Fixes the typo adition to addition, and adds how to give it, which was in bullet 3.",
+     "has_assumption": false,
+     "assumption_text": "",
+     "tier_class": "",
+     "did_not_ship": false
+    },
+    {
+     "field_name": "Bullet 3",
+     "current_value": "Easy to serve: Give by hand or add to your dog's food.  Follow the feeding directions on the bottle's label.",
+     "proposed_value": "Dose by your dog's weight: 1 soft chew a day under 35 lb, 2 chews a day from 36 to 65 lb, and 3 chews a day over 65 lb. Follow the feeding directions on the bottle's label.",
+     "evidence_text": "The dose by weight is only in image 4 today. Putting it in text answers the first question a large-dog owner has (how many chews for my dog) and lets Amazon's shopping assistant answer it too. Numbers copied from image 4: under 35 lb 1 chew, 36 to 65 lb 2, over 65 lb 3.",
+     "has_assumption": false,
+     "assumption_text": "",
+     "tier_class": "",
+     "did_not_ship": false
+    },
+    {
+     "field_name": "Bullet 4",
+     "current_value": "60 soft chews per bottle: Provides 60 daily portions at one chew per day, 30 at two chews per day, or 20 at three chews per day.  Follow the feeding directions on the bottle's label. For a larger view see the feeding guide in the product images.",
+     "proposed_value": "60 soft chews per bottle: Lasts 60 days at one chew per day, 30 days at two chews per day, or 20 days at three chews per day. For a larger view see the feeding guide in the product images.",
+     "evidence_text": "Same facts, said as how long a bottle lasts, which is how shoppers compare value. The repeated label line moved to bullet 3.",
+     "has_assumption": false,
+     "assumption_text": "",
+     "tier_class": "",
+     "did_not_ship": false
+    },
+    {
+     "field_name": "Bullet 5",
+     "current_value": "Clearly stated ingredient amounts: Quantities listed are per individual 2.5g soft chews.  The total daily amount depends on the number of chews given according to the label.",
+     "proposed_value": "Clearly stated ingredient amounts: Quantities listed are per individual 2.5g soft chew. The total daily amount depends on the number of chews given according to the label.",
+     "evidence_text": "Kept as is apart from the plural chews fixed to chew.",
+     "has_assumption": false,
+     "assumption_text": "",
+     "tier_class": "",
+     "did_not_ship": false
+    }
+   ],
+   "description_rewrite": {
+    "field_name": "Description",
+    "current_value": "Kamur Hip & Joint Support provides Glucosamine, Chondroitin and MSM in chicken-flavored soft chews for dogs.  Each bottle contains 60 soft chews for a convenient addition to your dog's daily routine. Follow the feeding directions on the product label.",
+    "proposed_value": "Kamur Hip and Joint Support provides Glucosamine, Chondroitin and MSM, plus vitamins C and E, in chicken-flavored soft chews for dogs. Each bottle contains 60 soft chews. Dose by weight: 1 chew a day for dogs under 35 lb, 2 for dogs from 36 to 65 lb, and 3 for dogs over 65 lb. Give by hand or add to your dog's food, and follow the feeding directions on the product label. Contains shellfish.",
+    "evidence_text": "Adds vitamins C and E, the dose by weight and the shellfish note, so the description answers the same questions as the bullets. Keeps your wording and the product name Kamur Hip and Joint Support.",
+    "has_assumption": false,
+    "assumption_text": "",
+    "tier_class": "",
+    "did_not_ship": false
+   },
+   "backend_rewrite": {
+    "field_name": "Backend search terms",
+    "current_value": "Dog joint supplement hip & joint support glucosamine chondroitin MSM mobility chews senior dog joint support canine mobility soft chews large breed small breed active dogs joint care chicken flavor",
+    "proposed_value": "canine senior older aging pet k9 cartilage stiffness flexibility wellness treats chewable bites supplements hips joints glucosamina condroitina suplemento perros articulaciones glucosomine glucosamin chondroiton condroitin camur",
+    "evidence_text": "Almost every word in the current backend is already in the title or bullets, so it adds little. The new set holds only words that appear nowhere in the proposed copy: synonyms (canine, k9, pet), what shoppers worry about (cartilage, stiffness, flexibility), senior terms, Spanish terms and common misspellings of glucosamine, chondroitin and Kamur. Arthritis is left out on purpose: it is a disease word, and supplement listings must not make treatment claims. 228 bytes, under Amazon's 250.",
+    "has_assumption": false,
+    "assumption_text": "",
+    "tier_class": "",
+    "did_not_ship": false,
+    "current_meta": "197 bytes",
+    "proposed_meta": "228 bytes"
+   },
+   "sophie_recommendations_html": "<h4>Main image recommendations</h4><p>Source: Sophie Society Main Image SOP. Built from the live images read on 21 Dec 2026: the tub on white, labelled Mobility, with bone-shaped chews. A brief for the designer, to test, not a verdict.</p><table><tr><th>Rank</th><th>Sophie tactic</th><th>Product-specific mockup</th><th>Why this ASIN</th></tr><tr><td>1</td><td>Add the product title to the packaging</td><td>Make Hip and Joint the biggest words on the front of the tub, ahead of Mobility</td><td>Hip and joint is in the top searches; the tub's biggest word today is Mobility</td></tr><tr><td>2</td><td>Add numbers to packaging</td><td>60 Soft Chews and Glucosamine 250 mg as a clean band on the label</td><td>Count and dose are what shoppers compare; supplement rivals all show them</td></tr><tr><td>3</td><td>Remove the white space</td><td>Tub fills the frame, 3 to 4 chews in front of it</td><td>A small tub reads weak next to rivals at thumbnail size</td></tr><tr><td>4</td><td>Show what's inside</td><td>Use the same chew shape as the gallery (cubes), or show bones in the gallery too</td><td>Main image shows bones, gallery shows cubes; shoppers notice</td></tr><tr><td>5 (wild card)</td><td>Add a customer avatar</td><td>A happy dog's head at the edge, beside the tub</td><td>The concept on slide 17 of the strategy deck; test it, it is a grey area in Amazon's rules</td></tr></table><p>Run it as an A/B test in Manage Your Experiments, which Brand Registry gives Kamur.</p><h4>Secondary image sequence</h4><p>Source: Sophie Society Secondary Images SOP. Current: main plus 6 slots, 2 empty, image 7 is a planning board.</p><table><tr><th>Slot</th><th>Sophie type</th><th>Product-specific content</th></tr><tr><td>1</td><td>Primary image</td><td>See above</td></tr><tr><td>2</td><td>Lifestyle</td><td>Dog taking a chew from an owner's hand, tub in shot. Text: Their daily joint chew</td></tr><tr><td>3</td><td>Main features</td><td>4 icons: Glucosamine, Chondroitin, MSM, Vitamins C and E</td></tr><tr><td>4</td><td>Ingredient list</td><td>Amounts per 2.5g chew, with HCl spelled right. Contains shellfish</td></tr><tr><td>5</td><td>Other instructions (feeding)</td><td>Dose by weight: 1, 2 or 3 chews a day. How long a tub lasts</td></tr><tr><td>6</td><td>Different use cases</td><td>Small, medium and large dog in one row, each with its dose</td></tr><tr><td>7</td><td>Lifestyle</td><td>Same dog walking or playing. Text: Keep them moving</td></tr></table><p>One font, one icon style and the brand colours across slots 2 to 7. Replace the planning board (image 7) first. Remove or reword the Made for small and medium dogs badge in image 2, since the dose chart covers dogs over 65 lb.</p><h4>A+ Premium module plan</h4><p>Source: Sophie Society Premium A+ guide. Premium A+ needs 15 approved A+ submissions in 12 months, which Kamur does not have yet, so use the 5-module Limited plan in standard A+ for now and keep this as the target.</p><table><tr><th>#</th><th>Sophie module (Seller Central name)</th><th>Product-specific content plan</th><th>Copy limits</th></tr><tr><td>1</td><td>Hero Image (Premium Full Image)</td><td>Real tub, dog, 3 icons: Glucosamine, MSM, Chicken flavor</td><td>Labels 2 to 3 words</td></tr><tr><td>2</td><td>Video (Premium Full Video)</td><td>15 to 30 s of a dog taking the chew, reuse the video ad footage</td><td>Headline 45 chars</td></tr><tr><td>3</td><td>Benefit carousel (Premium Navigation Carousel)</td><td>Joint support, Daily routine, Easy to give</td><td>Feature 2 to 3 words, benefit 5 to 8</td></tr><tr><td>4</td><td>Features hotspots (Premium Hotspots 1)</td><td>Hotspots on the chew: glucosamine, chondroitin, MSM, vitamins, chicken</td><td>Title 50, text 50 to 100</td></tr><tr><td>5</td><td>How-to carousel (Premium Navigation Carousel)</td><td>Weigh, give 1 to 3 chews, give daily</td><td>3 tiles, verbs first</td></tr><tr><td>6</td><td>Q&amp;A (Premium Q&amp;A)</td><td>How many chews for my dog? Can I add it to food? What is in each chew? (rivals' reviews raise upset stomach and smell; answer only with facts Juan confirms)</td><td>Q 120, A 250</td></tr><tr><td>7</td><td>Comparison (Premium Comparison Table 3)</td><td>Kamur against a typical glucosamine-only chew: MSM, vitamins C and E, dose by weight. No rival brand names, Amazon does not allow them in A+</td><td>Names 25, metrics 30</td></tr></table><p>Limited 5-module fallback: hero, outcome, features, how to use, trust. Also replace the A+ jar picture, which shows a different product (2.5 oz, Advanced Strength, Large and Medium) and the claims Clinically Tested and Vet Recommended.</p>",
+   "strict_structured_rows": [
+    {
+     "field": "active_ingredients",
+     "current": "Glucosamine HCI, Methylsulfonylmethane, chondroitin Sulfate",
+     "proposed": "Glucosamine HCl, Methylsulfonylmethane, Chondroitin Sulfate",
+     "evidence": "Same typo as bullet 1; HCl is hydrochloride"
+    }
+   ],
+   "has_advisory": true,
+   "advisory_structured_block": "<div class='rewrite advisory'><p>Empty fields to fill only once Juan confirms the answer: age_range_description (adult only, or puppies too?), special_feature, breed_recommendation.</p></div>",
+   "verified_structured_rows": [
+    {
+     "field": "item_form",
+     "current": "Soft Chew",
+     "status": "Already correct"
+    },
+    {
+     "field": "flavor",
+     "current": "Chicken",
+     "status": "Already correct"
+    },
+    {
+     "field": "unit_count",
+     "current": "60 Count",
+     "status": "Already correct"
+    },
+    {
+     "field": "dog_breed_size",
+     "current": "small, medium, large",
+     "status": "Already correct, matches the dose chart"
+    },
+    {
+     "field": "specific_uses_for_product",
+     "current": "hip, Joints",
+     "status": "Already correct"
+    }
+   ],
+   "has_claims_to_verify": true,
+   "claims_to_verify_list": "<li>Senior dogs and puppies: is it suitable? Only senior is used, and only in backend search terms.</li><li>Real chicken as the number 1 ingredient, Veterinarian formulated, No artificial colors or flavors: only on the planning-board image. Confirm before using in copy.</li><li>Clinically tested and Vet recommended (A+ jar): proof needed, or remove.</li><li>Made for small and medium dogs (image 2 badge) conflicts with the dose chart for dogs over 65 lb.</li>",
+   "sqp_bucket_tables": "<h4>Searches where Kamur is rarely seen (13 weeks, 20 Sep to 19 Dec 2026)</h4><p>Brand Analytics Search Query Performance for this ASIN. Kamur's own numbers are small, so read them as direction, not proof.</p><table><tr><th>Search</th><th>Searches</th><th>All impressions</th><th>Kamur impressions</th><th>Kamur clicks</th></tr><tr><td>glucosamine chondroitin</td><td>76,208</td><td>2,201,646</td><td>3</td><td>0</td></tr><tr><td>joint supplement for dogs</td><td>39,107</td><td>1,004,374</td><td>33</td><td>1</td></tr><tr><td>cosequin for dogs</td><td>32,835</td><td>852,879</td><td>10</td><td>0</td></tr><tr><td>glucosamine for dogs</td><td>26,706</td><td>721,724</td><td>63</td><td>2</td></tr><tr><td>hip and joint supplement dogs</td><td>18,177</td><td>479,471</td><td>55</td><td>1</td></tr><tr><td>dog joint supplement</td><td>17,761</td><td>473,836</td><td>17</td><td>2</td></tr><tr><td>dog vitamins</td><td>16,982</td><td>460,233</td><td>3</td><td>0</td></tr><tr><td>dasuquin for large dogs</td><td>15,830</td><td>409,162</td><td>5</td><td>0</td></tr><tr><td>dog vitamins and supplements</td><td>8,986</td><td>253,617</td><td>3</td><td>1</td></tr><tr><td>dog hip and joint supplement</td><td>8,935</td><td>248,799</td><td>6</td><td>0</td></tr></table><p>Cosequin, Dasuquin, Wuffes and Movoflex searches are left out of the keyword advice: they are other companies' trademarks.</p>",
+   "has_reviews": true,
+   "review_analysis": "<p>Kamur has too few reviews for a theme read (8 ratings). These are rivals' review topics from Amazon, via Sophie Hub, to November 2026. They show what shoppers in this niche worry about, which the bullets and A+ Q&A can answer.</p><table><tr><th>Rival</th><th>Top complaints</th><th>Top praise</th></tr><tr><td>Wuffes</td><td>Upset stomach 19.3% of reviews (category 4.9%), smell 17%, value 12.8%</td><td>Pets like it 36.8%</td></tr><tr><td>Dasuquin</td><td>Smell 22.9%, value 21.3%</td><td>Easy to chew 28.5%, taste 16.8%</td></tr><tr><td>Cosequin soft chews</td><td>Smell 26.4%, upset stomach 26.4% (category 4.3%)</td><td></td></tr><tr><td>Chew + Heal</td><td>Value 38.9%, does it work 22.2%</td><td>Quality 32.3%</td></tr></table>",
+   "has_xray": true,
+   "competitive_analysis": "<p>Helium 10 X-Ray of the Amazon search page for <em>dog joint supplement</em>, exported 22 Dec 2026: 84 rows, 71 different products once repeats (sponsored and organic slots for the same product) are removed.</p><table><tr><th>Measure</th><th>Rivals (median of 71)</th><th>Kamur</th></tr><tr><td>Title length</td><td>72 chars (59 of 71 at 75 or under)</td><td>71 now, 74 proposed</td></tr><tr><td>Images</td><td>9</td><td>7 (main plus 6), no video</td></tr><tr><td>Reviews</td><td>1,303</td><td>8 ratings (4.8 stars, 14 Dec)</td></tr><tr><td>Price</td><td>$38.85</td><td>$24.99</td></tr></table><h4>Words in rival titles</h4><p>Of the 71 rival titles: supplement 57, glucosamine 31, chews 38, hip 37, MSM 18, chondroitin 12. Kamur's current title has glucosamine, chondroitin, MSM and hip, but not supplement or chews.</p><h4>Close rivals on the page</h4><table><tr><th>Brand</th><th>Title</th><th>Chars</th><th>Price</th><th>Reviews</th><th>Images</th></tr><tr><td>Pet Honesty</td><td>Pet Honesty Dog Glucosamine Hip &amp; Joint Supplement, 90ct Chews</td><td>62</td><td>$27.99</td><td>12,653</td><td>8</td></tr><tr><td>Nutramax Laboratories</td><td>Nutramax Cosequin Joint Supplement for Dogs, Chewable Tablets, 132ct</td><td>68</td><td>$34.91</td><td>90,708</td><td>8</td></tr><tr><td>Petsology</td><td>Glucosamine for Dogs - 250 Chews with Chondroitin, Hip and Joint Supplement</td><td>75</td><td>$23.99</td><td>568</td><td>8</td></tr><tr><td>Nutramax Laboratories</td><td>Nutramax Dasuquin MSM Joint Supplement, Small/Med Dogs, Soft Chews, 84ct</td><td>72</td><td>$49.99</td><td>12,812</td><td>9</td></tr><tr><td>VETIQ</td><td>VetIQ Glucosamine Hip &amp; Joint Chews for Dogs, MSM &amp; Krill, 180 Count</td><td>68</td><td>$16.13</td><td>30,743</td><td>9</td></tr><tr><td>Chew + Heal Labs</td><td>Hip and Joint Supplement For Dogs, 60 Soft Chews, Glucosamine &amp; Chondroitin</td><td>75</td><td>$19.99</td><td>373</td><td>7</td></tr><tr><td>YUMA&#x27;S</td><td>YUMA&#x27;S Glucosamine for Dogs - 240 Chews - Hip &amp; Joint Supplement for Dogs</td><td>73</td><td>$23.99</td><td>1,303</td><td>9</td></tr><tr><td>Wuffes</td><td>Advanced Hip &amp; Joint Chews for Small &amp; Medium Breed Dogs, Vet Recommended, Glucosamine, Chondroitin, MSM, Green-Lipped Mussel &amp; Hyaluronic Acid Supplement, Supports Mobility, 60 Pork Chews</td><td>188</td><td>$38.95</td><td>7,441</td><td>11</td></tr><tr><td>Cosequin</td><td>Nutramax Cosequin Dog Joint Supplement for Senior Dogs, Soft Chews, 60ct</td><td>72</td><td>$26.97</td><td>9,431</td><td>8</td></tr></table>",
+   "alexa_score": 17,
+   "alexa_proposed_score": 21,
+   "alexa_total": 26,
+   "cosmo_rows": [
+    {
+     "dim": "What it's for",
+     "current": 2,
+     "proposed": 2,
+     "priority": "low",
+     "priority_label": "Low",
+     "evidence": "Hip and joint support is clear"
+    },
+    {
+     "dim": "When or what event",
+     "current": 1,
+     "proposed": 1,
+     "priority": "low",
+     "priority_label": "Low",
+     "evidence": "Daily routine only"
+    },
+    {
+     "dim": "Who it's for",
+     "current": 2,
+     "proposed": 2,
+     "priority": "low",
+     "priority_label": "Low",
+     "evidence": "Dogs, sizes in attributes"
+    },
+    {
+     "dim": "What it does",
+     "current": 1,
+     "proposed": 2,
+     "priority": "high",
+     "priority_label": "High",
+     "evidence": "Supports mobility now visible in Item Highlights"
+    },
+    {
+     "dim": "Other uses",
+     "current": null,
+     "proposed": null,
+     "priority": "low",
+     "priority_label": "N/A",
+     "evidence": "Not relevant"
+    },
+    {
+     "dim": "What it is",
+     "current": 1,
+     "proposed": 2,
+     "priority": "high",
+     "priority_label": "High",
+     "evidence": "Supplement and chews now in the title"
+    },
+    {
+     "dim": "Time of use",
+     "current": 1,
+     "proposed": 1,
+     "priority": "low",
+     "priority_label": "Low",
+     "evidence": "Once a day"
+    },
+    {
+     "dim": "Where it's used",
+     "current": null,
+     "proposed": null,
+     "priority": "low",
+     "priority_label": "N/A",
+     "evidence": "Not relevant"
+    },
+    {
+     "dim": "Body part",
+     "current": 2,
+     "proposed": 2,
+     "priority": "low",
+     "priority_label": "Low",
+     "evidence": "Hips and joints"
+    },
+    {
+     "dim": "Used with",
+     "current": 2,
+     "proposed": 2,
+     "priority": "low",
+     "priority_label": "Low",
+     "evidence": "Add to food"
+    },
+    {
+     "dim": "Used by",
+     "current": 1,
+     "proposed": 1,
+     "priority": "low",
+     "priority_label": "Low",
+     "evidence": "Dog owners, implied"
+    },
+    {
+     "dim": "Interests",
+     "current": 1,
+     "proposed": 1,
+     "priority": "low",
+     "priority_label": "Low",
+     "evidence": "Active dogs in backend"
+    },
+    {
+     "dim": "Shopper identity",
+     "current": 1,
+     "proposed": 2,
+     "priority": "med",
+     "priority_label": "Medium",
+     "evidence": "Small, medium and large dog owners now named"
+    },
+    {
+     "dim": "What the shopper wants",
+     "current": 1,
+     "proposed": 2,
+     "priority": "med",
+     "priority_label": "Medium",
+     "evidence": "Keep the dog moving: mobility in Item Highlights"
+    },
+    {
+     "dim": "Problem solved",
+     "current": 1,
+     "proposed": 1,
+     "priority": "med",
+     "priority_label": "Medium",
+     "evidence": "Kept to support language, no claims"
+    }
+   ]
+  }
+ ]
+}
