@@ -1,0 +1,803 @@
+[00:00] Speaker 1: Recording magic minutes.
+[00:00] JOE: Hello?
+[00:00] JUAN: Hey there. Good morning. Can you hear me?
+[00:00] JOE: I can't hear you. Can you hear me?
+[00:00] JUAN: Yeah. I can hear you.
+[00:00] JOE: Oh, wait. Sorry. Hello?
+[00:00] JUAN: Can you hear me?
+[00:00] JOE: Oh, hi. Yeah. Good.
+[00:00] JUAN: Don't Yeah.
+[00:00] JOE: How are you doing?
+[00:00] JUAN: Yeah. Good. Thank you. Sorry about yesterday. Crazy day at work yesterday, so I apologize.
+[00:01] JOE: Yeah. No problem. But, yeah, I guess... And it's one of the points later. You're not used to using Slack, which I understand, but most of our communication will be.
+[00:01] JUAN: نه دیگه برای منش خیلی notifications. I turned on that on already so that I can get notified anytime that you guys send me a message. So I've been,
+[00:01] JOE: Okay.
+[00:01] JUAN: like, playing around with it. So it's very similar to to the other applications that I have.
+[00:01] JOE: Yeah.
+[00:01] JUAN: But, you know, I don't think I can have a problem doing it. It's just that I didn't I wasn't getting any of the messages, any of the alerts,
+[00:01] JOE: Yeah.
+[00:01] JUAN: so I had no idea that you had sent me any any messages.
+[00:01] JOE: Fair enough.
+[00:01] JUAN: But, yeah,
+[00:01] JOE: Okay.
+[00:01] JUAN: moving forward,
+[00:01] JOE: Yeah.
+[00:01] JUAN: you shouldn't have any issues.
+[00:01] JOE: Yeah. No problem. But... Yeah. Cool. Because that's just that's just the way that we, like, the way that we communicate. But, yeah, no problem. Okay. So let's jump straight in.
+[00:01] JUAN: Mhmm.
+[00:01] JOE: I'll wait.
+[00:01] JUAN: I saw that you had changed the the photo, the first one. Like, we agreed on that. I saw that that was already done. So it looks good.
+[00:02] JOE: Yeah. Yeah. So that's gonna be running for another, for another eight weeks.
+[00:02] JUAN: K.
+[00:02] JOE: It will be a couple of weeks before we have any kind of insight. And then, yeah, in a couple of weeks,
+[00:02] JUAN: Right.
+[00:02] JOE: I'll let I'll let you know, like, if there's been any uplift or anything like that. So, yeah, we'll just have to wait and see. You see my my screen?
+[00:02] JUAN: Yes. I do. Mhmm.
+[00:02] JOE: Oh, wait. I'm just gonna put it into... Okay. Great. Okay. So... Yeah. So the strategic onboarding. Yeah. I'm gonna make my suggestions now. In terms of any... There are some small changes for the product page, which I think should not take you very long, and they don't take much, like, technical, know how. So, yeah, they would be great if you could make them, like, this week. From our side,
+[00:03] JUAN: Ok.
+[00:03] JOE: as I said, it's all of the, like, the PPC adjustment. Which if you're happy with what I suggest, then I can do them, like, straight after this. Of course, like, if you have any, like, objections, then fine. We can just talk through it before we implement them.
+[00:03] JUAN: Okay.
+[00:03] JOE: Or even or even, like, if you have, like, an objection about the spend or or the particular targets, then we could we could even change them, like, on the fly. But,
+[00:03] JUAN: This in this stuff that you said that I
+[00:03] JOE: I think it should all make sense.
+[00:03] JUAN: that I need to do, that's that's in a that's in a... In the in the in the chat group. Or you're just gonna tell me that right now?
+[00:03] JOE: Oh, I'll just tell you that. Now I will I I will follow-up with a with a,
+[00:03] JUAN: Okay.
+[00:03] JOE: with a summary of the call.
+[00:03] JUAN: K. Perfect.
+[00:03] JOE: And, actually, most of it is just copy and pasting, like text.
+[00:03] JUAN: Ok. Ok.
+[00:03] JOE: So, like I say, really not technical, and then I can just... I can send it. I will send you this document, but then I will also send a a summary of the call.
+[00:03] JUAN: Perfect.
+[00:03] JOE: And then, yeah, it can be done really quickly. There there are one or two things which may be
+[00:04] JUAN: Yeah. I'll take care of it.
+[00:04] JOE: a bit more technical, which is up to you if you do or not. And I know that I said We'll, like, support you as much as we can. In terms of what we can actually offer for manpower, then nothing right now.
+[00:04] JUAN: Right.
+[00:04] JOE: If in, like, a few months, it's really necessary, then there's some... I might be able to pull in a favor, but, like, it's not it's not guaranteed.
+[00:04] JUAN: Right.
+[00:04] JOE: Rather,
+[00:04] JUAN: Okay.
+[00:04] JOE: I I make suggestions. If you have the the time and the capacity to do stuff, then great. But, yeah, like I said,
+[00:04] JUAN: Okay.
+[00:04] JOE: if it gets a little bit further down the line, and there really is, like Thing else we can do, then, yeah, it has to be something that I can work internally, but I can't guarantee it. So, yeah, better if if you can make any changes. But, yeah, like I said, a lot of it is very top line.
+[00:04] JUAN: K.
+[00:04] JOE: But, okay,
+[00:04] JUAN: Okay.
+[00:04] JOE: let's jump in. So, yeah, first of all, I did the market and competitor analysis, the product page analysis, the PPC account audit, and then, yeah, just to how these these will align with You know, we've discussed before about what's what's a realistic level of revenue or orders that we can expect over the next one, two, three months. I've kept it quite conservative, but just to give you an idea, and then you obviously will aim for over and above, but I don't wanna make any, like, false promises.
+[00:05] JUAN: Right.
+[00:05] JOE: But...
+[00:05] JUAN: Right.
+[00:05] JOE: Yeah. Okay. So just where you're standing today, from what I could see on your account, 18 sold since August. Nothing in November... Sorry. October, November. December. Your search views in August were around 700 and just down to 34 in November, which I guess is a a factor of turning off the advertising. And since August, $85 spent on ads and one sale. So there's definitely room to grow. In terms of the market, the top search terms in that market get 22,000 searches a month. That's not to say that we can get onto page one for all of these search terms
+[00:06] JUAN: Right.
+[00:06] JOE: straight away, but, like, it just... And then That it's a big market, as I'm sure you already knew. Your pricing is competitive per tub. So on a tub for tub basis, it's... But there are chews which are lower priced. And I think on that basis,
+[00:06] JUAN: Right.
+[00:06] JOE: we know where to position position ourselves because there are also shoes which are more expensive. And these are the more premium brands.
+[00:06] JUAN: Right.
+[00:06] JOE: So that's where I think we need to position ourselves for sure. And then, yeah, there are some... Like I said, there are some really easy fixes you can do on the page,
+[00:06] JUAN: Ok.
+[00:06] JOE: before we... Well, I mean, in conjunction with the ads that we then push people towards the page. But it's really like it... It works best in conjunction with each other. Yeah. So the marketing competitors, as I said, 22,000 on these top search terms, so things like joint supplement for dogs. We won't be going straight for these search terms. It's, like I said, an indication of how big the market is, but the the three below it,
+[00:07] JUAN: Right.
+[00:07] JOE: like, that's still a good amount of searches a month. And these are more realistic targets for us to For. Another thing to point out is these branded searches on a lot of your competitors. So Cozoquine, Dasoquine, Wafers.
+[00:07] JUAN: Right.
+[00:07] JOE: It makes sense to try and appear on their pages. So it's very expensive to bid for their search terms, very... Like, because they'll protect their own search terms.
+[00:07] JUAN: Right.
+[00:07] JOE: But when people are searching for these... So these are the the more premium products when people are searching for them. If they can also find us on the on the page, then it can be some Yes. Some more economic conversions that we can get, and that's part of the plan for sure.
+[00:07] JUAN: Right.
+[00:07] JOE: So you see here, like, instead of bidding $55 50, to appear in the search, we we bid $1.30 to $2.60 to appear on their page and hopefully get a lot of the draw Roam some of the traffic.
+[00:07] JUAN: Right. Right.
+[00:08] JOE: And competitors, yeah, so just... As I said, looking into the co... Other main competitors, you've got the Wafers, Dasiquin, and Cosoquine, which I see as the immediate competition. So just say two as a... As you Two of them price per... So I've done this price per two because
+[00:08] JUAN: Right.
+[00:08] JOE: price per tub is, of course, like, there will be some buyers which look at it that way. But a lot of buyers, especially on Amazon, they're looking at, like, what's the price per unit, and then what do I get per unit? So we really need to consider that. So you're a bit more expensive than Cosquin, for example, but less expensive than the other two. So, like I say, this is the area where we would position ourselves because then you look down at, like, humus, pathology, vet promise, they're down, like, 10¢ a two. So, yeah, I... Like, one point is pestilogy are quite new to the market, and they've done really well. But the... I guess they've done well because of how how their price perchute.
+[00:08] JUAN: Right.
+[00:08] JOE: And, yeah, really, we need to be... I mean, one of the points I'll make now is, like, when we position ourselves in this market, we need to give buyers a reason, like, why they're paying that, why they're paying 40¢ per two instead of 10¢ per two, which we definitely can,
+[00:09] JUAN: Right.
+[00:09] JOE: depending on what the USPs will be. Yeah. I... Another point, which is definitely worth bearing in mind and which I'll, like, go deeper into later or how we can, like, address it is the reviews.
+[00:09] JUAN: And and can we can we
+[00:09] JOE: So, actually,
+[00:09] JUAN: advertise the the the the the price per chew? Would that make any sense? Like, if you you know how sometimes you you know, when you buy medicine or something or you... When you buy a a it tells you,
+[00:09] JOE: yeah.
+[00:09] JUAN: you know, all you're all you're spending is a dollar a day for some like this. And then, obviously, that's $30 a month, but you... You're bringing it down to that. So if you put, like, 14¢ per chew, that's all you're spending on your on your on your dog. Would that help or not?
+[00:09] JOE: So I need to check on the listing. A lot... On a lot of them, Amazon does it automatically. Like, it it figures it out,
+[00:09] JUAN: Okay. Okay.
+[00:09] JOE: and that's what people look at.
+[00:09] JUAN: Got it.
+[00:09] JOE: And I don't think you can actually put a physical... This price per two. What we can do is on...
+[00:10] JUAN: Got it.
+[00:10] JOE: You have a table where you have, like, I think the recommended dosage,
+[00:10] JUAN: Right right ahead.
+[00:10] JOE: and we can put on we can put on that there... Therefore, how long a tub lasts. Like, what we definitely can't do is do
+[00:10] JUAN: Got it. Okay.
+[00:10] JOE: is do that compared to a competitor. We can't say,
+[00:10] JUAN: Got it.
+[00:10] JOE: this this is the price of us and this is Them.
+[00:10] JUAN: Okay. Right. Right. Right. And this is the price of somebody else.
+[00:10] JOE: But, like... And and so, therefore, I think it's, like, it's not super meaningful to do it when Amazon is already making the calculation,
+[00:10] JUAN: Okay. Got it. Okay.
+[00:10] JOE: but rather, like, yeah, a tub lasts, you know, depending on the size of dog. A tub lasts two months.
+[00:10] JUAN: Right.
+[00:10] JOE: I think that's meaningful because then it's like, okay. $25 for a tub that's lasting two months, then that that, yeah,
+[00:10] JUAN: Yeah.
+[00:10] JOE: it communicates value.
+[00:10] JUAN: That's... I'm not really spending $25. I'm pending... I'm spending $1,212.50 a month.
+[00:10] JOE: Exactly. Yeah.
+[00:10] JUAN: Okay.
+[00:10] JOE: Or they'll work out themselves a day.
+[00:10] JUAN: Got it. Mhmm.
+[00:10] JOE: So, yeah, another thing is reviews. So you have... You do have eight reviews, and they're really good. Like, it's, averaging 4.8, which is great. And I've read read them, and there's some really good comments. We wanna be pushing that up, especially if we can rely on positive reviews, then just pushing that up to, like, into the teens, into double digits is gonna be helpful. Yeah. Because we already start from a good base. Like, what's good is that you're already on 4.8. If we were starting from, like, four, like, in general I would recommend we wanna be at 4.3, 4.4 at least, so we're above that. If we were already starting at four, then we've got some work to do to get there above it. But at 4.8, we could even, like, stand to have a 4.5 and a 4.3 and still be okay. But just in general, we wanna, like, build the velocity of reviews that we're getting. What would... So while we're on that, actually, so have you implemented this thing on Amazon where you can request reviews from previous buyers? When someone buys,
+[00:11] JUAN: Theater only I did,
+[00:11] JOE: you can...
+[00:11] JUAN: but only only only for think it was, like, only for three people because they had... They... I didn't see that they had an an option.
+[00:11] JOE: Okay.
+[00:12] JUAN: Where they give you a certain amount of money for you to be able to to to request for for for people to give you reviews. And I went past the minimum amount of days that I could use that.
+[00:12] JOE: Yeah.
+[00:12] JUAN: So I wasn't able to use that anymore. So I did send my my product to three different
+[00:12] JOE: Okay.
+[00:12] JUAN: people that that were part of this plan. And only one of those three people sent me a review. The other two didn't say anything. They just they just kept the product, but that's it. So I I don't know if you see if you see
+[00:12] JOE: Okay. So I think...
+[00:12] JUAN: one of them that that says that the the lettering was very small and all that. That's one of the people that that I send them the the
+[00:12] JOE: Yeah. Yeah. Yeah. That's right.
+[00:12] JUAN: the free tabs for the for the review.
+[00:12] JOE: Yeah. Okay. So there's actually three different ways that we can do... That we can push for review... Well, four different ways. If you if you count just,
+[00:12] JUAN: Okay?
+[00:12] JOE: like, increasing sales, then that's the organic way to try and get reviews, obviously. But there's there's an
+[00:12] JUAN: Right.
+[00:12] JOE: option on Amazon where anybody that's... And we're we're past the window now, unfortunately. But for sure, for future sales, we should be And there is a way that we can do it automatically, is that we can request whoever's bought your product, just request a review. They have no incentive to do it, but, like, you know, a lot of the time,
+[00:13] JUAN: Right.
+[00:13] JOE: especially if people are happy. Well, hopefully,
+[00:13] JUAN: Right.
+[00:13] JOE: like, it's not when they're sad. But if people are happy with the product and you request a review, then, like, it's no bother for some people. Like, I don't do it,
+[00:13] JUAN: And that is that is done automatically?
+[00:13] JOE: to be honest, when when a seller requests a review. Yeah. We can do it automatically. I can set that up for sure.
+[00:13] JUAN: Okay.
+[00:13] JOE: It's too it's too late for the previous buyers,
+[00:13] JUAN: Okay.
+[00:13] JOE: but,
+[00:13] JUAN: Right.
+[00:13] JOE: I think so anyway. I need to double check that we still have that mechanism.
+[00:13] JUAN: Okay.
+[00:13] JOE: But if not, then it's super easy for you to do. So I'll I'll double check that. But, yeah,
+[00:13] JUAN: Okay. Okay.
+[00:13] JOE: check-in first if if you're aware. So the second way is that we can build a camp. The... That first way. So, like, it already passed the window. I think it's something like a month that you have to do it, and then you can no longer do it. But there is another way which is A review request, campaign... Ad campaign. And in that option, you do have to pay for the... Or is is... So it's kind of like the the ad campaigns that we're gonna... That you've been running anyway or that we're gonna talk about.
+[00:14] JUAN: Right.
+[00:14] JOE: But instead of advertising your product, you're advertising the possibility for somebody to give you a review. So rather than contacting them directly through email, when they go back on Amazon,
+[00:14] JUAN: Okay.
+[00:14] JOE: they'll see an advertisement asking them for a review on the product, which,
+[00:14] JUAN: Okay.
+[00:14] JOE: again, is completely up to them.
+[00:14] JUAN: Okay.
+[00:14] JOE: The problem is you have to bid on having that place. Because that customer might also be somebody else's customer,
+[00:14] JUAN: Got it.
+[00:14] JOE: and they're also bidding to
+[00:14] JUAN: Correct.
+[00:14] JOE: appear there. It's really you. It's only been out for about two months now. I've really mixed... Like, there's been mixed success with it. I know one or two people have had success with it, and one or two people have had no response from it. And I've seen reviews being bought for, like, $1, which is actually really good value, for review.
+[00:14] JUAN: Right.
+[00:14] JOE: When you have eight, to get two reviews for... To bring up to 10 to cost $2, like, because it has such an impact on the on the buyer experience. So I would recommend that we do this. We're not gonna bid crazy money,
+[00:15] JUAN: Right.
+[00:15] JOE: but we would bid, like... So I've... Like I said, it's super new, so I've only set it up for a few a few buyers. I'm gonna... I would suggest $2, and see how that goes.
+[00:15] JUAN: Okay.
+[00:15] JOE: Yeah. I mean Like I say, it's nothing that I I can guarantee being successful, but it's... There's absolutely no harm in trying it.
+[00:15] JUAN: Right. Right.
+[00:15] JOE: The other thing is I think what you did is
+[00:15] JUAN: Okay.
+[00:15] JOE: divine reviews. So that's where you send them the product.
+[00:15] JUAN: Write the binder views.
+[00:15] JOE: Yeah. You send them the product. Like, this is a... Well, it's not... I mean, because your product isn't like a a computer or something. So we have some sellers who who are selling, like, mobile phones or computers. So every time they send one, it's costing, like, $500. That's an expensive way to get reviews. But for your product,
+[00:15] JUAN: Right.
+[00:15] JOE: if you are... Like you said, you've done it a few times, maybe it's worth doing one or two more times. You can do it up to 30 times.
+[00:16] JUAN: Oh, okay.
+[00:16] JOE: And then I I... It's just... It's a bit annoying that you said you sent it out to to some people that just took the product and didn't leave a review. I'm not sure what Amazon's policy is on that.
+[00:16] JUAN: Yeah. I sent it to three people, and out of the three, only one only one was able to give me the review.
+[00:16] JOE: Okay.
+[00:16] JUAN: That's why I I was kinda,
+[00:16] JOE: Let yeah.
+[00:16] JUAN: like, concerned. I was like, okay. Let me not do that again.
+[00:16] JOE: No. That's fair.
+[00:16] JUAN: I'm just I'm just throwing product away.
+[00:16] JOE: Yeah. I didn't know that. Yeah.
+[00:16] JUAN: You know?
+[00:16] JOE: Yeah. Yeah. I saw your volume reviews, and I assumed that's... That you've done it. I didn't know that you've done it without getting a response. Okay. Let me check Amazon's policy on that because, it could be that you're, you know, you're therefore eligible to get the the cost of the product back or that they need to, like, follow that up for you, which would be great if you could get the reviews.
+[00:16] JUAN: Right. Okay.
+[00:16] JOE: Yeah. Let me check, because that's new to me, for that happening. But, yeah, so these are the three main ways. I think for the vine I will check-in first to see how how Amazon views that people not replying. For the campaign, then I think we should just set it up. Like I say, you have nothing to lose. If it ends up costing you $4 and you get three or four reviews, then I think that's really good value because that's gonna make your product so much
+[00:17] JUAN: That's worth it.
+[00:17] JOE: more attractive. Like I said, I can't guarantee that's gonna happen, but, like, I think we should give it a go.
+[00:17] JUAN: Okay.
+[00:17] JOE: And then the review requests, again, something for me to check into. Can we Automatically. If we can't, then I'll just let you know the mechanism for doing it. But, like, yeah, these are the the three ways that I suggest. And, otherwise, we just hope the reviews come in because this is something that is gonna gonna
+[00:17] JUAN: Right.
+[00:17] JOE: be helpful. Every review that we get, because you have quite a low number so far, so every review that we get is gonna be helpful.
+[00:17] JUAN: Right.
+[00:17] JOE: Okay. So then speaking of reviews, so the other good thing about reviews is that we can get a steer on what what it's gonna sell. So Within your within your category, 22% of the good reviews are based on the dog enjoying the treat. Right? It's not necessarily based on, like, the health benefit or anything like that, which I'm sure people do care about.
+[00:18] JUAN: Right. Right.
+[00:18] JOE: But what mo... Most people are, kind of... Because I guess it's more obvious as well that the dog enjoys the enjoys the chew or it doesn't like...
+[00:18] JUAN: Right.
+[00:18] JOE: It doesn't cause... Because upset stomachs are one of the complaints as well. So if there's anything that we can do on the product display page to kind of communicate that. I know that you've had at least one of your reviews is released talking positively about the dog enjoying the treat. So I think if we can if
+[00:18] JUAN: Right.
+[00:18] JOE: we can... And this is one of the things which is not so straightforward in terms of the page fixes. I'm gonna tell you the straightforward things. But if there's any way we can source an image that would be of of a dog enjoying the tree, I don't know if you have anything in, like, in your assets already or if it's something that could easily be created. I mean, my Suggestion would be something like, are you are you familiar with Nano Banana?
+[00:19] JUAN: What what is it?
+[00:19] JOE: Nano Banana. It's, it's a tool that that,
+[00:19] JUAN: Yes.
+[00:19] JOE: Google that Google Gemini has created.
+[00:19] JUAN: Okay.
+[00:19] JOE: And I've never used it myself, but I've heard of people getting good results from it.
+[00:19] JUAN: Banana.
+[00:19] JOE: None open on it. Have a look into it and just see if it's something that you can...
+[00:19] JUAN: Okay. Okay.
+[00:19] JOE: That you or that Maria has, like, time to play with. It could it could
+[00:19] JUAN: And then we just create a create a a a a an image of a dog. Enjoying the treat. That's that's what we're looking for.
+[00:19] JOE: You can...
+[00:19] JUAN: Right?
+[00:19] JOE: Exactly. So if you have if you have a dog or, like, you know, people with a dog and you can just take a prick.
+[00:19] JUAN: No. Yeah. Yeah. Yeah. I have... We have...
+[00:19] JOE: Oh, you do?
+[00:19] JUAN: She has two dogs.
+[00:19] JOE: So take a...
+[00:19] JUAN: She has two dogs that we can just we can just give it
+[00:19] JOE: Oh, great.
+[00:19] JUAN: to them and just have a photo or take a video...
+[00:19] JOE: Yeah. It's... With with the with the with the package
+[00:19] JUAN: Take a video of them doing that.
+[00:19] JOE: with the package in shot and them eating the treat, then this could be a really,
+[00:19] JUAN: K?
+[00:19] JOE: yeah, a nice addition to... So, obviously, it would need to be, like, one of the one of the, videos on your listing. It wouldn't mess... Well, I mean, it could necessarily be a video ad. Think for the for the time that you probably have available and the quality that you could get, it would just be something that we can put on the listing. It's like, you know, this kind of emotive video content really works well.
+[00:20] JUAN: And this and this video once I once I get the video done, do I do I go into the into the page and then upload it as as just an extra just an extra photo or video to the actual main page.
+[00:20] JOE: Yeah.
+[00:20] JUAN: Or shoot...
+[00:20] JOE: So where you've where you've already uploaded,
+[00:20] JUAN: Okay.
+[00:20] JOE: I think you've uploaded six... Five or six,
+[00:20] JUAN: Right. I got I got seven right now.
+[00:20] JOE: images.
+[00:20] JUAN: Seven images. Yeah.
+[00:20] JOE: Seven. You you can also upload a video.
+[00:20] JUAN: Mhmm. Okay. Perfect.
+[00:20] JOE: And... Yeah. So you you just do it the same way.
+[00:20] JUAN: How many how many images or videos am I allowed?
+[00:20] JOE: I think you're allowed... So the main image, which you have, and then six other images, which you have, and then two videos.
+[00:20] JUAN: Right. Okay. Okay. So, yeah, I'll work on that.
+[00:21] JOE: So, actually, one of my suggestions... So zero effort video would be you already have a video, I think, which you used for advertising. Give it a try. I haven't I haven't checked the dimensions of that, but see if that... Because that's like Suitable for for your listing as well.
+[00:21] JUAN: Right. Okay.
+[00:21] JOE: So try uploading that as well. If it comes back with an error about size dimensions,
+[00:21] JUAN: Right.
+[00:21] JOE: this is something which which in house we can really quickly... I can just use Claude or something like that,
+[00:21] JUAN: Yeah.
+[00:21] JOE: to to resize it.
+[00:21] JUAN: I'm usually, yeah, I'm usually really good doing doing the videos and stuff like that.
+[00:21] JOE: Yeah.
+[00:21] JUAN: I use I use either cloud or ChatGPT.
+[00:21] JOE: Yeah. I find we've really...
+[00:21] JUAN: And then then just give them the size,
+[00:21] JOE: Yeah.
+[00:21] JUAN: the image, the that I need and all that,
+[00:21] JOE: Yeah.
+[00:21] JUAN: and they'll they'll be able to,
+[00:21] JOE: That's right.
+[00:21] JUAN: like,
+[00:21] JOE: Yeah.
+[00:21] JUAN: convert it and figure it out.
+[00:21] JOE: With really simple things like that, then it's... That's great.
+[00:21] JUAN: Right.
+[00:21] JOE: Right? Yeah.
+[00:21] JUAN: Yeah.
+[00:21] JOE: I think chat GPT in general is better than Claude and stuff like that. But... Yeah.
+[00:21] JUAN: Yeah. Yeah. I mean, that's another another question I was gonna ask you.
+[00:21] JOE: Yeah. That that...
+[00:22] JUAN: I know I know you guys use... You guys don't use GPT. You guys use cloud, right, for the majority of the stuff that you guys do. Should I start paying for the for the upgrade
+[00:22] JOE: Yeah.
+[00:22] JUAN: of the cloud?
+[00:22] JOE: It depends how much you're planning to use it. I think where where you've been using AI primarily for content, like the images and video and
+[00:22] JUAN: Yeah.
+[00:22] JOE: potentially videos, then I think chat GPT is all
+[00:22] JUAN: Right.
+[00:22] JOE: you need.
+[00:22] JUAN: Okay.
+[00:22] JOE: It's actually better than Claude. Claude is much better at,
+[00:22] JUAN: Oh, okay.
+[00:22] JOE: like, analysis. And... Yeah. I guess, like, suggestions based on data.
+[00:22] JUAN: Got it.
+[00:22] JOE: But if you're...
+[00:22] JUAN: Okay. I see.
+[00:22] JOE: So if you are planning to do much of that based on whatever you've... Like,
+[00:22] JUAN: Because I do pay yeah.
+[00:22] JOE: I think you were at the...
+[00:22] JUAN: I pay extra for for ChatGPT.
+[00:22] JOE: Sorry.
+[00:22] JUAN: I pay $20 a month, which it gives you the GPT Pro or whatever. So I don't have I have any don't
+[00:22] JOE: Oh, yeah.
+[00:22] JUAN: have any, you know, like, any any any images that I'm allowed to do. It's it's unlimited. So I can do I can do pretty much whatever I want. But I know that cloud also, it's it's... It could be linked to my Amazon account, and and it'll be able to review numbers and data and stuff like that, which I've never done that.
+[00:23] JOE: That's that's the good...
+[00:23] JUAN: But is that something that you guys recommend?
+[00:23] JOE: Yeah. Well, that's what we do for you anyway. But if you're if you're interested in having that as well, then I would say,
+[00:23] JUAN: No.
+[00:23] JOE: like,
+[00:23] JUAN: No.
+[00:23] JOE: it is really it is really useful.
+[00:23] JUAN: No. I mean, I... If I don't... Right.
+[00:23] JOE: But, I mean,
+[00:23] JUAN: If I don't have to pay it,
+[00:23] JOE: we're gonna be in...
+[00:23] JUAN: I I don't want to.
+[00:23] JOE: Yeah.
+[00:23] JUAN: But if you guys if you
+[00:23] JOE: No. No.
+[00:23] JUAN: guys are already doing it, then then I'm okay with that.
+[00:23] JOE: Exactly. Yeah. And you're gonna get a weekly update,
+[00:23] JUAN: Right.
+[00:23] JOE: basically,
+[00:23] JUAN: Okay.
+[00:23] JOE: with with the information that you would... We'd be able to get through that anyway.
+[00:23] JUAN: Yes. No. That's fine.
+[00:23] JOE: Then Yeah. The the other thing actually is is what you... You'd already, like, we'd already spoken about is is the value the value for money, which you were saying is it is it good to put the 42¢? Like, no. Not necessarily the the 42¢, but, like, this image where I was saying there's, I think it's on, like, four or five of your of your additional images. You have a table of, like, how many chews you should give a dog based on the certain size.
+[00:24] JUAN: Right.
+[00:24] JOE: This is where we can maybe say,
+[00:24] JUAN: Right.
+[00:24] JOE: like, how long is that? I mean, I think... Yeah. We can at least have a look and see. Oh, we'll have a look at that now, actually, or during this call and see how that might look.
+[00:24] JUAN: Yeah. It says it says one soft chew daily for under 35 pounds. Two soft chews daily is between 36 and
+[00:24] JOE: Yeah.
+[00:24] JUAN: sixty five. And over 65, three sub choose daily. So that pretty much gives you that if you're if you're
+[00:24] JOE: Okay.
+[00:24] JUAN: under thirty five, you know, this will last you two months. If you are on...
+[00:24] JOE: Yeah.
+[00:24] JUAN: If you're between 36 and six five pounds, this stuff will last you a month. And if your dog is 65 it'll last you three weeks. Okay.
+[00:24] JOE: Yeah. Yeah. I... I'm I'm wondering if... Because the two months is definitely a good selling point. The three weeks,
+[00:24] JUAN: Right. Three weeks is very...
+[00:24] JOE: it's like... It's it's not bad.
+[00:24] JUAN: Is is almost nothing. Right.
+[00:24] JOE: It's it's not it's not... But it looks bad compared to the two months. So it's kind of like, but then the two months looks good compared to the three weeks. So it's kind of like...
+[00:25] JUAN: Right.
+[00:25] JOE: This is this is one thing to to clear up actually is, you have on one of your images, I think you have a badge that says small to medium sized dogs.
+[00:25] JUAN: Right.
+[00:25] JOE: And then...
+[00:25] JUAN: It says Right.
+[00:25] JOE: But then on the packaging, there is an Alsatian or German Shepherd, which is our class as a big dog.
+[00:25] JUAN: Okay.
+[00:25] JOE: So I think we need to be a bit more consistent.
+[00:25] JUAN: Okay.
+[00:25] JOE: And I would say remove the badge because as well, I think in some of your text, you've got set... Use... It says suitable for all dogs. And the problem with that is that it kinda gives the indication going on with a big dog that it's not gonna be suitable.
+[00:25] JUAN: Right. K. So when you say remove the badge, which one do I remove?
+[00:25] JOE: Is it on image two?
+[00:25] JUAN: Image two where you have the German shepherd in the back.
+[00:25] JOE: I'm just gonna take a look. Okay. My Amazon has frozen. I will follow-up with these notes,
+[00:26] JUAN: Okay.
+[00:26] JOE: and I'll I'll say what what image that is that I'm
+[00:26] JUAN: Yeah. Let me know.
+[00:26] JOE: referring to. Yeah. I I think this is something which isn't super urgent, but it's definitely something which will...
+[00:26] JUAN: Right.
+[00:26] JOE: Yeah. It does have a bearing on.
+[00:26] JUAN: Yeah. It's it's it's it's it's... There's a lot of inconsistent you know, that I that I noticed that,
+[00:26] JOE: Yeah.
+[00:26] JUAN: you know, that we created sometimes, and I did not pay attention to that. And once I realized I had a post them, and and I figured,
+[00:26] JOE: Yeah.
+[00:26] JUAN: I... You know, I've... I'm able to see the difference, so I'm sure everybody else is able to see them too.
+[00:26] JOE: Yeah. I think anything...
+[00:26] JUAN: But those are little things that that we have to be tweaking.
+[00:26] JOE: I think I think having it all encompassing is is more effective than than specifying. Okay. For small dogs, for medium dogs, for big dogs, more like for all dogs is actually gonna be the most useful,
+[00:27] JUAN: Right.
+[00:27] JOE: I would say.
+[00:27] JUAN: Okay. Okay.
+[00:27] JOE: But... Yeah. But on the other hand, like, specialize... Saying specialist... Specialized for small to medium dogs can be attractive for some. So like I say, I think it should change and have it consistent, but it's not like a mad rush. But for sure it's... And I'll I'll follow-up with which which image I'm referring to.
+[00:27] JUAN: Yeah. Let me know let me know which one,
+[00:27] JOE: And any tech... Any text within...
+[00:27] JUAN: and then right.
+[00:27] JOE: Yeah, and and any text within the listing as well that I noticed is kind of inconsistent. I'll let you know. Yeah. Sorry. I can't, my Yeah. Internet's being a bit slow at the moment.
+[00:27] JUAN: No. No. No. That's fine. That's fine. I... I'll I'll wait for the for for the email back or the text back on this call.
+[00:27] JOE: Yeah.
+[00:27] JUAN: And then I'll just go over it,
+[00:27] JOE: Cool. Okay.
+[00:27] JUAN: you know, because I'm I'm waiting to do that. Same thing with with Marissa. I'm traveling to Miami tomorrow, and I wanna be there for about ten days.
+[00:27] JOE: Right.
+[00:27] JUAN: So once I get your your report and all that, then I'll just go over it with her. And then between me and her,
+[00:27] JOE: Okay.
+[00:27] JUAN: we'll start tackling all the things that we need to do.
+[00:27] JOE: Okay. Great. So you're traveling tomorrow, so I'll make sure that I have it, with you tomorrow, like, tomorrow morning UK time so you'll have it when when you wake up tomorrow.
+[00:28] JUAN: Yeah. Yeah. Yeah.
+[00:28] JOE: Okay. Great.
+[00:28] JUAN: That's Fine. Sounds Good. You're In The UK? I thought you were here in The States.
+[00:28] JOE: Yeah. Yeah. No. No. I'm in, in Manchester, in England.
+[00:28] JUAN: Okay. Okay.
+[00:28] JOE: Yeah. Yeah. Actually, like, it's, it's it's only 06:00PM here now, but,
+[00:28] JUAN: Yeah.
+[00:28] JOE: but then after this,
+[00:28] JUAN: I didn't know that.
+[00:28] JOE: like,
+[00:28] JUAN: That's why I kept that... I... I've... I kept telling you about my schedule is not listed at this time or that time,
+[00:28] JOE: I... Yeah. Yeah.
+[00:28] JUAN: but I I didn't know that that that it was that
+[00:28] JOE: No. There there... There's no there's no problem.
+[00:28] JUAN: much time difference.
+[00:28] JOE: Like, the times... Yeah. It's, like, for you at 11:30.
+[00:28] JUAN: Okay?
+[00:28] JOE: 06:00 is absolutely fine for me. But then after this, I would probably wait until tomorrow morning to send
+[00:28] JUAN: Okay.
+[00:28] JOE: the the,
+[00:28] JUAN: Right.
+[00:28] JOE: the summary.
+[00:28] JUAN: Okay.
+[00:28] JOE: If that... If that's okay.
+[00:28] JUAN: No. No. No. That's fine.
+[00:28] JOE: If you need it more Is totally fine,
+[00:28] JUAN: That's fine. Yes. That's perfectly okay.
+[00:28] JOE: but just to let you know.
+[00:28] JUAN: No. No. No. That's perfectly okay. I mean, knowing knowing that that time difference, you know, I... I'm I'm able to play around with that now. So, yeah, we're good.
+[00:28] JOE: Cool. Alright. So, yeah, so based on what these buyers... What we know the buyers say for reviews, that's gonna... I I mean, we've already spoken about it, but it guides what my suggestions are for the way that the the display page can be improved. So, yeah, that's what we talk about. I mean, we just have, but we can go through it more, yeah, more specifically now. So for example, well, actually, something that I can just... In the up I have this new suggestion for a title, which just incorporates some more popular terms.
+[00:29] JUAN: Okay.
+[00:29] JOE: So I was actually a little bit hesitant about saying let's include supplement because I don't know if you wanna tag... You wanna position it more as, like, a healthy treat rather than a supplement because supplement gives the
+[00:29] JUAN: K. Okay.
+[00:29] JOE: gives the impression of it being something like that... Kind of like a medicine. But,
+[00:29] JUAN: Medicine.
+[00:29] JOE: but I don't...
+[00:29] JUAN: Okay.
+[00:29] JOE: Yeah. So so let me know. What do you think about including a supplement? Because this is a very highly searched term for this kind of thing. Because it is essentially a health chew.
+[00:29] JUAN: Right.
+[00:29] JOE: Right? People are buying it for their for their pets if they think they need to...
+[00:30] JUAN: Right. And and based on the other on the other the competition and stuff like that, a supplement part of their description as well or not?
+[00:30] JOE: Yeah. Yeah. So, like, for example, supplement is,
+[00:30] JUAN: It is.
+[00:30] JOE: like, four of the five biggest joint searches, and 57 of of the 71 competitors that we've looked at are including in the title. So, yeah, I would say I would say for sure,
+[00:30] JUAN: Right.
+[00:30] JOE: it's worth Adjusting your title.
+[00:30] JUAN: Yeah. I will I will I will right.
+[00:30] JOE: Again, this is just a copy and paste. It takes no time. I think it's gonna improve your your natural visibility,
+[00:30] JUAN: Okay.
+[00:30] JOE: like your,
+[00:30] JUAN: Got it.
+[00:30] JOE: organic visibility.
+[00:30] JUAN: So that's one of that's one of the things that I need to fix, this part right there. Okay.
+[00:30] JOE: Yeah. And then we'll come on
+[00:30] JUAN: Yeah. That's fine.
+[00:30] JOE: to in a in a slide in a bit. So in your, a plus content and in some of your images, you have some some taglines, which if they're, like, can be verified, then maybe they can be, like, made more prominent. So for example, I think there's a,
+[00:31] JUAN: Okay.
+[00:31] JOE: like, vet. Or something like that. We'll we'll we'll see them in a second. But, yeah, for sure, if, nothing you need to do with the with the product display page now, but if... Once we follow-up and with those and I, like, list out those terms, if you could just verify to me, like, oh, yeah. You know, we can definitely put something, like, verified in the title or something like that. Then, yeah, I think...
+[00:31] JUAN: So depending on... I will have to call the manufacturer and make sure that if if there's any type
+[00:31] JOE: Okay. Yeah. Yeah. Fine. Yeah.
+[00:31] JUAN: of any type of,
+[00:31] JOE: Any kind of,
+[00:31] JUAN: yeah, any type of verification from a vet
+[00:31] JOE: like, unique...
+[00:31] JUAN: or or or...
+[00:31] JOE: Those those claims can help it position us,
+[00:31] JUAN: Okay. Yeah.
+[00:31] JOE: like, the premium product, which we're which we're positioning as.
+[00:31] JUAN: Okay.
+[00:31] JOE: And... Okay. Yeah. So this is... Yeah. Is it is it is image two where we have this, smaller medium badge, but I get like... Do you have do you have it up at the moment, your display page? Can you see image two and see that there's a badge on there that's a small and medium?
+[00:32] JUAN: Image two. Yeah. It says made for small and medium dumps.
+[00:32] JOE: Okay.
+[00:32] JUAN: Uh-huh.
+[00:32] JOE: Yeah. So this can be... This should be removed,
+[00:32] JUAN: Confusing.
+[00:32] JOE: I think. Yeah.
+[00:32] Speaker 1: Okay.
+[00:32] JOE: Then... Yeah. So as I said, like, if we can develop a video of a of a dog eating the the product, like, and being happy, then I think this this can be useful as well. And then, yeah, I think we might have already spoken about actually in your a plus content. There's a there's a image of the tub, which is AI generated, and it looks a bit different to this one.
+[00:32] JUAN: Right. On the same on the same image
+[00:32] JOE: That...
+[00:32] JUAN: on on number two.
+[00:32] JOE: No. I think... Or that if you scroll down to your a plus content at the bottom of the page.
+[00:32] JUAN: Oh, yeah. Okay. The a plus contact.
+[00:32] JOE: So it is actually less...
+[00:32] JUAN: Okay. Hold on. Yeah. I see it.
+[00:32] JOE: It's less pressing because it's...
+[00:32] JUAN: It's all green.
+[00:32] JOE: Yeah. And it's less pressing because it's not one of the main images, and far fewer people look at the a plus content than they do the main images. But if there's... If it... And this is something to fix if it's easy and straightforward. If it's gonna take a lot of time,
+[00:33] JUAN: Okay.
+[00:33] JOE: then I think it's less... It's lower priority. But Just something that I picked up on.
+[00:33] JUAN: Should be able, yeah, I should be able to do that too. It didn't take me that long to to get this done.
+[00:33] JOE: If if you did it with chat GPT and you can just say, like, hey, chat GPT. I noticed that you, you made the image.
+[00:33] JUAN: Yeah.
+[00:33] JOE: You know, you you messed up then.
+[00:33] JUAN: Yeah. Yeah.
+[00:33] JOE: Because AI can easily do that. Right? Like, it just, like, overlooks certain things, and if you just flag it, then it's... It can fix it.
+[00:33] JUAN: Right.
+[00:33] JOE: Again,
+[00:33] JUAN: K.
+[00:33] JOE: there are one or two typos, really small, but, like, there's, a word that has... That's missing a d. I think there's a term that says, H c l. This should be h c I. I'll follow-up with the... Like, they're in the bullet points, and I'll follow-up after this call. Again, like, most people are not noticing, but it's just like, you know,
+[00:33] Speaker 1: Right.
+[00:33] JOE: if it... If it's a one second fix, then why not?
+[00:34] JUAN: Yeah. Yeah. Mhmm. Okay.
+[00:34] JOE: Then are you familiar with, brand story? Like, this is, a content. A piece of content that you can add to your listing,
+[00:34] JUAN: No.
+[00:34] JOE: called the brand story.
+[00:34] JUAN: No.
+[00:34] JOE: It's kind of like the a plus content, but it gives a bit more depth about, like, the history of the brand. And some people find it useful, or some people find it engaging, which, again, I would just have a look. So, again, this is something where better for you to first have a look and see what's required because it can be that you have all of the content, all of the assets already. But if So,
+[00:34] JUAN: Okay.
+[00:34] JOE: yeah, where where you find the a plus content on Seller Central, you also find brand story.
+[00:34] JUAN: Brad story. Okay.
+[00:34] JOE: And, yeah, like I say, if there's if there's any content you have to hand that you could just add to it, then it can be like a a thirty minute job, and enhance your listing.
+[00:35] Speaker 1: Okay.
+[00:35] JUAN: Okay.
+[00:35] JOE: Okay. So, yeah, I think as we went through them, the priority got... So, again, brand story is not high priority because I think the... Some people can spend some time on it. And I think the The payoff compared to the investment is not as high as, like, these really simple ones. Right? Like, like,
+[00:35] JUAN: Right.
+[00:35] JOE: a strong... Like, you know, there are a bit more consistency in the listing, like verifying certain claims, a dog enjoying the treat. These are these are gonna have a bigger payoff because they're in, like, the the higher up the page. But,
+[00:35] JUAN: Right.
+[00:35] JOE: yeah, everything's worth bearing in mind if and when you get time because everything that improves the listing will, on the one hand Improves the customer experience and makes them more likely to convert. On the other hand, it's a bit more mysterious, but Amazon rewards, like, well well crafted listings. So, like, we don't know exactly how much Amazon's gonna pay attention to typos, but, like like I say, if it takes two seconds, then why not just do it anyway?
+[00:36] Speaker 1: Alright.
+[00:36] JUAN: Okay.
+[00:36] JOE: Okay. Cool. Yeah. Actually, so we we were already just went through all this stuff. And this stuff. So, yeah, this this is kind of just reiterating this. So the reason for a lot of these recommendations is is the positioning. Like, the reason for if we have verified claims
+[00:36] Speaker 1: Right.
+[00:36] JOE: and if we can verify, you know, if we can show something of a dog enjoying the tree is verifying this potential USP that we have or or honing in on these things that customers really appreciate, which possibly the budget tubs, which are selling for 10¢ apiece, can't make any claims on, because maybe they have no reviews. The the dog's enjoying the trees, or maybe they have no claims that they can make about how it's produced. Woofers, desuquin, these other higher priced products, maybe they can, and anything that we can do. And so this... I don't know. Can you see my mouse? Like, here, these are these are the things that have been pulled
+[00:37] JUAN: Yeah. Mhmm.
+[00:37] JOE: out from the a plus content and from the images that if we can verify, great. Like like I say, we can lead with them. So that formulated with One.
+[00:37] JUAN: Fine.
+[00:37] JOE: I think science backed was one. There's definitely a claim about real chicken. So, again, if we can incorporate that. Clinically tested but recommended again. Gentle on the stomach. That's harder to then visualize, gentler on the stomach, but it's definitely something that customers have said is more... It's more like a negative for some of your competitors than when when it's not...
+[00:37] JUAN: K.
+[00:37] JOE: When it's disagreed. And I know that on your listing Actually have a note about, if your dog suffers from an upset stomach in general,
+[00:38] JUAN: Right.
+[00:38] JOE: then consult with that.
+[00:38] JUAN: Right.
+[00:38] JOE: So it's clearly something that,
+[00:38] JUAN: And so with the Right.
+[00:38] JOE: like, there is a consideration for your for your customers. So if there's anything that you can show, I I was struggling a bit to think of how you could show that, but I think images of of dogs enjoying the the treat ticks that box as well.
+[00:38] JUAN: The tree. Mhmm. Okay.
+[00:38] JOE: Then I saw... I think it was just in your assets, actually. I'm not sure it's something that's being displayed on on the site now. It's made in The USA.
+[00:38] JUAN: No. It's not, but I know I saw something in one of the images I think it had that.
+[00:38] JOE: Yeah.
+[00:38] JUAN: I think we... I don't know if they still have it or... Yeah. I remember I remember seeing it somewhere. But,
+[00:38] JOE: Yeah.
+[00:38] JUAN: no,
+[00:38] JOE: I I I...
+[00:38] JUAN: it's not. It's definitely not.
+[00:38] JOE: Okay.
+[00:38] JUAN: Uh-huh.
+[00:38] JOE: So, yeah, for sure. Yep. We can't say if it's not. Okay. Yeah. I just saw it on one of your images and wanted to check,
+[00:38] JUAN: Yeah.
+[00:38] JOE: but that's fine.
+[00:38] JUAN: Yeah. Because I was trying to look for that image, and I can't find it. But I know I know there was somewhere that it that it said that.
+[00:38] JOE: So I saw it on your... If you go to your ads section, then, like... So if you're on Seller Central, then you go to ads. I think it's, like, brand.
+[00:39] Speaker 1: Okay.
+[00:39] JOE: I think it's, like, branding. On the left hand side, there's a drop down that's, like brands or branding, and then there's brand assets. And in your brand assets, you have that image,
+[00:39] JUAN: It says it there.
+[00:39] JOE: which I guess is because you you used it previously.
+[00:39] JUAN: Okay.
+[00:39] JOE: But if it's not, then then obviously you can't make the claim. I just wondered.
+[00:39] JUAN: Yeah. I don't I don't see it on the actual on the actual page. I don't know if it's still sitting there on the seller central, but I don't see it on on any of the photos that I have right now.
+[00:39] JOE: No. It... It's not on the listing, which is fine because it would... Wouldn't be allowed if it was.
+[00:39] JUAN: Oh, okay. Okay.
+[00:39] JOE: Okay. Cool.
+[00:39] JUAN: Yeah. I remember... I I think we were seeing it, and I remember removing it.
+[00:39] JOE: Cool. And then... Yeah. So, actually, you mentioned this before. We are already doing this image test. It's not hugely different. Like, it's just a slightly different perspective. And I think having the... Especially when we were talking about value, having the tub open and the tree is kind of spilling out the top, it gives this impression of abundance. So, yeah, I think we we see how this goes. It's been Live since... Okay. Just four days now. The first check-in will be in two weeks' time. We'll just see if there's been any uplift. We'll leave it there for eight weeks, unless we see, like, any negative impact, which I don't think we will. But, otherwise, we we give it eight weeks, and we do a comparison. The thing is it will be a bit of an unfair test because if we start the advertising now as well, then it's gonna get more visibility. So I guess The most
+[00:40] Speaker 1: Right.
+[00:40] JOE: interesting thing will be to see if it improves the click through rate. But, yeah, we'll we'll keep an eye on it,
+[00:40] JUAN: Right.
+[00:40] JOE: obviously. It's one of the main things that that we test alongside the advertising. And then,
+[00:40] JUAN: Okay.
+[00:40] JOE: yeah, after that, I think we can come up with other ways that that might be, effective in improving, click through rate. But, yeah, for now, this runs. Okay. So the PPC audit. So, key insights. I mean, there's... This is really just quite descriptive, in that you you were running ads for $85, but only converted one. What did convert was the video ad. So I think this is something that we should continue. I think it dropped off over the last month or two. A lot of the targets were paused, which is fine because I guess it's like you just wanted to... Because even though it got one conversion, it's still not particularly good value. Right? So the spend was 43. Dollars on one conversion.
+[00:41] JUAN: Right.
+[00:41] JOE: So I understand why it was slowed down,
+[00:41] JUAN: Right.
+[00:41] JOE: but I think with the insights that we have on keywords and targeting, then we we we definitely get that going again because video ads can be a lot more engaging. Some... And in some markets, they can be more expensive. In your category, it's actually proved to be more cost effective. So that's good to know. Your main search bids, again, like, I know that it it can be like A bit, daunting to... When when you see sometimes what Amazon is suggesting as a bid, and you're not sure if if,
+[00:42] JUAN: Yes.
+[00:42] JOE: you know, okay. But if I if I then get 10 clicks and none of them convert, then that's, like, $70. But the pro... We we have to be,
+[00:42] JUAN: Right?
+[00:42] JOE: like, we have to be bold, because otherwise, we we can wait too long.
+[00:42] Speaker 1: Right.
+[00:42] JOE: Never get... Well, for a,
+[00:42] JUAN: Right.
+[00:42] JOE: never get the the impressions. And b, when we do get the impressions, they can they can appear really low down, like, page five. So then even if they get the click,
+[00:42] Speaker 1: Right.
+[00:42] JOE: people are always in a reluctant mindset. So... Yeah. This was... Like, it wasn't for for lack of budget, it seems. It was it was more like the bids. And we don't have to go, like, big with every bid. So like I've I've shown here,
+[00:42] Speaker 1: Right.
+[00:42] JOE: $7.95 is the suggested bid. That doesn't mean that we go in at $7.95. It's just like We we need to approach closer to that,
+[00:42] JUAN: Right.
+[00:43] JOE: and we look at and we look at targets where
+[00:43] JUAN: Closer. Right.
+[00:43] JOE: we don't have to pay that much, where we can still get visibility, but it's not necessarily gonna be on the most popular keyword. But it's not gonna cost that much. And, again, that's why I think you're utilizing the video ads, which had a lower cost per click, a lower suggested bid. So you can see there's the exact match, which has suggested bid of 7 to $11. And the video ad of just $1. So it's... Yeah. Definitely definitely something to to run alongside the other advertising.
+[00:43] JUAN: Yeah.
+[00:43] JOE: And you already have the video. So if you're fine for us still to use that, then we still use that.
+[00:43] JUAN: Yeah. That's fine.
+[00:43] JOE: I mean, it looks good from my perspective.
+[00:43] JUAN: Uh-huh. That's fine.
+[00:43] JOE: So... Yeah.
+[00:43] JUAN: Yeah.
+[00:43] JOE: Okay. Great. And then... Yeah. So, like, what I suggested before, running on other other competitors' pages can be a really effective way to get the visibility without having to pay so much for Click, especially if we run on pages where we
+[00:44] Speaker 1: Okay.
+[00:44] JOE: are priced better. And if we're if we're positioned in the same way Roam
+[00:44] Speaker 1: Right.
+[00:44] JOE: the premium perspective, but we have a slightly lower price, then it's even better if we can run on our competitors' pages. Yeah. So these are my main suggestions for how we go ahead with the advertising.
+[00:44] JUAN: Okay. Right. Yep.
+[00:44] JOE: So... Yeah. So an overview of what's changing. So, yeah, like I said, these 1 to $2 bids, like, they're rarely seen. So we just... There's There's no real bones about it.
+[00:44] Speaker 1: Right.
+[00:44] JOE: We just have to bid a bit more boldly, at least for some of the searches. Yeah. We in... Increased the budget slightly. So, like, this is what we agreed, $1,500 a month. As long as you are still happy with that, then that's what we go with. And, yeah,
+[00:44] JUAN: Right.
+[00:44] JOE: rather than just going on these general
+[00:44] JUAN: Yeah.
+[00:44] JOE: very broad searches, we go quite specific with a lower search volume, but also requiring a lower bid. Yeah. And the rival pages and using video. So these are the main suggestions.
+[00:45] JUAN: So as far as the 1,500, this is this is this is just the number that we we might get to 1,500. We might not. It it all depends,
+[00:45] JOE: Absolutely.
+[00:45] JUAN: or or we are gonna get to the 1,500.
+[00:45] JOE: Yeah. Yeah. Exactly. No. Yeah. It's it's a top it's a, like, top end budget. So if we can...
+[00:45] JUAN: Got it. Okay.
+[00:45] JOE: I mean,
+[00:45] JUAN: That's fine.
+[00:45] JOE: the... What could be the problem is that we struggle to spend it because maybe even... Because we won't... We don't wanna be too aggressive bidding. We need... Like,
+[00:45] JUAN: Right.
+[00:45] JOE: we don't wanna overbid.
+[00:45] JUAN: Right.
+[00:45] JOE: But then weighing too cautious means that maybe we don't get anywhere near the 1,500. So we do it like a a gradual approach where we start with quite conservative cautious bids, and we gradually increase them if and when we need to. Because, yeah, like, a lot of the time,
+[00:45] JUAN: Yeah. That's fine.
+[00:45] JOE: you don't know exactly what is necessary until you've been running for a week. So, again, like, I think this is important to bear in mind in the first two weeks
+[00:45] Speaker 1: Right.
+[00:45] JOE: or a month. It can go one way or the other. It can be that it's a real testing period where maybe we're bidding
+[00:46] Speaker 1: Right.
+[00:46] JOE: too low, so we're not getting the impressions that we're expecting. Maybe we're bidding too high, like we've spoken about before,
+[00:46] JUAN: Sorry. Mhmm.
+[00:46] JOE: where, like, you know, you're paying more for ads than you would like to once you have a good level of ranking and visibility and product and sales history. And then, yeah, like I say, it can be one way or the other. You're overspending or you're underspending, but you're not delivering. But, yeah, 1,500 is not like a definite.
+[00:46] JUAN: And then once we have a better idea, right. Once we have a better idea, like you just said right now, and and, you know, then then we can we can always adjust that. And now that we have a better ranking,
+[00:46] JOE: Oh, yeah. Of course.
+[00:46] JUAN: better better better better better everything else, We don't have to be spending that much money anymore. Is that how it usually works?
+[00:46] JOE: Yeah. Well, it's, it's then your call as to whether you wanna keep the budget there and push further than what we were the month before,
+[00:46] JUAN: No.
+[00:46] JOE: or if you Yeah.
+[00:46] JUAN: No. No. I mean, I'm just I'm just trying to figure out, like, you know, how does it usually work, like, once. Once I'm once I'm I'm better ranked and once I have more reviews and once I have,
+[00:47] JOE: Yeah.
+[00:47] JUAN: you know, there's... Is there still a need to be spending lot of money on the advertising or now that you're known you don't have to spend that much or or you still need to because
+[00:47] JOE: Well...
+[00:47] JUAN: you need to stay relevant.
+[00:47] JOE: Yeah. Well, I would say you you need to stay relevant, but then also in different markets, there's this point of diminishing returns
+[00:47] JUAN: Okay.
+[00:47] JOE: where in some markets, spending that much... I mean, generally, it's it's higher than that. But in some markets spending a certain amount, you're kind of... You're not getting any more benefit for what you're spending.
+[00:47] JUAN: Right.
+[00:47] JOE: So maybe you are spending 1,500 and you push it up to 2,000,
+[00:47] JUAN: K.
+[00:47] JOE: but it turns out at 1,700, you're already at, like, the peak. Efficiency.
+[00:47] JUAN: Right.
+[00:47] JOE: And so 18,
+[00:47] JUAN: Okay.
+[00:47] JOE: 19, 2,000, you're at, like, a much lower efficiency. So the point is gradually increasing and trying to find that point of
+[00:47] JUAN: Right.
+[00:47] JOE: diminishing returns. Yeah. I don't think we will hit that point
+[00:47] JUAN: Okay.
+[00:47] JOE: of diminishing returns with that budget. Yeah. I I would say better to to keep spending it, a, to maintain visibility,
+[00:48] JUAN: Right. Okay.
+[00:48] JOE: but then, b, to capitalize on the on the strong momentum.
+[00:48] JUAN: No. No. That's fine. I was just just a question because because I know, like, for example, Wolf was Wifo's, you know, they bombard you with everything. So I know that they're spending a lot of money on
+[00:48] JOE: Yeah. Right.
+[00:48] Speaker 1: that.
+[00:48] JUAN: So every time I walk... Every time I Google or search something, you know, the first thing that comes up is them as far as the product is concerned.
+[00:48] JOE: Yeah.
+[00:48] JUAN: You know? So then you go... You play a game on on your phone. They advertise on that game as well.
+[00:48] JOE: Well... Yeah.
+[00:48] JUAN: So they're advertising everywhere, not just Amazon. They're advertising everywhere.
+[00:48] JOE: Yeah.
+[00:48] JUAN: So that's why they're so big.
+[00:48] JOE: I would I would...
+[00:48] JUAN: I'm I'm sure.
+[00:48] JOE: Yeah. And I would say that they they won't have reached this point of diminishing returns. Like, it feels like maybe they're overdoing it. But, like, even if they're... And I don't know the market inside out, and, obviously, you have a better idea of it. I don't know if that's, like, on people's mind before they even see their product. If, like, when they're thinking about dog supplements or dog health supplements,
+[00:48] JUAN: Right.
+[00:49] JOE: if people are already thinking of woofers. And if they are, then then probably wufers are overspending. But I would say that probably they've not already got them in mind, but then when they see them, then they're probably more likely to convert. So I would say even with this aggressive spending that they're doing, they're probably still getting a good payback on it, you know, compared to not using it.
+[00:49] JUAN: Right. Right. Right. Right. Okay. No. That's fine.
+[00:49] JOE: Okay. So the product life cycle, we went through this briefly before. We're at the launch phase, even though you haven't just launched. But, I mean, in terms of The strategy that we're employing, this is... Would be, like, into a launch where we need to establish... I won't go spend much time on this because we already did. But, I mean, as you're already aware of and that you've kind of reiterated a few times for this point where we need to establish then optimize... Well, we're we're at the phase where we're we're trying to build the ranking. Right? And we're trying to build a sales history. So, yeah, we we accept that the first month at least is is not going to be as profitable as the second and hopefully the third. Yeah. Okay. So just going into a bit more detail. I think you'll have these slides. This is this is kind of a copy of the... Of what we did in the first, in our first call. So I think it's no need to to go too deeply into this. But the campaign outline that I'm suggesting... So, yeah, this very bottom search term, which gets 28,000 a month, which is huge, also has the highest bid price or amongst the highest bid prices. So I think We don't necessarily go aggressively on that. There is... We have dog joint chews in here, which actually has a higher bid price, but it has a much lower search volume. And it's gonna be in with all these other search terms in a ranking campaign where we push for ranking on these keywords because they're much less competitive than something like joint supplement for dogs. And that's where we can build a ranking history and where we can build build sales volume. And like you said Establish ourselves in the market before we start going for the more expensive terms, which should be then cheaper to win on once we have some kind of established position. So this is our ranking campaign. Takes up only 20% of the budget. Another 30% of the budget is going into research. So based on the research that I've done,
+[00:51] JUAN: Okay.
+[00:51] JOE: through the data that exists and what we can get from Amazon and what we can get from Helium ten, these search terms make a lot of sense. But there are search terms which will be very profitable that we can't possibly already know about. We have to test the waters, and this is where a lot of the the economies of scale will come in later. We we have to spend money to look for the search terms,
+[00:51] JUAN: Right.
+[00:51] JOE: which are going to be... Which are going to convert. And, unfortunately, when we're doing that, we find a lot of search terms that don't convert, but then we also find search terms that do. And then as we continue, we weed out those search terms. And convert, and we focus all of our budget on those that do. We can't afford to spend all of our money on that. That's why we split it in the way that I've showed you here. Ranking, where we have a lot more confidence in them converting, get some of the money. Research gets some of the money. Competitor pages, I would say, falls under the the remit of the kind of targets where we can expect to return, where we're not having to do too much research. But they're gonna be less viewed. They're gonna get less visibility. Are they gonna get less clicks, than than our ranking keywords and our research, keywords? Then they're they're also getting a third of the budget. Then 20% of the budget is going to the video and ad, video ad and brand. So this is a continuation of the the more effective campaign, which you were already running, which lost a lot of spend in the last couple of months, but I'm saying... But I'm suggesting that we add more keywords to it. We build up its... We'll we'll build up its budget again. We build up build up its visibility. And this one in particular, it's only getting 20% of the budget even though it has a more effective click through rate and a more effective conversion than the other targets, it's gonna be... It's gonna gain less visibility. There's gonna be less opportunities for it to run. That's why it only it only needs 20% of the budget because I don't think it will be able to spend any more than that. It would be great if it did. Give it 50% of the budget. But I think if we did that, we would just end up not spending,
+[00:53] JUAN: Right.
+[00:53] JOE: not doing any research, not giving ourselves a chance to convert. But, yeah, hopefully, it can still be as effective as it was before. But I think this is a really nice mixture of of the different types of campaigns. Nothing's getting anywhere more than 50% of the budget. Two of the campaigns are getting 30, two are getting 20. It's like it's a nice even way to do research. To go for to go for targets, which whilst being more expensive, we have some faith that they convert. And, well, the video ad and brand, we have faith that it converts. Just, unfortunately, don't think that there's gonna be that much demand for it. And then, yeah, competitor pages as well. I think, again, this this also falls into the category where... Well, if if we can entice people to click, then I think they convert really well. Problem is enticing people to click because that advertising spot is... Even though it's very useful, it's not as visible as appearing on search. I don't know how much you shop on Amazon yourself, but you probably know if you do shop on Amazon that you're not really clicking the competitor ads that much. So I don't know if you see on on competitors' product pages, you get the advertisement down in the bottom right hand corner. And you're very rarely clicking that,
+[00:54] JUAN: Yeah. I see it.
+[00:54] JOE: I would think. But if you are clicking it, then you're doing it because it's offering a better price or a different USP. So they convert pretty well. They just don't get a very good click. Okay. And so this is the projection that we spoke about. So I think we spoke about... And it's it's quite conservative. I know that we spoke about before having a target of, like, a 150 units by month three, which, we said was just kind of like a number picked out of the air. It's possible. I'm not saying, like, this 110 units is the guarantee compared to a 150. It can be a 150, but then we can't... Also can't guarantee a 110. This is a projection based on the market size. So as I spoke about, this is why I would produce something based on the market size, based on a fairly... Being a fairly new product in it. I'm not having much sales history and ranking yet. What we're prepared to spend and how much advertising generally costs. And then, yeah, the the number of competitors in the market.
+[00:56] JUAN: Thanks.
+[00:56] JOE: This is a a broad prediction... Projection of what we can hope to achieve in one to three months. I think that we definitely need to make these suggested changes, and those suggested changes could have a better effect than I necessarily expect them to. But, yeah, this is this is, I think, something quite realistic. But but, yeah, I mean, conservative as well. So, yeah, it can definitely go above this.
+[00:56] JUAN: Right.
+[00:56] Speaker 1: Okay.
+[00:56] JOE: So, yeah, month month one, 35. Month two, 65. Month three, a 110. And it gets more... So you can see, like, this question you're asking about. The average cost per click drops by 50 p then by another 25 p month on month. The clicks that we we can expect for the same amount of spend goes from 600 to $7.50. So, yeah, it... I guess, as a straight answer to your question, that is what we expect is that every Every... Well, as time passes, the money that we spend goes further.
+[00:57] JUAN: Right.
+[00:57] JOE: And, yeah, the the percentage of clicks that buy. Again, it's it's a market average. It's not like a set in stone what's definitely going to happen. But as time goes by from 5% to 7% to 9%, Yeah. Starting off with a loss, then gradually closing that gap. Month three. I mean, on this conservative basis, we still make a loss. But it's a small loss. And then, obviously, keeping on from four, five, six, we expect that to then go the other way.
+[00:57] JUAN: Right. Okay. I see.
+[00:57] JOE: Okay. So, yeah, so the risks and the fixes. So, yeah, it's kind of a lot of reiteration of what I've already been over. But, yeah, we We are quite pricey compared to some of the competitors. And as I've said, like, to the lower priced competitors, the, like, you would say, the budget ones, where they have a big tub of, like, 250 Jews. And so, yeah, as I've already said, like, I'm just kind of driving at home, really, that we we go for this premium positioning. Again, reviews, yes. Like, we know we have these options to to improve on reviews. Vine, I'm gonna look into and check if we can actually get those. Those other, potential candidates followed up with or something. Because, yeah, I guess, like, it makes you very reluctant to keep doing that. If, if you can't know whether or not who you're sending the product out to is going to give you a review, then you don't really wanna be doing that. But if we if we knew that Amazon holds them to that, would that be something you'd consider doing again?
+[00:58] JUAN: Yeah. Yeah. Yeah. That's fine.
+[00:58] JOE: And and it's fine. If not, I just... Just so I know. Just something to bear in mind, but I'll check into it anyway.
+[00:59] JUAN: Right.
+[00:59] JOE: But then, yeah, the reviewed requests, that's for free. That's something that can happen on future,
+[00:59] Speaker 1: Right.
+[00:59] JOE: future future orders, and then the campaign that I suggested. Yeah. I'm gonna set that up, so hopefully that can be effective.
+[00:59] Speaker 1: Okay.
+[00:59] JOE: Okay. Yeah. And then as I said, like, this... Even these these expensive clicks, much more expensive than you've been. Bidding before. They're kind of, they're a necessary evil, but we do our best to to
+[00:59] Speaker 1: Right.
+[00:59] JOE: go for targets like the long tail searches. So the more the more unique keywords, rival pages, using the video ads, to bring these these cost per click down. Yeah. So these are the main the main ways that we're gonna try and make it as efficient as possible. And so, yeah, our action plan. Yeah. In terms of how you can help, or this week within the next Ten days, I think I'm good. Well, I mean, tomorrow morning, I follow-up with the summary of what we've spoken about, what the recommendations are. And if you could just verify, there'll be this list of, like, of these things that I picked out from the listing But, like, if they can be verified as a... As something we can put into the title, then great. I think previously as well, we spoke about the unit cost. You've actually already sent me the shipping cost per unit. It's, like, 20¢, isn't it?
+[01:00] JUAN: Yeah. I have 20.
+[01:00] JOE: Yeah. Then I think a lead time... So... Yeah. Because you send these in FBA. And I think we actually already discussed. You said when you make an order,
+[01:00] Speaker 1: Yep.
+[01:00] JOE: it takes, like,
+[01:00] JUAN: It takes about twenty five days...
+[01:00] JOE: twenty five days.
+[01:00] JUAN: Between twenty and twenty five days for me to get it here.
+[01:00] JOE: If you could get, like, a a definite, just so it's something we can put into a into a spreadsheet so that I can have it,
+[01:00] Speaker 1: K.
+[01:00] JOE: like... Because it goes through a tool that we use called seller board, which is really useful calculating. Okay. If you're looking like you're running low on stock
+[01:01] JUAN: Right.
+[01:01] JOE: Or or, like, based on sales projections over the next whatever time,
+[01:01] JUAN: When when is the time to order?
+[01:01] JOE: then when when would... And and based on how long it takes you to get stock and then to send it into Amazon, then, yeah, then we can give you, like, oh, hey. You know, man, maybe you should look at ordering then.
+[01:01] Speaker 1: Right.
+[01:01] JOE: Especially around things like, by the way, do you get stock from China?
+[01:01] JUAN: Yeah. From China. Mhmm.
+[01:01] JOE: You do. Because, you know, it's Chinese New Year on the February 8.
+[01:01] JUAN: Okay. So that's gonna be...
+[01:01] JOE: And I think I think you have a good you have good stock level at the moment.
+[01:01] JUAN: Yeah. I do. Uh-huh.
+[01:01] JOE: But, but just in... But, like, around the February 8,
+[01:01] JUAN: Keep that in mind.
+[01:01] JOE: then everything shuts down. So it's good to keep you... Even if we look like, oh, we have loads of stock going into February.
+[01:01] JUAN: Right.
+[01:01] JOE: Like,
+[01:01] JUAN: Yeah.
+[01:01] JOE: just to bear in mind,
+[01:01] JUAN: Something to think about.
+[01:01] JOE: there will be a few weeks where, like, nothing can get done. Yeah. But... Yeah. But,
+[01:01] JUAN: Okay.
+[01:01] JOE: anyway, so this is this is the point for,
+[01:01] JUAN: Yeah.
+[01:01] JOE: like, keeping in mind. Because then, yeah, if it's gonna take twenty five days to get to you, then we need to send it to Amazon, and then, like, China's closing down or any other... There can be other things that affect it. Right? So... Yeah. Good. You can verify that. And the unit cost, again, I think you're... You'd... On the intake form, you'd put $4.
+[01:02] JUAN: Four. Uh-huh.
+[01:02] JOE: I mean,
+[01:02] JUAN: Yeah.
+[01:02] JOE: if you can if you can say that's that's,
+[01:02] JUAN: I'll give you the action.
+[01:02] JOE: like,
+[01:02] JUAN: Yeah. I'll give you the action number,
+[01:02] JOE: that's exacting me now,
+[01:02] JUAN: but it's but it's yeah.
+[01:02] JOE: then I I can take it.
+[01:02] JUAN: I... It's... Let me... I'll give you the exact numb but it's very close to that. It's probably, like, $3.97 or something like that,
+[01:02] JOE: Okay. Yeah.
+[01:02] JUAN: but I'll I'll get you that.
+[01:02] JOE: Great. Great. Okay. And then this other point, this is, that we've already verified that. We're gonna do the review request advertising. And we're gonna... And I'm gonna look into Vine, and let you know. Then I'm gonna... So straight after this, I'm gonna, launch these. If you're... Oh, by the way, if you're happy with what I've suggested,
+[01:02] JUAN: Yes. Yeah. Yes. I'm fine with that.
+[01:02] JOE: which, again, actually, if you wanna... Like, if you want me to send the review for you, sorry, the summary through, and then you give me the go ahead, that's fine. But if you're happy already,
+[01:03] JUAN: I'm I'm happy.
+[01:03] JOE: then... Yeah. Like, I mean,
+[01:03] JUAN: Yeah.
+[01:03] JOE: what What you clarified is true. Like, we're not gonna go and all of a sudden spend $1,500,
+[01:03] JUAN: No. No. No. I get it.
+[01:03] JOE: in a couple of days. It's more like that's like a top end. And and,
+[01:03] Speaker 1: Right.
+[01:03] JOE: of course, especially in these first two weeks, then I'm watching it like a hawk because this is the time where we're learning, and we don't have any data to already rely on.
+[01:03] JUAN: Right.
+[01:03] JOE: So, like, I make daily changes.
+[01:03] Speaker 1: Right.
+[01:03] JOE: I won't necessarily send you a daily update, unless there's, like, a lot of big changes, but I'll keep you,
+[01:03] JUAN: Right.
+[01:03] JOE: yeah, I'll keep you posted.
+[01:03] Speaker 1: Perfect.
+[01:03] JOE: And the first re... Like, official review comes through next week. But... And, also, feel free at any time because you will see in Seller Central ads dashboard. You will see the changes that I've made. You'll see the spend happening. It won't necessarily be completely up to date because Solar Central can have a, like, a a lag. But if there's anything where you're like, oh, hey, Joe. Why is the bid so high on that? Why have we spent so much on that without a conversion?
+[01:03] Speaker 1: Right.
+[01:03] JOE: Feel free to to message me on Slack. And, yeah, I'll I'll have an answer for you because,
+[01:04] JUAN: You got it.
+[01:04] JOE: yeah, this first week or so, the communication does need to be... Yeah. Or the responsiveness just need to be strong.
+[01:04] JUAN: Right. Okay.
+[01:04] JOE: Okay. So that's good. So I can launch them today. That's good. And then, yeah, just this point. So in terms of the communication, yes, Slack is is our channel.
+[01:04] Speaker 1: Okay.
+[01:04] JOE: If, I mean, you you have my WhatsApp number now. You also have my email.
+[01:04] JUAN: Right.
+[01:04] JOE: If that's,
+[01:04] JUAN: Okay.
+[01:04] JOE: like, necessary to do that, then, of course, like, if it's Roam, like, Efficient, and there's no other way. But if possible, Slack is is definitely better.
+[01:04] JUAN: Yeah. No no problem.
+[01:04] JOE: Just just because then everybody in the team can see it as well. So,
+[01:04] JUAN: Right.
+[01:04] JOE: obviously, everyone in the team doesn't have my my email or my WhatsApp number. But if if it's on Slack, then all of the eight people that are in that chat, someone's gonna see it.
+[01:04] JUAN: Right.
+[01:04] JOE: I mean, it will normally be me, but just in case. You know?
+[01:04] JUAN: You got it?
+[01:05] JOE: Okay. So... Oh, yeah. The road map. Okay. So, yeah, we're on day nine. The ads go live today. Any fixes you can do, so I'll put that as tomorrow. But you... Whenever you can. Just let... Like, I follow-up with with what needs to change. Some of it will be like... Can be... Happen like that. Some of it maybe is gonna be too much anyway, and some of it maybe takes a bit longer. But then, yeah, I will send the first weekly report through this time next week. So Wednesday morning for you.
+[01:05] Speaker 1: K.
+[01:05] JOE: Wednesday? Is it Tuesday? Tuesday. Yeah. Tuesday morning for you.
+[01:05] JUAN: Right now... Yeah. Tuesday right now. Mhmm.
+[01:05] JOE: Then I I send through the, yeah, send through the first week. And we can schedule the next call. And there's no reason that we don't do a call before then. We can. Let me know if you... If there's anything that you wanna clarify, catch up on. Officially, we can put a call in from thirty days or on day thirty. So Three weeks from now. So we can already schedule it so that it's in the diary. So that would be... So it's... It would be there. Say the January 12. Yeah.
+[01:06] JUAN: Yeah.
+[01:06] JOE: Tuesday,
+[01:06] JUAN: That's fine.
+[01:06] JOE: January 12.
+[01:06] JUAN: January 12. Mhmm.
+[01:06] JOE: Yep. And then we can have... Yeah. And that... That's like an official. This is how things are going over the first month. As I said, like, there's no reason that we can't jump on a call before then. If there's any updates, or anything that needs to be discussed. I'll I'll send an invite for that then after this. Okay. So the next step. Okay. So we've done the kickoff call, the strategy call. I then make... Oh, so if you can make the page fixes, also confirm these USPs and the costs, and we've already scheduled the first monthly call. Okay. Good. Then for me, I'm gonna adapt these campaigns. And then, yeah, the competitive pages, that's part of the campaigns. But then, yeah, then I, of course, watch daily. I'm not gonna make any cuts. So for the first two weeks, it might be that I increased bids because it's not getting enough visibility. I don't make any reductions in the first two weeks because you don't wanna be too reactive in the first two weeks. You need to give the engine a bit of time to learn, to learn what's an effective bid, what's an effective target. And the... One of the worst things that you can do in the first two weeks is just, like, keep reducing bids because then it gives the algorithm no time to learn. If there's...
+[01:07] JUAN: Thanks.
+[01:07] JOE: Something's not getting anywhere anywhere near enough visibility, then it may be that makes some increases. But, yeah, like I say, I'm watching it daily, making sure that it's, you know, it's not overspending. And then, yeah, the weekly report next Tuesday, I'll send it through. And, hopefully, there'll be some good wins. Cool. Any questions on that?
+[01:08] JUAN: No. I'm good.
+[01:08] JOE: Great. Cool. So then I will follow-up with a summary. It'll be first thing tomorrow in The UK, so you'll get it before you wake up. And, Yeah. We take it from there.
+[01:08] JUAN: Okay. Sounds a complaint. I appreciate
+[01:08] Speaker 1: it.
+[01:08] JOE: Great. Yeah. Thanks for your time.
+[01:08] JUAN: Thank you. I'll wait for the report. And if I have any questions, I'll just shoot you a message. Alright?
+[01:08] JOE: Yeah. Cool.
+[01:08] JUAN: You got it.
+[01:08] JOE: Great. Thanks,
+[01:08] JUAN: Thank you.
+[01:08] JOE: Juan.
+[01:08] JUAN: Bye bye.
+[01:08] JOE: See you.
