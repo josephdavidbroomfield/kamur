@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand Defense Audit · Kamur · B0HCRMLBC8 · 2026-12-23</title>
+<style>
+  :root { --navy: #0A2333; --off-white: #F3F3F1; --white: #FFFFFF; --text: #212121; --text-secondary: #666666; --green: #13835B; --orange: #EA6C34; --peach: #F9C8A5; --light-peach: #FDE5CF; --light-blue: #C2D9E6; --beige: #E9E2D9; --soft-cream: #FAF9F5; --border: #E6E6E6; --gold: #B8860B; --red: #A33333; --radius-sm: 4px; --radius-md: 8px; --radius-lg: 12px; }
+  * { box-sizing: border-box; }
+  body { font-family: 'BROmega', 'BR Omega', 'Inter', 'DM Sans', -apple-system, system-ui, 'Segoe UI', Roboto, sans-serif; background: var(--off-white); color: var(--text); font-size: 16px; line-height: 1.6; margin: 0; }
+  header { background: var(--navy); color: var(--white); padding: 40px 32px; }
+  header .inner, .container { max-width: 1100px; margin: 0 auto; }
+  .container { padding: 40px 32px 64px; }
+  .brandline { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--peach); font-weight: 700; }
+  header h1 { font-size: 34px; line-height: 1.2; margin: 10px 0 18px; }
+  .meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px 24px; font-size: 14px; color: var(--light-blue); }
+  .meta b { color: var(--white); display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+  h2 { font-size: 26px; color: var(--navy); margin: 48px 0 12px; }
+  h3 { font-size: 19px; color: var(--navy); margin: 0 0 8px; }
+  p { margin: 8px 0 14px; }
+  .card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 22px 26px; margin: 16px 0; box-shadow: 0 2px 8px rgba(10,35,51,0.08); }
+  .headline { background: var(--navy); color: var(--white); border-radius: var(--radius-lg); padding: 30px 32px; margin-top: 8px; }
+  .headline h2 { color: var(--white); font-size: 28px; line-height: 1.25; margin: 14px 0 10px; }
+  .headline .sub { color: var(--light-blue); font-size: 16px; }
+  .headline h3 { color: var(--peach); font-size: 20px; margin: 20px 0 8px; }
+  .headline .body { color: var(--white); font-size: 15px; }
+  .headline .lifecycle { background: rgba(255,255,255,0.07); border-left: 4px solid var(--peach); padding: 12px 16px; border-radius: 0 var(--radius-md) var(--radius-md) 0; font-size: 14px; color: var(--light-blue); margin-top: 14px; }
+  .counters { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 20px 0 0; }
+  .counter { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 14px; text-align: center; }
+  .counter .num { font-size: 32px; font-weight: 800; color: var(--navy); line-height: 1.1; }
+  .counter .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-secondary); font-weight: 700; }
+  .counter.ok .num { color: var(--green); } .counter.partial .num { color: var(--orange); } .counter.high .num { color: var(--red); }
+  .opps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .opp { border-radius: var(--radius-lg); padding: 22px; color: var(--white); background: var(--navy); }
+  .opp.primary { background: var(--orange); }
+  .opp .tag { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; opacity: 0.85; }
+  .opp h3 { color: var(--white); margin: 8px 0; font-size: 18px; }
+  .opp p { font-size: 14px; margin: 0; }
+  .note { background: var(--light-peach); border-left: 4px solid var(--orange); border-radius: 0 var(--radius-md) var(--radius-md) 0; padding: 14px 18px; font-size: 14px; }
+  .note ul { margin: 6px 0 0; padding-left: 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--white); border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 2px 8px rgba(10,35,51,0.08); }
+  th, td { text-align: left; padding: 11px 13px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { background: var(--navy); color: var(--white); font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+  tr.section td { background: var(--beige); font-weight: 700; color: var(--navy); font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; }
+  tr.muted td { color: var(--text-secondary); }
+  .pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; }
+  .pill.ok { background: #e6f4ee; color: var(--green); }
+  .pill.partial { background: var(--light-peach); color: #b4501f; }
+  .pill.high { background: #fbe9e9; color: var(--red); }
+  .pill.low { background: var(--off-white); color: var(--text-secondary); border: 1px solid var(--border); }
+  .pill.warn { background: #fff4d6; color: var(--gold); }
+  .pill.critical-on-dark { background: #c0392b; color: var(--white); font-size: 12px; padding: 4px 12px; }
+  details { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); margin: 12px 0; box-shadow: 0 2px 8px rgba(10,35,51,0.08); }
+  details > summary { cursor: pointer; padding: 16px 22px; font-size: 16px; font-weight: 700; color: var(--navy); list-style: none; display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary::after { content: '+'; font-size: 22px; color: var(--orange); font-weight: 400; }
+  details[open] > summary::after { content: '-'; }
+  details .d-body { padding: 0 22px 18px; font-size: 15px; }
+  details .d-body ul { padding-left: 20px; margin: 6px 0 10px; }
+  .plan { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .plan .card { margin: 0; }
+  .plan .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--orange); font-weight: 700; }
+  .plan ul { padding-left: 18px; margin: 8px 0 0; font-size: 14px; }
+  .plan li { margin-bottom: 6px; }
+  .cta { background: var(--navy); color: var(--white); border-radius: var(--radius-lg); padding: 24px 28px; margin-top: 40px; }
+  .cta h3 { color: var(--peach); }
+  footer { text-align: center; font-size: 12px; color: var(--text-secondary); padding: 24px; }
+  @media (max-width: 820px) { .counters { grid-template-columns: repeat(2, 1fr); } .opps, .plan { grid-template-columns: 1fr; } }
+  @media print { body { background: var(--white); } details { break-inside: avoid; } details:not([open]) .d-body { display: block; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <div class="brandline">Sophie Society · Brand Defense Audit (Paid Shielding)</div>
+    <h1>Kamur Hip &amp; Joint Support for Dogs</h1>
+    <div class="meta">
+      <div><b>Brand</b>Kamur (sold by Kamur LLC)</div>
+      <div><b>ASIN</b>B0HCRMLBC8</div>
+      <div><b>Product</b>Glucosamine, Chondroitin &amp; MSM, 60 soft chews, $24.99 ($0.42 a chew)</div>
+      <div><b>Category</b>Pet Supplies › Dogs › Health Supplies › Hip &amp; Joint Care (US)</div>
+      <div><b>Date</b>2026-12-23</div>
+      <div><b>Inputs</b>Cmd+P PDF of the product page (10 pages) and of the "kamur" search results (7 pages), captured 23 Dec at 2:51 to 2:52 PM, delivering to 90210. A screenshot of the top of the page, taken earlier the same day, confirms the top ads.</div>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="headline">
+    <span class="pill critical-on-dark">Page leaking · 0 of 35 ad seats held · brand search held</span>
+    <h2>Kamur holds its own brand search. It holds none of the 35 ad seats on its own product page.</h2>
+    <p class="sub">Most Amazon brands defend their brand. Very few protect the product page itself. Kamur is already doing the first: on a "kamur" search, Kamur is the first result and its video ad is the first ad. The product page is the gap. At least 16 competitor brands advertise on it, and Kamur has no second product of its own to put in those seats yet.</p>
+    <h3>With one product, Kamur can't fill its page with its own ads. For now, the defense is a page that converts.</h3>
+    <p class="body">A shopper who lands on Kamur's page scrolls past 35 competitor ad seats, plus Amazon's own pick of Amazon Basics Hip &amp; Joint at $0.36 a chew (3,564 ratings), shown directly under Kamur's bullets against Kamur's $0.42. The page has no product video (the video section only shows "Upload your video") and 8 ratings. Every change that helps a shopper decide on Kamur before scrolling is brand defense here: the video, better images, confirmed claims, and more reviews.</p>
+    <div class="lifecycle"><b>Lifecycle context:</b> Kamur is at the Launch stage. It went on sale on 3 August 2026, has 8 ratings, and ranks #372,683 in Pet Supplies (#3,410 in Dog Hip &amp; Joint Care). Brand defense pays most once many shoppers search for the brand by name. Today a "kamur" search returns 25 results, most of them music and books that share the name. So the urgency here is lower than for an established brand. Keep the brand search held, and put the effort into ranking and conversion.</div>
+  </div>
+
+  <div class="counters">
+    <div class="counter ok"><div class="num">1</div><div class="lbl">Defended</div></div>
+    <div class="counter partial"><div class="num">1</div><div class="lbl">Partial</div></div>
+    <div class="counter high"><div class="num">13</div><div class="lbl">Missing</div></div>
+    <div class="counter"><div class="num">2</div><div class="lbl">Campaigns absent</div></div>
+    <div class="counter"><div class="num">2</div><div class="lbl">Not rendered / empty</div></div>
+  </div>
+
+  <h2>Top 3 priorities</h2>
+  <div class="opps">
+    <div class="opp primary">
+      <div class="tag">Priority 1 · now</div>
+      <h3>Make the page win the shopper</h3>
+      <p>35 competitor ad seats sit on Kamur's page, and Kamur can't buy them back with only one product. The changes already in progress are the defense open today: upload the 13-second video (the video section is empty), fix image 2, confirm the claims so they can be shown with badges, and fix the A+ jar image.</p>
+    </div>
+    <div class="opp">
+      <div class="tag">Priority 2 · keep</div>
+      <h3>Keep the brand search held</h3>
+      <p>On "kamur", Kamur is the first organic result and its video ad is the first ad on the page ("kamur" exact, live since 22 Dec). A second Kamur product ad shows further down. Competitors there: one Antinol Plus video ad at the bottom and 8 hip and joint product ads. No change needed. Watch clicks and cost on "kamur" in the weekly report.</p>
+    </div>
+    <div class="opp">
+      <div class="tag">Priority 3 · at the April reorder</div>
+      <h3>A second Kamur product opens the page to Kamur ads</h3>
+      <p>Self-targeting (STPP) and Sponsored Display on your own page work by showing your other products there. Kamur sells one. A second size, for example 120 chews as a variation of the same listing, would give Kamur its own product for these seats. A bigger size can also bring the price per chew closer to the $0.36 Amazon Basics pick. Worth discussing at the reorder. It depends on cost and cash.</p>
+    </div>
+  </div>
+
+  <h2>Coverage notes</h2>
+  <div class="note">
+    <ul>
+      <li><b>Full page captured.</b> Both PDFs reach Customer reviews, Product information and the page footer. Slots that aren't on the page are real findings, not capture gaps.</li>
+      <li><b>Some ad images didn't print</b> (blank boxes at the top of page 2 and in the middle of page 5). The advertiser names are in the PDF's text, so these are scored. The earlier screenshot shows the same top-of-page ads with their images.</li>
+      <li><b>Ads rotate.</b> The right-rail ad under the buy box was Natural Dog Company in the PDF and a $47.49 hip and joint powder in the screenshot. Both are competitors.</li>
+      <li><b>Captured while signed in.</b> Rows built from the capturing account's own browsing are left out: "Pick up where you left off", "Your Browsing History", mini PC ads on the search page, a cat toy ad below "Customers who viewed", and "Previously viewed" tags. A capture from a private window would remove them.</li>
+      <li><b>Not on the page:</b> "Similar items that may deliver to you quickly". This is common for a young listing with few sales.</li>
+      <li>No browser-extension overlays (Helium 10, Keepa and similar) appear in either capture.</li>
+    </ul>
+  </div>
+
+  <h2>Every ad slot, in page order</h2>
+  <table>
+    <thead><tr><th>#</th><th>Where</th><th>What's there (as read)</th><th>Ad type</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr class="section"><td colspan="5">Product page · B0HCRMLBC8</td></tr>
+      <tr><td>1</td><td>Banner above the title</td><td>Nutramax Dasuquin: "Discover the Dasuquin Difference", "Shop NUTRAMAX"</td><td>Sponsored Brands</td><td><span class="pill high">Missing</span></td></tr>
+      <tr class="muted"><td></td><td>"Competitively priced item", under the bullets</td><td>Amazon Basics Dog Hip &amp; Joint, $21.50 ($0.36 a chew), 3,564 ratings, Amazon's Choice</td><td>Organic (Amazon's own pick)</td><td><span class="pill low">Out of scope</span></td></tr>
+      <tr><td>2</td><td>Centre, under "Competitively priced item"</td><td>Petscy Glucosamine Hip and Joint, $23.79 (list $27.99), custom image</td><td>Display unit with custom image (no button visible)</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>3</td><td>Right rail, under the buy box</td><td>Natural Dog Company Skin &amp; Coat, $28.35, 7,141 ratings (screenshot: a $47.49 hip and joint powder, 704 ratings)</td><td>Sponsored Products</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>4</td><td>"Products related to this item" (page 1 of 67)</td><td>Antinol Plus, PAWZA, Fera Pets, InClover Connectin (screenshot adds Nutramax Dasuquin, Movoflex, Move Care)</td><td>Sponsored Products</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>5</td><td>"Bundle these items"</td><td>Kamur + Joint MAX Liquid + Vetoquinol Flexadin (both add-ons marked Sponsored), total $124.95</td><td>Sponsored Products</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>6</td><td>"Deals on related products"</td><td>Antinol Plus 120, STRELLALAB, and 3 more hip and joint deals</td><td>Sponsored Products</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>7</td><td>"4 stars and above"</td><td>Nutramax Dasuquin (3 products), YuMOVE, Fera Pets, Antinol Plus</td><td>Sponsored Products</td><td><span class="pill high">Missing</span></td></tr>
+      <tr class="muted"><td></td><td>Product description, A+, product details</td><td>Kamur's own content</td><td>Organic</td><td><span class="pill low">Out of scope</span></td></tr>
+      <tr class="muted"><td></td><td>Videos</td><td>No videos, only "Upload your video"</td><td>Organic</td><td><span class="pill low">Out of scope</span></td></tr>
+      <tr><td>8</td><td>"Products related to this item" (lower)</td><td>Antinol Plus, Move Care, Pets are Kids, Advanced Dog Hip and Joint, Fera Pets, PAWZA</td><td>Sponsored Products</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>9</td><td>Mid-page brand unit</td><td>Nutramax Dasuquin MSM, $33.24: "Discover the Dasuquin Difference"</td><td>Sponsored Brands</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>10</td><td>"Similar brands on Amazon" (page 1 of 2)</td><td>NordPet Health; a hip and joint supplement with taurine and L-carnitine (brand not in title)</td><td>Sponsored Brands video</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>11</td><td>Beside Customer reviews</td><td>Petscy Glucosamine Hip and Joint, $23.79, custom image</td><td>Display unit with custom image (no button visible)</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>12</td><td>"Customers who viewed this item also viewed"</td><td>VetIQ, Wuffes, and 3 more (two 250-chew glucosamine products, one with probiotics)</td><td>Organic, with Sponsored Products mixed in</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>13</td><td>"Similar items that may deliver to you quickly"</td><td>Not on the page</td><td>Organic, with Sponsored Products mixed in</td><td><span class="pill low">Not rendered</span></td></tr>
+      <tr class="section"><td colspan="5">Search results · "kamur"</td></tr>
+      <tr><td>14</td><td>Banner at the top of the results</td><td>None: no brand banner from anyone</td><td>Sponsored Brands</td><td><span class="pill low">Slot empty</span></td></tr>
+      <tr class="muted"><td></td><td>First result</td><td>Kamur Hip &amp; Joint Support, 4.8 (8), $24.99</td><td>Organic</td><td><span class="pill ok">#1</span></td></tr>
+      <tr><td>15</td><td>First ad on the page (after row 1)</td><td>Kamur video (green background, Kamur jar) with the Kamur product card</td><td>Sponsored Brands video</td><td><span class="pill ok">Defended</span></td></tr>
+      <tr><td>16</td><td>Product ads in the results</td><td>Kamur ×1; Pet Honesty, Jope, moudist and 5 more hip and joint products</td><td>Sponsored Products</td><td><span class="pill partial">Partial</span></td></tr>
+      <tr><td>17</td><td>Video at the bottom of the results</td><td>Antinol Plus: "Premium Joint &amp; Mobility Support"</td><td>Sponsored Brands video</td><td><span class="pill high">Missing</span></td></tr>
+      <tr class="muted"><td></td><td>Other ads</td><td>Kamut wheat berries, KALOUR pencils, "Shop by brand" (knives, wooden temples): matched on a similar word, not competitors</td><td>Mixed</td><td><span class="pill low">Out of scope</span></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Brand match, carousel by carousel</h2>
+  <table>
+    <thead><tr><th>Carousel</th><th>Seats seen</th><th>Kamur</th><th>Competitor</th><th>Brands read</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Products related to this item (upper)</td><td>4</td><td>0</td><td>4</td><td>Antinol Plus, PAWZA, Fera Pets, InClover</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>Bundle these items (add-ons)</td><td>2</td><td>0</td><td>2</td><td>Joint MAX, Vetoquinol Flexadin</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>Deals on related products</td><td>5</td><td>0</td><td>5</td><td>Antinol Plus, STRELLALAB, 3 with no brand in the title</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>4 stars and above</td><td>6</td><td>0</td><td>6</td><td>Nutramax Dasuquin ×3, YuMOVE, Fera Pets, Antinol Plus</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>Products related to this item (lower)</td><td>6</td><td>0</td><td>6</td><td>Antinol Plus, Move Care, Pets are Kids, Fera Pets, PAWZA, 1 with no brand in the title</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>Similar brands on Amazon</td><td>2</td><td>0</td><td>2</td><td>NordPet Health, 1 with no brand in the title</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>Customers who viewed this item also viewed</td><td>5</td><td>0</td><td>5</td><td>VetIQ, Wuffes, 3 with no brand in the title</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td>Single ad units on the page (top banner, centre, right rail, mid-page, by reviews)</td><td>5</td><td>0</td><td>5</td><td>Nutramax Dasuquin ×2, Petscy ×2, Natural Dog Company</td><td><span class="pill high">Missing</span></td></tr>
+      <tr><td><b>Product page total</b></td><td><b>35</b></td><td><b>0</b></td><td><b>35</b></td><td>At least 16 named brands</td><td><span class="pill high">0% owned</span></td></tr>
+      <tr><td>"kamur" search: product ads (hip and joint only)</td><td>9</td><td>1</td><td>8</td><td>Kamur; Pet Honesty, Jope, moudist, 5 with no brand in the title</td><td><span class="pill partial">Partial</span></td></tr>
+      <tr><td>"kamur" search: video ads</td><td>2</td><td>1</td><td>1</td><td>Kamur (first ad on the page), Antinol Plus (bottom)</td><td><span class="pill ok">Defended</span></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Scorecard</h2>
+  <table>
+    <thead><tr><th>Slot or campaign</th><th>Status</th><th>Evidence</th></tr></thead>
+    <tbody>
+      <tr class="section"><td colspan="3">Slots</td></tr>
+      <tr><td>Sponsored Products carousels on the page (4)</td><td><span class="pill high">Missing</span></td><td>0 of 21 seats are Kamur.</td></tr>
+      <tr><td>Bundle these items (bought-together slot)</td><td><span class="pill high">Missing</span></td><td>Both add-on seats are sponsored competitors: Joint MAX and Vetoquinol Flexadin.</td></tr>
+      <tr><td>Customers who viewed this item also viewed</td><td><span class="pill high">Missing</span></td><td>0 of 5 seats are Kamur.</td></tr>
+      <tr><td>Similar items that may deliver to you quickly</td><td><span class="pill low">Not rendered</span></td><td>Not on the page.</td></tr>
+      <tr><td>Right-rail product ad under the buy box</td><td><span class="pill high">Missing</span></td><td>Natural Dog Company in the PDF; a hip and joint powder in the screenshot.</td></tr>
+      <tr><td>Display units (centre, by reviews)</td><td><span class="pill high">Missing</span></td><td>Petscy in both.</td></tr>
+      <tr><td>Brand ads on the page (top banner, mid-page, Similar brands)</td><td><span class="pill high">Missing</span></td><td>Nutramax Dasuquin twice, NordPet Health and one other in Similar brands.</td></tr>
+      <tr><td>"kamur" search: top banner</td><td><span class="pill low">Slot empty</span></td><td>No banner from anyone. Kamur's video ad is the first ad on the page.</td></tr>
+      <tr><td>"kamur" search: video ads</td><td><span class="pill ok">Defended</span></td><td>Kamur holds the first video slot. Antinol Plus holds the one at the bottom.</td></tr>
+      <tr><td>"kamur" search: product ads</td><td><span class="pill partial">Partial</span></td><td>1 of 9 hip and joint product ads is Kamur. Kamur is also the first organic result.</td></tr>
+      <tr class="section"><td colspan="3">Defensive campaigns</td></tr>
+      <tr><td>STPP (Sponsored Products targeting your own page)</td><td><span class="pill low">Absent · not possible yet</span></td><td>It shows your other products on your page. Kamur sells one product.</td></tr>
+      <tr><td>Sponsored Display on your own page</td><td><span class="pill low">Absent · not possible yet</span></td><td>Same reason: no second Kamur product to show.</td></tr>
+      <tr><td>Sponsored Brands video on "kamur"</td><td><span class="pill ok">Defended</span></td><td>Live since 22 Dec ("kamur" exact, $1.50 bid). It shows as the first ad.</td></tr>
+      <tr><td>Sponsored Brands top banner on "kamur"</td><td><span class="pill low">Not needed now</span></td><td>The slot is empty for everyone, and Kamur's video already leads the page.</td></tr>
+      <tr><td>Sponsored Display audience remarketing</td><td><span class="pill low">Not scored</span></td><td>It shows off the product page, so no capture can show it.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Finding by finding</h2>
+
+  <details open>
+    <summary>Ad seats on the page: 0 of 35 are Kamur <span class="pill high">Missing</span></summary>
+    <div class="d-body">
+      <p>Every carousel and single ad unit on the page that can carry an ad is held by a competitor: 4 sponsored carousels, the bought-together slot, "Customers who viewed", the right rail, and 5 single ad units. The named brands are Nutramax Dasuquin, Petscy, Natural Dog Company, Antinol Plus, PAWZA, Fera Pets, InClover, Joint MAX, Vetoquinol Flexadin, STRELLALAB, YuMOVE, Move Care, Pets are Kids, NordPet Health, VetIQ and Wuffes.</p>
+      <p><b>Why Kamur can't simply buy these back:</b> the defense for these seats is STPP (Sponsored Products targeting your own page) or Sponsored Display on your own page. Both work by placing your other products here. With one product, Kamur has nothing of its own to place yet.</p>
+      <p><b>What good looks like later:</b> brands like Zesty Paws fill these rows with their own range, so a shopper who doesn't buy the first product still stays with the brand. That needs more than one product.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Nutramax Dasuquin is on Kamur's page in 5 seats <span class="pill high">Missing</span></summary>
+    <div class="d-body">
+      <p>Dasuquin holds the banner above Kamur's title, the mid-page brand unit and 3 of the 6 cards in "4 stars and above". The screenshot also shows it in "Products related to this item".</p>
+      <p>Kamur's Competitors campaign already targets a Dasuquin product page ($1.34 bid since 22 Dec), so both brands now advertise on each other's pages. No change needed. The competitor report will show whether Kamur's ads on Dasuquin's page convert.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Petscy holds both display units <span class="pill high">Missing</span></summary>
+    <div class="d-body">
+      <p>Petscy Glucosamine Hip and Joint ($23.79, list $27.99, 15% off with Subscribe &amp; Save) shows with a custom image in the centre column, under "Competitively priced item", and again beside Customer reviews. Two of the most visible ad spots on the page are the same brand, priced $1.20 below Kamur.</p>
+      <p><b>Suggested next step:</b> check Petscy's public product page (count, price per chew, ratings). Add it to the Competitors campaign only if Kamur compares well on price per chew and claims.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Brand search "kamur": held <span class="pill ok">Defended</span></summary>
+    <div class="d-body">
+      <p>Kamur is the first organic result, and Kamur's video ad is the first ad on the page, straight after the first row. A second Kamur product ad appears further down. This is the "kamur" exact keyword added to the video campaign on 22 Dec, now confirmed live.</p>
+      <p>Still on the page: an Antinol Plus video ad at the bottom, and 8 hip and joint product ads from other brands (Pet Honesty, Jope, moudist and others). Most of the 25 results are music and books called "Kamur", so few shoppers search this term today. Watch clicks and cost on "kamur" in the weekly report before adding anything.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>STPP and Sponsored Display on Kamur's page <span class="pill low">Absent · not possible yet</span></summary>
+    <div class="d-body">
+      <p>These are the two campaigns that fill a brand's own page with its own products. They need a second Kamur product. One option to raise at the April reorder: a second size, for example 120 chews, as a variation of the same listing. It would:</p>
+      <ul>
+        <li>give Kamur its own product to show in the 35 seats above,</li>
+        <li>bring the price per chew closer to the $0.36 Amazon Basics pick shown under Kamur's bullets.</li>
+      </ul>
+      <p>This depends on unit cost, cash and stock, so it's a recommendation to discuss, not a plan.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>"Similar items that may deliver to you quickly" is not on the page <span class="pill low">Not rendered</span></summary>
+    <div class="d-body">
+      <p>Amazon builds this row from fast-delivery stock and shopping data. It is usually missing on young listings with few sales. It should appear as sales grow. Check it again at the next audit.</p>
+    </div>
+  </details>
+
+  <h2>Action plan</h2>
+  <div class="plan">
+    <div class="card">
+      <div class="lbl">Week 1 · to 29 Dec</div>
+      <h3>Hold, don't add spend</h3>
+      <ul>
+        <li>Keep the "kamur" video ad as it is. Report its clicks and cost on 29 Dec.</li>
+        <li>No new defense campaigns. With one product there is nothing of Kamur's to place on the page.</li>
+        <li>Push the page changes already in progress: the video upload, the image 2 fixes and the claims check.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="lbl">Week 2 · January</div>
+      <h3>Check, then re-audit</h3>
+      <ul>
+        <li>Check Petscy's public page. Decide whether to add it to the Competitors campaign.</li>
+        <li>Once the video and new images are live, capture the page again from a private window (delivering to 90210) and re-run this audit.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="lbl">Ongoing</div>
+      <h3>Shield the page with content</h3>
+      <ul>
+        <li>Organic Shielding follow-up: video, images, A+ and reviews. The Review Requests ad has been live since 23 Dec.</li>
+        <li>Raise a second size at the April reorder.</li>
+        <li>Sponsored Display audience remarketing: not scored here. Revisit once sales and budget allow.</li>
+        <li>Re-audit in 60 days, sooner if a second product launches.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cta">
+    <h3>What to remember</h3>
+    <p>Kamur's brand search is held. The product page is fully held by competitors, and that is normal for a one-product brand at launch. Ads can't fix the page yet, so the content has to: video, images, claims and reviews.</p>
+  </div>
+
+</div>
+
+<footer>Prepared by Sophie Society · Brand Defense Audit (Paid Shielding) · 2026-12-23</footer>
+<!-- run manifest: skill=brand-defense-audit-new; mode=PDP+SERP; inputs=Cmd+P PDF (Producer Skia/PDF m159) product page 10pp + "kamur" SERP 7pp, captured 2026-12-23 14:51-14:52 local, deliver-to 90210, signed in (personalised rows excluded); supplementary screenshot 1905x929 of the page top; SOPHIE_RUN_TS=2026-12-23 -->
+</body>
+</html>
