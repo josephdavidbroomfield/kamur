@@ -22,13 +22,13 @@ Hi Juan, thanks for your time yesterday, and safe travels to Miami. The deck is 
 
 *Where you can help*
 More traffic won't pay off until the page is as strong as it can be, so we'll keep spend careful until then. When you get a moment, could you let me know which of these you can do before the New Year, and roughly when the rest might happen?
-1. Paste in the new title, Item Highlights, bullets, description and search terms, and fix the typos (all in the thread).
+1. Paste in the new title, Item Highlights, bullets, description, search terms and Active Ingredients line (all in the thread).
 2. Confirm with the manufacturer which claims can be backed up: veterinarian formulated, science backed, real chicken as the #1 ingredient, no artificial colors or flavors, clinically tested, vet recommended, gentle and easy to digest. Any with a certificate, test or document behind them, we can make much more of, with badges and concrete statements in the title, images and ads.
 3. Your exact unit cost (about $3.97) and the lead time from order to stock at Amazon. Your 480 units should last to around May or June, so a reorder is likely around April, and factories close for a few weeks around Chinese New Year (6 Feb).
-4. Image 2: change "Made for small & medium dogs" to "For dogs of all sizes", since the dose chart goes to dogs over 65 lb.
+4. Image 2: change "Made for small & medium dogs" to "For dogs of all sizes", since the dose chart goes to dogs over 65 lb, and correct "Glucosamine HCI" to "HCl" (lower-case L, for hydrochloride) in the table.
 5. Upload your 13-second video to the listing, where you add images. If it needs reformatting, send it over and we'll sort it.
 6. A video or photos of your dogs eating the chew, with the tub in shot, for the images and video.
-7. A+: swap the AI-made green jar for your real tub.
+7. A+: swap the AI-made green jar for your real tub, and change "in an easy-to-give chews" to "in an easy-to-give chew".
 
 Next: weekly report Tuesday 29 Dec, monthly call Tuesday 12 Jan (invite to follow). Questions, approvals and files here in Slack, please.
 
@@ -82,6 +82,7 @@ Kamur Hip and Joint Support provides Glucosamine, Chondroitin and MSM, plus vita
 canine senior older aging pet k9 cartilage stiffness flexibility wellness treats chewable bites supplements hips joints glucosamina condroitina suplemento perros articulaciones glucosomine glucosamin chondroiton condroitin camur
 ```
 
-*Other typo fixes*
-• "Glucosamine HCI" should be "HCl" (lower-case L, short for hydrochloride). Fix it in 3 places: bullet 1 (above), the table on image 2, and the "Active Ingredients" line in product details: `Glucosamine HCl, Methylsulfonylmethane, Chondroitin Sulfate`
-• A+: "in an easy-to-give chews" → "in an easy-to-give chew"
+*Active Ingredients* (in product details; "HCI" corrected to "HCl", short for hydrochloride)
+```
+Glucosamine HCl, Methylsulfonylmethane, Chondroitin Sulfate
+```
