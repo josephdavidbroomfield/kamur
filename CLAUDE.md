@@ -47,6 +47,37 @@ How: find Joe's HQ by its title, "Joe's HQ", with `list_artifacts` (Joe owns it)
 
 Then tell Joe in one line that the note is in. Example: `log/chg-2026-12-21-rival-bids` (Pulcro, 21 Dec).
 
+## Joe's HQ: read at the start, record decisions (Joe, 23 Dec)
+
+This repo's account in Joe's HQ is "pulcro-io" in the pulcro-io repo and "kamur" in the kamur repo. Find Joe's HQ by its title, "Joe's HQ", with `list_artifacts`, the same way as for Timeline notes. Never write HQ's slug or link into this repo.
+
+1. **At the start of every chat, before other work, read from HQ's database:**
+   - Open tasks for this account: `db_query` on collection "tasks" where account is this account's key, keeping those whose status isn't "done".
+   - The account's notes: `db_get` on "accounts/<key>" (facts, goals, calls, profitNote, report).
+   - Timeline notes from the last 7 days: `db_query` on collection "log" where account is this account's key.
+
+   Treat these as current, alongside this repo's notes. Where they disagree, say so and check the source (Slack, Sophie Hub) before relying on either.
+
+2. **When Joe decides something in this chat, or an account fact changes, put it into HQ straight away without being asked.** Then tell Joe in one line what you added.
+   - **A to-do, follow-up or promise to the partner:** a new task. `db_write`, op "set", path "tasks/<short-id>", with these fields:
+     - title
+     - account: this key
+     - due: YYYY-MM-DD, or leave it out
+     - urgency: "high", "mid" or "low"
+     - repeat: ""
+     - status: "todo"
+     - created: today
+     - src: "You, <date>" or where it came from
+     - note: the background and where to find it
+     - upd: now, in milliseconds
+
+     Check the open tasks first so you don't add one twice. If one already covers it, update that one instead.
+   - **A changed account fact** (costs, budget, dates, stock, the partner's preferences): `db_write`, op "update", on "accounts/<key>", with ifVersion from a fresh `db_get`. Send the whole array you're changing (facts, goals or calls) with your edit in it, and keep every other entry as it was.
+   - **A task that's done in this chat:** update it to status "done", doneAt (today), doneBy "Joe", doneWhy (what showed it was done). Leave repeating tasks (repeat not empty) for Joe to tick off in HQ, because HQ makes their next copy.
+   - **Ad and listing changes** still go to the Timeline, as the rule above says.
+
+3. **Only record decisions, to-dos and changed facts**, not passing remarks or questions. If you're not sure whether something counts as a decision, ask Joe.
+
 ## What's where
 
 - `kamur-handoff.md`: where things stand, decisions, open questions, next steps, links and IDs (section 10, "Where things live") and tool notes (section 11).
