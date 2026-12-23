@@ -4,14 +4,42 @@ Slides, by name (the deck has 40 slides since the 21 Dec afternoon rebuild): Goa
 
 **Revised 21 Dec afternoon.** The first version used 8% → 12% of clicks buying (~50 → ~95 → ~145 units). The past-ads review (`notes/past-ads-review-2026-12-21.md`) showed 1 sale from 71 clicks since August (1.4%) with today's page, so the base case now starts at 5%.
 
-## Update 23 Dec: real unit cost and stock (Juan, Slack)
+## Update 23 Dec: real unit cost, break-even, TACoS path and bids
 
-- Cost: $2.37 a unit delivered to the US + $0.20 to FBA = **$2.57** (was ~$4.20). Left per sale before ads: **~$14.58** (was $12.95); $14.31 at the $4.36 Fee Preview fee. Break-even ACoS **~58%** (was ~52%).
-- Money after ads (units × $14.58 − $1,500), before our fee: base **–$1,020 / –$540 / +$75** (was –$1,070 / –$650 / –$100); low case –$1,260 / –$1,135 / –$990.
-- Break-even including our fee and ~$80 fixed Amazon fees: **~200 sales a month** (was ~226).
-- Break-even click: 5% → **$0.73**, 7% → **$1.02**, 9% → **$1.31** (was $0.65 / $0.91 / $1.17). Main-search clicks at $7.95 are still a launch cost.
-- Stock: 980 units (480 at FBA, live 23 Dec with 0 inbound, plus 500 at Juan's home, which reach FBA in about a week). The base case sells ~207 in months 1–3, leaving ~773: about July if sales keep growing (+40 a month), about October if they level off at ~110 a month. Restocking takes 20–25 days (intake), so the reorder decision is around May, not April, and Chinese New Year (6 Feb) no longer matters. The low case lasts over a year.
-- The deck stays as presented on 22 Dec (Joe, 23 Dec): no slide changes.
+**Inputs.** Cost $2.37 a unit delivered to the US + $0.20 to FBA = **$2.57** (Juan, Slack 23 Dec; was ~$4.20). Price $24.99, referral $3.75, FBA fee **$4.36** (Amazon's Fee Preview, 23 Dec; $4.09 was actually charged Sep–Oct, so $4.36 is the safe side). Saved to Sophie Hub's cost book with Joe's OK (Break-even TACoS skill v2.0, study bf11a4ff, 23 Dec; undo from the MCP change log).
+
+**Break-even.** $14.31 left per sale before ads (was $12.95) → **break-even TACoS 57.3%** (58.3% at the $4.09 fee). Covering ads, our $1,347 fee and ~$80 fixed Amazon fees takes **~205 sales a month** at $1,500 of ads (was ~226).
+
+**What Juan expects (calls).** Kickoff, 14 Dec: "if we're gonna lose money the first month, that's fine. Don't wanna lose money on the second month… by the third month… maybe seeing a little bit of a profit… moving every month." Sales call, 2 Nov: goal ~$5 profit a unit; "we're already spending money that we don't have… become profitable so that we can start paying off all that money"; reinvesting is "the plan… we gotta see results to continue". Owen: Maria watches spend closely (business mostly on her credit). Joe, 23 Dec: no set acceptable loss; aim for ads to break even by month 3.
+
+**TACoS we can carry, by phase (Joe's plan, 23 Dec).**
+| Phase | TACoS | Why |
+|---|---|---|
+| Months 1–2 (launch) | above 57%, planned | Juan accepts a month 1 loss; ranking spend builds organic rank |
+| Month 3 | **57% or below** (ads break even) | Joe's target; matches Juan's "needle moving" |
+| Month 4 on | **~37%** | Juan's ~$5 profit a unit: $14.31 − $5 = $9.31 of ads a unit = 37.3% of $24.99 |
+
+**Profit path at $1,500 of ads, before our fee** (units × $14.31 − $1,500):
+| | Month 1 | Month 2 | Month 3 |
+|---|---|---|---|
+| Base (33 / 66 / 108 units) | –$1,030, TACoS ~180% | –$555, ~90% | **+$45, ~56%** |
+| Low (16.5 / 25 / 35 units) | –$1,265 | –$1,140 | –$1,000 |
+- Month 2 is still a loss in the base case, which is more than Juan hoped for ("don't wanna lose money on the second month"). Month 3 breaks even on ads only if organic sales add ~40% on top: ads alone are still ~78% ACoS in month 3 (77 ad sales). So the month 3 target rests on rank building, the page fixes and reviews, not on bids alone.
+- Including our fee, months 1–3 are all below zero (base month 3 about –$1,380).
+
+**Bids.** Break-even cost per click = $14.31 × share of clicks that buy: 5% $0.72, 7% $1.00, 9% $1.29, market 22% $3.15. At the 37% target: $0.47 / $0.65 / $0.84 / $2.05.
+| Live bid | Breaks even once this share of clicks buys |
+|---|---|
+| Video ad keywords $1.50 | 10.5% |
+| Auto: close $1.26 / loose $1.47 / substitutes $1.49 / complements $0.50 | 8.8% / 10.3% / 10.4% / 3.5% |
+| Competitor pages: Dasuquin $1.34 / Cosequin $1.47 / Chew + Heal $2.60 | 9.4% / 10.3% / 18.2% |
+| Ranking exacts: small dogs $4.99 / glucosamine chews $6.79 / chondroitin $6.87 | 35% / 47% / 48% (launch cost by design) |
+- The new cost lifts every break-even bid by ~10%; it doesn't change the plan. Conversion is the lever: at the projected 5–9%, every bid except auto complements sits above break-even, which is the planned launch spend.
+- No bid changes before ~5 Jan (two weeks of data, Joe's rule). Then run the Bid Optimizer skill in preview: judge auto, competitor and video bids against $14.31 × each target's actual conversion; judge the ranking exacts on rank (tracked from 24 Dec), not ACoS.
+
+**Stock.** 980 units (480 at FBA, live 23 Dec, 0 inbound; 500 at Juan's home, about a week to FBA). Base case sells ~207 in months 1–3, leaving ~773: about July if sales keep growing (+40 a month), about October if they level off at ~110 a month. Restocking takes 20–25 days (intake), so the reorder decision is around May; Chinese New Year (6 Feb) no longer matters. Low case: over a year.
+
+Not shared with Juan yet (Joe, 23 Dec): wait until this is settled. The deck stays as presented on 22 Dec.
 
 ## Projection at $1,500 a month of ads
 
