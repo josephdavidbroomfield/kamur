@@ -1,7 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "mcp__Canva"
+      "mcp__Canva",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push -q origin HEAD:claude/friendly-mccarthy-cpehb0)",
+      "Bash(git push -q origin HEAD:main)"
     ]
   }
 }
