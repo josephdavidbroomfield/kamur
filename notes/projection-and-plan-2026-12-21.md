@@ -4,6 +4,15 @@ Slides, by name (the deck has 40 slides since the 21 Dec afternoon rebuild): Goa
 
 **Revised 21 Dec afternoon.** The first version used 8% → 12% of clicks buying (~50 → ~95 → ~145 units). The past-ads review (`notes/past-ads-review-2026-12-21.md`) showed 1 sale from 71 clicks since August (1.4%) with today's page, so the base case now starts at 5%.
 
+## Update 23 Dec: real unit cost and stock (Juan, Slack)
+
+- Cost: $2.37 a unit delivered to the US + $0.20 to FBA = **$2.57** (was ~$4.20). Left per sale before ads: **~$14.58** (was $12.95); $14.31 at the $4.36 Fee Preview fee. Break-even ACoS **~58%** (was ~52%).
+- Money after ads (units × $14.58 − $1,500), before our fee: base **–$1,020 / –$540 / +$75** (was –$1,070 / –$650 / –$100); low case –$1,260 / –$1,135 / –$990.
+- Break-even including our fee and ~$80 fixed Amazon fees: **~200 sales a month** (was ~226).
+- Break-even click: 5% → **$0.73**, 7% → **$1.02**, 9% → **$1.31** (was $0.65 / $0.91 / $1.17). Main-search clicks at $7.95 are still a launch cost.
+- Stock: 980 units (480 at FBA, live 23 Dec with 0 inbound, plus 500 at Juan's home, which reach FBA in about a week). The base case sells ~207 in months 1–3, leaving ~773: about July if sales keep growing (+40 a month), about October if they level off at ~110 a month. Restocking takes 20–25 days (intake), so the reorder decision is around May, not April, and Chinese New Year (6 Feb) no longer matters. The low case lasts over a year.
+- The deck stays as presented on 22 Dec (Joe, 23 Dec): no slide changes.
+
 ## Projection at $1,500 a month of ads
 
 | | Month 1 | Month 2 | Month 3 |

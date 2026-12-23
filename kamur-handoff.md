@@ -35,7 +35,8 @@ Where this section disagrees with the sections below, this one is newer. It was 
   - **18 paid units** since launch, plus 2 free Vine review copies (ordered 22 and 25 Aug), **none since October**. By order date: Aug 16 (incl. the 2 Vine), Sep 3, Oct 1. (Corrected 21 Dec with Joe's OK: this said 20 units sold, Aug 11, Sep 7, Oct 2, which is the 20 orders counted by shipped date.)
   - Kamur showed in Amazon search **7 times in 4 weeks** (SQP, 15 Nov–12 Dec), and 6 of those were searches for "kamur".
   - Amazon's real FBA fee is $4.09 a unit. At a 15% referral fee and ~$4 COGS, that leaves **~$12.95 a sale before ads**: **break-even ~52% ACoS** (replaces the ~54% in section 7).
-  - Sales needed to cover ads, the $1,347 fee and ~$80 a month of fixed Amazon fees: **~226 a month at $1,500** of ads, **~187 at $1,000**.
+  - **Updated 23 Dec (Juan, Slack 15:31 UK):** the real cost is **$2.37 a unit delivered to the US + $0.20 to FBA = $2.57**, not ~$4.20. That leaves **~$14.58 a sale before ads** ($24.99 − $3.75 referral − $4.09 FBA − $2.57) and **break-even ~58% ACoS**. Break-even click: $0.73 / $1.02 / $1.31 at 5% / 7% / 9% of clicks buying.
+  - Sales needed to cover ads, the $1,347 fee and ~$80 a month of fixed Amazon fees: **~226 a month at $1,500** of ads, **~187 at $1,000**. At the real $2.57 cost (23 Dec): **~200 at $1,500**, **~167 at $1,000**.
   - Sales & Traffic had only 3 days loaded on 16 Dec, so there's no conversion rate yet. Re-pull it.
 - ✅ **Cost sheet:** the "Kamur Brand information dashboard" is the right sheet, but it's still Raul's blank template, with placeholders (B0XXXXXXX, xyz@zyz.com, $10 cost, "ASINs managed 6"). It also links to the Internal Brand sheet. Joe needs to tidy it before Juan gets access; Raul owns it, so Claude can't edit it.
 - ✅ **Kickoff deck PDF:** "Kamur - Kick Off Call.pdf" exists only in the handover bundle (kamur-handover › 5 Deck, Drive file `1xD3ye-bIjEkxYD0mt3V4Jkq2Lpo5vhl0`). The Canva deck `DAHdr-qFTIA` (37 pages) is reachable.
@@ -207,27 +208,28 @@ Alongside that: get the **main image test** (Concept 1 vs current) up and runnin
 **Also done:**
 - Brand kit: palette and fonts.
 - Three main image concepts, made in Canva from the real pack photo.
-- Stock: ✅ 480 units at FBA (Helium 10 and Juan) plus 500 at home (Juan). Restocking takes 20–25 days; stock from home reaches FBA in about a week.
+- Stock: ✅ 480 units at FBA (Helium 10 and Juan) plus 500 at home (Juan). Restocking takes 20–25 days; stock from home reaches FBA in about a week. Juan confirmed 980 in total on 23 Dec; FBA live 23 Dec: 480 available, 0 inbound. The 22 Dec message's "480 units should last to around May or June, reorder around April" left out the 500 at home: at the base projection 980 lasts to about July (if sales keep growing) or October (if they level off at ~110 a month), so the reorder decision is around May, after Chinese New Year.
+- Certificates (Juan, Slack 23 Dec; files in `brand/certificates/`, notes in `notes/certificates-2026-12-23.md`): factory Shandong Aonai Biomedical has ISO 9001 (to 27 Jul 2028) and HACCP (to 24 Jul 2028), so "Made in a HACCP and ISO 9001 certified facility" is supportable if the chews are made at that site. Its FDA facility registration certificate is from a private agent, not the FDA, and expires 31 Dec 2026 (ask for the renewal). None backs the 7 open claims (vet formulated, science backed, real chicken #1, no artificial colors or flavors, clinically tested, vet recommended, gentle and easy to digest).
 
 ### Key numbers
 | Number | Value | Status |
 |---|---|---|
 | Price | $24.99 | ✅ listing, 14 Dec |
-| COGS | ~$4 | ❓ sales notes only; not given in intake form |
-| Amazon fees | ~$7.50 | ≈ sales notes |
+| COGS | $2.37 delivered to the US, $2.57 at FBA | ✅ Juan, Slack 23 Dec (replaces ~$4 from the sales notes) |
+| Amazon fees | $7.84 ($3.75 referral + $4.09 FBA) | ✅ actual FBA fee Sep–Oct; Fee Preview showed $4.36 on 21 Dec (probably the holiday peak) |
 | Shipping to Amazon | $0.20/unit | ✅ intake form (his 500 units by UPS Ground for ~$30–40 would be ~6–8¢; small either way) |
-| Margin before ads | ~$13.50 (~$13.30 after shipping) | ≈ calculated |
-| Break-even ACoS | ~54% | ≈ calculated |
-| Break-even CPC | ~$1.35 at an assumed 10% conversion | ≈ calculated |
-| 150 units on $1,500 ads | ~40% TACoS, ~$520/mo after ads, **before** the $1,347 fee | ≈ calculated |
-| Units to cover ads + fee on $1,500 ads | ~210/mo (~7/day) | ≈ calculated |
+| Margin before ads | ~$14.58 | ≈ calculated 23 Dec from the real cost ($14.31 at the $4.36 fee) |
+| Break-even ACoS | ~58% | ≈ calculated 23 Dec |
+| Break-even CPC | $0.73 / $1.02 / $1.31 at 5% / 7% / 9% conversion ($1.46 at 10%) | ≈ calculated 23 Dec |
+| 150 units on $1,500 ads | ~40% TACoS, ~$690/mo after ads, **before** the $1,347 fee | ≈ calculated 23 Dec |
+| Units to cover ads + fee on $1,500 ads | ~200/mo (~7/day), incl. ~$80 fixed Amazon fees | ≈ calculated 23 Dec |
 | Ad budget | $1,500 (Owen) vs $1,000 (transition form) | ❓ conflict |
 | Juan's hoped-for path | ~30 → ~80 → ~150 units over months 1–3 | ✅ said on the 14 Dec call |
 
 ## 8. Open questions
 
 1. **Ad budget:** $1,000 or $1,500 a month?
-2. **COGS:** the exact figure, to come via the cost sheet (probably the Brand information dashboard).
+2. ~~**COGS**~~ ✅ answered 23 Dec: $2.37 delivered to the US + $0.20 to FBA.
 3. **Serving size and daily dose** by dog size. Juan is checking the pack. This drives the cost-per-serving comparison.
 4. **Price positioning:** Juan calls his price "very competitive", but per chew Kamur is ~4x the budget tubs with the same glucosamine. How to position it (differentiators, premium, pack size, price) on the strategy call.
 5. **Creative help:** what's in scope on PPC Basic, given they declined the content add-on.
