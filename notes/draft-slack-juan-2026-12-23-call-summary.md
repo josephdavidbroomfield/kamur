@@ -20,14 +20,14 @@ Hi Juan, thanks for your time yesterday, and safe travels to Miami. The deck is 
 • Reviews: I'm setting up Amazon's Review Requests ad and will confirm how we send free review requests on new orders. Vine doesn't oblige reviewers to leave a review, so it's not our first option.
 • Your open-tub main image test runs to mid-February, with a first look in early January.
 
-*What I need from you*
-More traffic won't pay off until the page is as strong as it can be, so we're keeping spend careful until then. Please reply here with which of these you can do before the New Year, and when you expect the rest:
+*Where you can help*
+More traffic won't pay off until the page is as strong as it can be, so we'll keep spend careful until then. When you get a moment, could you let me know which of these you can do before the New Year, and roughly when the rest might happen?
 1. Paste in the new title, Item Highlights, bullets, description and search terms, and fix the typos (all in the thread).
-2. Check with the manufacturer which claims are true: veterinarian formulated, science backed, real chicken as the #1 ingredient, no artificial colors or flavors, clinically tested, vet recommended, gentle and easy to digest. Any that aren't need to come off the images and A+. Please also delete "Made in the USA" from your ad brand assets (Ads > Brand assets).
-3. Send your exact unit cost (about $3.97) and the lead time from order to stock at Amazon. Your 480 units should last to around May or June, so a reorder is likely around April, and factories close for a few weeks around Chinese New Year (6 Feb).
+2. Confirm with the manufacturer which claims can be backed up: veterinarian formulated, science backed, real chicken as the #1 ingredient, no artificial colors or flavors, clinically tested, vet recommended, gentle and easy to digest. Any with a certificate, test or document behind them, we can make much more of, with badges and concrete statements in the title, images and ads.
+3. Your exact unit cost (about $3.97) and the lead time from order to stock at Amazon. Your 480 units should last to around May or June, so a reorder is likely around April, and factories close for a few weeks around Chinese New Year (6 Feb).
 4. Image 2: change "Made for small & medium dogs" to "For dogs of all sizes", since the dose chart goes to dogs over 65 lb.
-5. Upload your 13-second video to the listing, where you add images.
-6. Film your dogs eating the chew, with the tub in shot, for the images and video.
+5. Upload your 13-second video to the listing, where you add images. If it needs reformatting, send it over and we'll sort it.
+6. A video or photos of your dogs eating the chew, with the tub in shot, for the images and video.
 7. A+: swap the AI-made green jar for your real tub.
 
 Next: weekly report Tuesday 29 Dec, monthly call Tuesday 12 Jan (invite to follow). Questions, approvals and files here in Slack, please.
