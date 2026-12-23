@@ -39,18 +39,19 @@ Joe
 
 ## Message 2 (thread reply): copy-paste listing edits
 
-*Title* (74 of 75 characters)
+Everything to paste is below. In Seller Central go to Inventory > Manage All Inventory, click Edit on the hip & joint chews, replace each field with the text in its box, then save.
+
+*Title (Item Name)*
 ```
 Kamur Hip and Joint Supplement for Dogs, Glucosamine Chondroitin, 60 Chews
 ```
-Why: "supplement" is in 4 of the 5 biggest joint searches (62k a month) and in 57 of the top 71 rivals' titles.
 
-*Item Highlights* (the line under the title, 123 of 125 characters). Amazon only shows it while the title is 75 characters or less:
+*Item Highlights* (if you don't see this field, skip it)
 ```
 MSM plus vitamin C and E, chicken flavored soft chew, supports mobility, dosed by weight for small, medium and large breeds
 ```
 
-*Bullets* (typos fixed, dose by weight written out, how long a tub lasts)
+*Bullet points* (one box per bullet, in order)
 1.
 ```
 Active ingredients per soft chew (2.5g): Glucosamine HCl (shellfish) 250 mg, MSM 178.58 mg, Chondroitin sulfate 96.4 mg, vitamin C 71.43 mg, and vitamin E 14.29 mg, to support your dog's hip and joint health.
@@ -72,17 +73,17 @@ Dose by your dog's weight: 1 soft chew a day under 35 lb, 2 chews a day from 36 
 Clearly stated ingredient amounts: Quantities listed are per individual 2.5g soft chew. The total daily amount depends on the number of chews given according to the label.
 ```
 
-*Description*
+*Product Description*
 ```
 Kamur Hip and Joint Support provides Glucosamine, Chondroitin and MSM, plus vitamins C and E, in chicken-flavored soft chews for dogs. Each bottle contains 60 soft chews. Dose by weight: 1 chew a day for dogs under 35 lb, 2 for dogs from 36 to 65 lb, and 3 for dogs over 65 lb. Give by hand or add to your dog's food, and follow the feeding directions on the product label. Contains shellfish.
 ```
 
-*Search terms* (the hidden keywords field: only words that aren't already on the page)
+*Search Terms*
 ```
 canine senior older aging pet k9 cartilage stiffness flexibility wellness treats chewable bites supplements hips joints glucosamina condroitina suplemento perros articulaciones glucosomine glucosamin chondroiton condroitin camur
 ```
 
-*Active Ingredients* (in product details; "HCI" corrected to "HCl", short for hydrochloride)
+*Active Ingredients*
 ```
 Glucosamine HCl, Methylsulfonylmethane, Chondroitin Sulfate
 ```
