@@ -12,41 +12,25 @@ Source: Roam transcript and Magic Minutes of the 22 Dec call (17:30–18:39 UK),
 
 ## Message 1
 
-Hi Juan, thanks for today, and safe travels to Miami. Here's the summary. The exact listing text to copy and paste is in the thread below.
+Hi Juan, thanks for your time yesterday, and safe travels to Miami. The deck is attached, and the listing text to copy and paste is in the thread below.
 
-*What we agreed*
-• *Positioning:* premium. Shoppers need a clear reason to pay $0.42 a chew when budget brands are far cheaper. That reason comes from the claims you confirm (below), showing dogs enjoying the chew, and a consistent page.
-• *Ads:* you approved the plan, and it's now live. We adapted your 3 campaigns and added 1 for competitor pages. The split is 30% research, 30% competitor pages (Dasuquin, Cosequin and Chew + Heal), 20% ranking on specific searches such as "dog glucosamine chews" and "joint supplement for small dogs", and 20% your video ad + brand. Video clicks cost about $1, against Amazon's suggested $8–12 for the biggest searches in Sponsored Products. So for now we reach "joint supplement for dogs" through your video ad, and it's paused in Sponsored Products.
-• *Budget:* $1,500 a month is the ceiling, not a target. We start with careful bids and raise them only where we aren't being seen. No bid cuts in the first 2 weeks, so Amazon can learn. I'm checking daily.
-• *Projection* (a guide, not a guarantee): about 35 units in month 1, 65 in month 2 and 110 in month 3. Costs per click should fall as the account builds history.
-• *Main image test:* the open-tub image has been live since 18 Dec and runs for 8 weeks. First look in early January, mainly at how many shoppers click.
-• *Reviews:*
-  – I'm setting up Amazon's new Review Requests ad (about $2 a bid). It asks past buyers for a rating when they're back on Amazon. It's new, so results vary.
-  – Free review requests on new orders: I'll confirm how we send these automatically.
-  – Vine: I checked. Amazon doesn't require Vine reviewers to leave a review, and it doesn't refund or return units that get none. So we'll lean on the two options above first.
+*Where we are*
+• Ads are live: your 3 campaigns adapted, plus 1 on competitor pages. $1,500 a month is the ceiling, not a target. I'm checking daily, with no bid cuts in the first 2 weeks while Amazon learns.
+• The biggest search, "joint supplement for dogs", runs through your video ad at about $1 a click, instead of the $8–12 Amazon suggests in Sponsored Products.
+• Reviews: I'm setting up Amazon's Review Requests ad and will confirm how we send free review requests on new orders. Vine doesn't oblige reviewers to leave a review, so it's not our first option.
+• Your open-tub main image test runs to mid-February, with a first look in early January.
 
-*Your to-do, most important first*
-Pushing more traffic to the page won't pay off until it's as strong as it can be, so we're keeping ad spend careful until these are done. Could you let me know which of the edits below can be made before the New Year, and roughly when the bigger changes (images, video and A+) will happen?
+*What I need from you*
+More traffic won't pay off until the page is as strong as it can be, so we're keeping spend careful until then. Please reply here with which of these you can do before the New Year, and when you expect the rest:
+1. Paste in the new title, Item Highlights, bullets, description and search terms, and fix the typos (all in the thread).
+2. Check with the manufacturer which claims are true: veterinarian formulated, science backed, real chicken as the #1 ingredient, no artificial colors or flavors, clinically tested, vet recommended, gentle and easy to digest. Any that aren't need to come off the images and A+. Please also delete "Made in the USA" from your ad brand assets (Ads > Brand assets).
+3. Send your exact unit cost (about $3.97) and the lead time from order to stock at Amazon. Your 480 units should last to around May or June, so a reorder is likely around April, and factories close for a few weeks around Chinese New Year (6 Feb).
+4. Image 2: change "Made for small & medium dogs" to "For dogs of all sizes", since the dose chart goes to dogs over 65 lb.
+5. Upload your 13-second video to the listing, where you add images.
+6. Film your dogs eating the chew, with the tub in shot, for the images and video.
+7. A+: swap the AI-made green jar for your real tub.
 
-Before the New Year if you can (copy and paste, see thread):
-1. New title and Item Highlights.
-2. The typos.
-3. Image 2: remove the "Made for small & medium dogs" badge, or change it to "For dogs of all sizes" as your A+ says. Your pack shows a German Shepherd and the dose chart goes to dogs over 65 lb.
-4. Upload your 13-second ad video to the listing as a video (in Seller Central, where you add images). If it's rejected for size, send it to me and we'll resize it.
-
-Please check and reply here:
-5. With the manufacturer, which of these claims are true: veterinarian formulated, science backed, real chicken as the #1 ingredient, no artificial colors or flavors, clinically tested, vet recommended, gentle and easy to digest. The true ones go in the title, images and ads. Any that aren't true need to come off images 2 and 7 and the A+. "Made in the USA" can't be used, as you said. It's still in your ad brand assets (Ads > Brand assets), so it's worth deleting it there so it's never used by mistake.
-6. Your exact unit cost (you said about $3.97) and a firm lead time, from placing an order to stock arriving at Amazon. I have shipping at $0.20 a unit. You have 480 units at Amazon. If sales follow the projection, that lasts to around May or June, so a reorder is likely around April. Bear in mind Chinese New Year on 6 Feb, when Chinese factories usually close for a few weeks.
-
-When you have time:
-7. A short phone video, or photos, of the two dogs you mentioned eating the chew, with the tub in shot, for the listing. Google's Nano Banana (in the Gemini app) can tidy the background and light, as long as the dogs and the tub stay real.
-8. A+: swap the AI-made green jar for your real tub. That image also says "For Large & Medium-Sized Dogs", "Clinically Tested" and has a "Vet Recommended" seal, so swapping it fixes those too, unless they're confirmed in point 5.
-9. Brand Story: a free banner above your A+, made in A+ Content Manager. It's about 30 minutes if you use the brand message and logo from image 7. Lower priority.
-
-*Next*
-• First weekly report: Tuesday 29 Dec, morning your time.
-• Monthly review call: Tuesday 12 Jan (I'll send the invite). Happy to talk sooner if anything comes up.
-• Please use Slack for questions, approvals and files, so the whole team sees them. If anything in the ads dashboard looks odd, like a high bid or spend with no sale, just ask here.
+Next: weekly report Tuesday 29 Dec, monthly call Tuesday 12 Jan (invite to follow). Questions, approvals and files here in Slack, please.
 
 Thanks,
 Joe
