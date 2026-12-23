@@ -3,7 +3,7 @@
 Source: Roam transcript and Magic Minutes of the 22 Dec call (17:30–18:39 UK), saved in `transcripts/2026-12-22-strategic-onboarding-roam.txt`. Two messages: the summary, then the copy-paste edits as a thread reply.
 
 **Before sending, for Joe:**
-- The "Ads" line says the campaigns are live. At 18:46 UK on 22 Dec only Juan's 3 original campaigns were live, unchanged (Sophie Hub, live check). Keep that line only once the upload is done; otherwise say "go live today".
+- The "Ads" line says the campaigns are live: true since Joe's bulk upload at 18:58 UK on 22 Dec (checked live in Sophie Hub).
 - On the call, HCl and HCI came out the wrong way round, and Chinese New Year was given as 8 Feb. Both are correct below: the fix is HCI → HCl, and Chinese New Year is 6 Feb 2027.
 - Vine (checked 22 Dec): Amazon doesn't require Vine reviewers to review, and doesn't refund or return units that get no review. Sources: Seller Forums (Amazon moderator reply) and sell.amazon.com/tools/vine.
 - Free "Request a Review" is left as "I'll confirm". Amazon's own button works one order at a time, 5–30 days after delivery. Kamur isn't in Sellerboard: none of the 1,254 accounts on the connected login matches. So nothing is sending them automatically yet, and the Sellerboard reorder alert mentioned on the call isn't set up either.
@@ -16,7 +16,7 @@ Hi Juan, thanks for today, and safe travels to Miami. Here's the summary. The ex
 
 *What we agreed*
 • *Positioning:* premium. Shoppers need a clear reason to pay $0.42 a chew when budget brands are far cheaper. That reason comes from the claims you confirm (below), showing dogs enjoying the chew, and a consistent page.
-• *Ads:* you approved the plan, and it's now live. We adapted your 3 campaigns and added 1 for competitor pages. The split is 30% research, 30% competitor pages (Dasuquin, Cosequin and Chew + Heal), 20% ranking on specific searches such as "dog joint chews", and 20% your video ad + brand. Video clicks cost about $1, against $7–11 on the biggest searches, so "joint supplement for dogs" stays paused for now.
+• *Ads:* you approved the plan, and it's now live. We adapted your 3 campaigns and added 1 for competitor pages. The split is 30% research, 30% competitor pages (Dasuquin, Cosequin and Chew + Heal), 20% ranking on specific searches such as "dog glucosamine chews" and "joint supplement for small dogs", and 20% your video ad + brand. Video clicks cost about $1, against $7–11 on the biggest searches, so "joint supplement for dogs" stays paused for now.
 • *Budget:* $1,500 a month is the ceiling, not a target. We start with careful bids and raise them only where we aren't being seen. No bid cuts in the first 2 weeks, so Amazon can learn. I'm checking daily.
 • *Projection* (a guide, not a guarantee): about 35 units in month 1, 65 in month 2 and 110 in month 3. Costs per click should fall as the account builds history.
 • *Main image test:* the open-tub image has been live since 18 Dec and runs for 8 weeks. First look in early January, mainly at how many shoppers click.
@@ -26,7 +26,9 @@ Hi Juan, thanks for today, and safe travels to Miami. Here's the summary. The ex
   – Vine: I checked. Amazon doesn't require Vine reviewers to leave a review, and it doesn't refund or return units that get none. So we'll lean on the two options above first.
 
 *Your to-do, most important first*
-This week (copy and paste, see thread):
+Pushing more traffic to the page won't pay off until it's as strong as it can be, so we're keeping ad spend careful until these are done. Could you let me know which of the edits below can be made before the New Year, and roughly when the bigger changes (images, video and A+) will happen?
+
+Before the New Year if you can (copy and paste, see thread):
 1. New title and Item Highlights.
 2. The typos.
 3. Image 2: remove the "Made for small & medium dogs" badge, or change it to "For dogs of all sizes" as your A+ says. Your pack shows a German Shepherd and the dose chart goes to dogs over 65 lb.
