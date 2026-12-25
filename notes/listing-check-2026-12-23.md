@@ -2,7 +2,7 @@
 
 Juan pasted the new copy (title, Item Highlights, bullets, description) on 23 Dec. The copy Joe posted at 11:19 UK had none of these typos: a word-by-word comparison shows Juan retyped the text rather than pasting it. Search terms are still the old ones (Joe sent the Generic Keyword path at 16:14). Image 2 is unchanged (Juan is on images tomorrow).
 
-**Status 17:07 UK:** Joe's Seller Central fix is live for Item Highlights, all 5 bullets, the description and the search terms (new list). The title still shows "Glucosamine, chondroitin": re-check 24 Dec, re-submit if unchanged. HQ Timeline note: chg-2026-12-23-listing-typos.
+**Status 17:07 UK:** Joe's Seller Central fix is live for Item Highlights, all 5 bullets, the description and the search terms (new list). The title fix was live by 25 Dec (checked 04:40 UK). HQ Timeline note: chg-2026-12-23-listing-typos.
 
 **Typos to fix (live → should be):**
 - Title: "Glucosamine, chondroitin," → "Glucosamine Chondroitin,"

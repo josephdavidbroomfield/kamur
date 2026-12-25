@@ -1,6 +1,7 @@
 # Kamur handoff
 
 **Generated:** Wed 16 Dec 2026, 16:55 UK (GMT). **Updated:** 18:15 UK, section 0.
+**Latest:** read `notes/resume-2026-12-25.md` first (where things stood at the end of 23 Dec, checked 25 Dec).
 **For:** Joe Broomfield (Sophie Society pod leader), moving the Kamur work from the claude.ai Project "Kamur" to Claude Code.
 
 **Pulled from:**
